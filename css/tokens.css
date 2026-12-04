@@ -1,0 +1,189 @@
+/* ───────────────────────────────────────────────────────────────────────────
+   popper and soros were friends — design tokens (owner: module A, shell)
+   One source of truth. Views read these variables; they never hard-code
+   colours, fonts, radii or durations. Two themes: [data-theme="dark"|"light"].
+
+   Identity in one line: a working notebook of conjectures — warm paper and
+   ink by day, a night ledger by dark; one brass accent for "under test";
+   vermilion is reserved for refutation / bearish, verdigris for
+   corroboration / bullish.
+
+   Type pairing:
+     --font-display  Newsreader (variable, opsz) — editorial serif; titles, claims, prose
+     --font-text     IBM Plex Sans (variable)    — UI, labels, dense tables
+     --font-data     IBM Plex Mono               — prices, tags, ids, citations (tabular)
+   All three are vendored in site/fonts/ (OFL 1.1), latin + latin-ext (Turkish).
+   ─────────────────────────────────────────────────────────────────────────── */
+
+/* Newsreader — variable wght 200–800, opsz 6–72 */
+@font-face { font-family: "Newsreader"; font-style: normal; font-weight: 200 800; font-display: swap;
+  src: url("../fonts/newsreader-latin-ext-standard-normal.woff2") format("woff2-variations");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Newsreader"; font-style: normal; font-weight: 200 800; font-display: swap;
+  src: url("../fonts/newsreader-latin-standard-normal.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Newsreader"; font-style: italic; font-weight: 200 800; font-display: swap;
+  src: url("../fonts/newsreader-latin-ext-standard-italic.woff2") format("woff2-variations");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Newsreader"; font-style: italic; font-weight: 200 800; font-display: swap;
+  src: url("../fonts/newsreader-latin-standard-italic.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+
+/* IBM Plex Sans — variable wght 100–700 */
+@font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 100 700; font-display: swap;
+  src: url("../fonts/ibm-plex-sans-latin-ext-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 100 700; font-display: swap;
+  src: url("../fonts/ibm-plex-sans-latin-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+
+/* IBM Plex Mono — 400, 500 */
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("../fonts/ibm-plex-mono-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("../fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 500; font-display: swap;
+  src: url("../fonts/ibm-plex-mono-latin-ext-500-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 500; font-display: swap;
+  src: url("../fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+
+/* ── theme-independent tokens ─────────────────────────────────────────────── */
+:root {
+  --font-display: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-text: "IBM Plex Sans", "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  /* type scale — 1.25 ratio at the small end, fluid at the display end */
+  --fs-2xs: 0.6875rem;  /* 11px — mono micro-labels only */
+  --fs-xs: 0.75rem;     /* 12px */
+  --fs-sm: 0.875rem;    /* 14px — dense UI, tables */
+  --fs-md: 1rem;        /* 16px — body */
+  --fs-lg: 1.25rem;     /* 20px — lead, section claims */
+  --fs-xl: 1.5625rem;   /* 25px — view sub-heads */
+  --fs-2xl: clamp(1.9rem, 1.3rem + 2.2vw, 2.75rem);  /* view titles */
+  --fs-3xl: clamp(2.5rem, 1.4rem + 4.4vw, 4.75rem);  /* About lede only */
+  --lh-tight: 1.06;
+  --lh-snug: 1.28;
+  --lh-body: 1.55;
+  --track-label: 0.08em;  /* mono uppercase labels */
+
+  /* spacing — 4px base, geometric after 16 */
+  --s-1: 4px;  --s-2: 8px;  --s-3: 12px; --s-4: 16px;
+  --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px;
+
+  /* shape — paper, not pills. Hierarchy comes from type, not rounded boxes. */
+  --r-1: 2px;
+  --r-2: 4px;
+  --r-round: 999px;   /* only for status dots / node circles */
+  --hair: 1px;
+
+  /* motion — one easing family, three durations. Motion explains state, never decorates. */
+  --ease-settle: cubic-bezier(0.2, 0.7, 0.2, 1);   /* entering / settling */
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);         /* leaving */
+  --dur-1: 120ms;  /* press, hover, toggles */
+  --dur-2: 200ms;  /* drawer, palette, popovers */
+  --dur-3: 320ms;  /* view enter */
+  --rise: 6px;     /* the only translate distance used for entrances */
+
+  /* touch + layout */
+  --tap: 44px;
+  --rail-w: 252px;
+  --topbar-h: 52px;
+  --tabbar-h: 60px;
+  --drawer-w: min(460px, 100vw);
+  --measure: 66ch;     /* prose line length */
+  --view-pad: clamp(var(--s-4), 3vw, var(--s-7));
+
+  --z-rail: 10; --z-tabbar: 20; --z-drawer: 40; --z-palette: 50; --z-toast: 60;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-1: 0ms; --dur-2: 0ms; --dur-3: 0ms; --rise: 0px; }
+}
+
+/* ── light: paper & ink ───────────────────────────────────────────────────── */
+:root, [data-theme="light"] {
+  color-scheme: light;
+  --paper:   oklch(96.6% 0.012 84);   /* page */
+  --paper-2: oklch(93.6% 0.014 84);   /* raised / sunken panes */
+  --paper-3: oklch(90.2% 0.016 84);   /* hover, selected rows */
+  --ink:     oklch(23% 0.02 258);     /* primary text */
+  --ink-2:   oklch(39% 0.018 258);    /* secondary text */
+  --ink-3:   oklch(50% 0.014 258);    /* muted (≥4.5:1 on --paper) */
+  --rule:    oklch(86% 0.014 84);     /* hairlines */
+  --rule-2:  oklch(74% 0.014 84);     /* emphasised rules, input borders */
+
+  --accent:      oklch(56% 0.12 66);  /* brass — "under test", focus, active */
+  --accent-ink:  oklch(46% 0.105 62); /* brass for text on paper */
+  --accent-wash: oklch(91% 0.045 80); /* zones, highlights */
+  --on-accent:   oklch(98% 0.01 84);
+
+  --bull:      oklch(49% 0.085 168);  /* verdigris */
+  --bull-wash: oklch(91% 0.035 168);
+  --bear:      oklch(52% 0.16 33);    /* vermilion — the red pencil */
+  --bear-wash: oklch(92% 0.04 40);
+
+  --scrim: oklch(22% 0.02 258 / 0.28);
+  --shadow-1: 0 1px 0 var(--rule);
+  --shadow-2: 0 1px 0 var(--rule), 0 18px 40px -18px oklch(22% 0.03 258 / 0.30);
+}
+
+/* ── dark: the night ledger ───────────────────────────────────────────────── */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --paper:   oklch(17.2% 0.013 258);
+  --paper-2: oklch(20.6% 0.014 258);
+  --paper-3: oklch(24.8% 0.016 258);
+  --ink:     oklch(92.5% 0.013 84);   /* bone */
+  --ink-2:   oklch(78% 0.013 84);
+  --ink-3:   oklch(64% 0.012 84);
+  --rule:    oklch(29% 0.014 258);
+  --rule-2:  oklch(40% 0.014 258);
+
+  --accent:      oklch(78% 0.12 78);
+  --accent-ink:  oklch(81% 0.115 80);
+  --accent-wash: oklch(29% 0.045 75);
+  --on-accent:   oklch(18% 0.02 258);
+
+  --bull:      oklch(75% 0.095 166);
+  --bull-wash: oklch(27% 0.035 166);
+  --bear:      oklch(69% 0.15 33);
+  --bear-wash: oklch(28% 0.05 33);
+
+  --scrim: oklch(8% 0.01 258 / 0.55);
+  --shadow-1: 0 1px 0 var(--rule);
+  --shadow-2: 0 0 0 1px var(--rule), 0 24px 48px -16px oklch(4% 0.01 258 / 0.7);
+}
+
+/* ── semantic aliases (derived — never set colours here) ──────────────────── */
+:root, [data-theme] {
+  --bg: var(--paper);
+  --surface: var(--paper-2);
+  --text: var(--ink);
+  --text-2: var(--ink-2);
+  --text-3: var(--ink-3);
+  --focus: var(--accent);
+
+  /* conjecture status (Ledger, Atlas, Method) */
+  --st-open: var(--accent);
+  --st-corroborated: var(--bull);
+  --st-refuted: var(--bear);
+  --st-expired: var(--ink-3);
+
+  /* research verdicts — "no edge" is a first-class result, not an error */
+  --verdict-edge: var(--bull);
+  --verdict-no-edge: var(--ink-2);
+  --verdict-negative: var(--bear);
+
+  /* charts (Loop): read with ctx.color('--chart-up') for canvas */
+  --chart-up: var(--bull);
+  --chart-down: var(--bear);
+  --chart-grid: var(--rule);
+  --chart-axis: var(--ink-3);
+  --chart-zone: var(--accent-wash);
+  --chart-line: var(--accent);
+}

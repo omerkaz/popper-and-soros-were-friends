@@ -1,0 +1,2107 @@
+{
+ "count": 210,
+ "frames": {
+  "frames/01_eXH1_dj1PVQ/01_0012.jpg": {
+   "bytes": 57766,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "709bc2d0f59e1ec18eb7b8b1813160632d00a27ec0bac67d61ae6dd464e088d1",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_0012.jpg",
+   "src_sha256": "a48ecf017645433f235fff3720361f2bfae5422ec8814e0634821cf755a47a76",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_0042.jpg": {
+   "bytes": 57218,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "9fd6ec2ee62e04a2727105edd28a328e94cf3ff990a60246b2618581e4621841",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_0042.jpg",
+   "src_sha256": "54022771b7491636d4f7bc7da1995d88cc984c0b0258be81e85538d7b82a7457",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_0057.jpg": {
+   "bytes": 57079,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "3bc904e36f6752da8b92adfbf30f247285c9f06d797dc1548ade415241f96e27",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_0057.jpg",
+   "src_sha256": "d9ff1b83e5b74a7a1cde70f4ef46950e0dcd3b95183ba51fee2212ba1d54b289",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_0227.jpg": {
+   "bytes": 50593,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "6ac86e0149c7d690c9cadfd48b6a66db1f78c659fa79f8013a87a6d3a68989e0",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_0227.jpg",
+   "src_sha256": "7eff4eb93ff4869c8c0ab4b481b7b695dabd2a2c84921583b3b7a064b5d4bdce",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_0233.jpg": {
+   "bytes": 48340,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "84b47b16884e4f46fffd202d534a7ef531f192574b7d592a28ab2cd33a3185e0",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_0233.jpg",
+   "src_sha256": "de1dea0c8178ac8a06a1c917ca93b1d282dc32be3d370a564f3d87f538905321",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_0309.jpg": {
+   "bytes": 50201,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "a2724cec5bda63663d602277c76b830071429f55229157e154c9e5ab3261e647",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_0309.jpg",
+   "src_sha256": "4ae6e3beb3a42824481bdbc403598cd3fd1cc7aef931c832ea111b5183e902b9",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_0421.jpg": {
+   "bytes": 50724,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "04e856b576e72d1ab56f93d74d90c9437a0c6afa01299f73024ae21e9e08f4ad",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_0421.jpg",
+   "src_sha256": "ab3cc828467b0a9ffeebd190f480d9cb3c9e0714a9a6d3a0fdbc767b68b7609e",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_0445.jpg": {
+   "bytes": 51490,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "afbffe3e52a4124e7af1e7a270053ffe9ee9042425c0fbf5a89a6bb3fcf46c62",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_0445.jpg",
+   "src_sha256": "e1496588de6808fc820a4ee81ee3fa9e8b35a14088aa4be3648d1ef6a045fb9c",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_0454.jpg": {
+   "bytes": 50393,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "024b9c15815e3871229429c966563676bf6acd39b5db660308998071b4b739e4",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_0454.jpg",
+   "src_sha256": "55bb163b2eb2471f798f9b6b29cfa706de4a709d39805dcd88c37a297c7b7b1a",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_0512.jpg": {
+   "bytes": 52136,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "e6ff2270384f10d5ac81de5304c9b1c9b47434b0f9642cb7d216de0843d2b95c",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_0512.jpg",
+   "src_sha256": "b0499750ade4eb9c36037bc464cbe0d25d39bfc1b1414f00b4870c5475ce2609",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_0518.jpg": {
+   "bytes": 53634,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "aa92b2b46d6adec04364b2d58a17bbd713d80595230a98682d178dbd3ab2e2a5",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_0518.jpg",
+   "src_sha256": "6a2ac932257ca11d23f3c1ceadd37328a7300b86c7cb53cb3b3f8a8ab0a312db",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_0557.jpg": {
+   "bytes": 51158,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "5bae7d7ff83adcef963aa72f2c8304c0e1959196b745d86084d5b7c3db446397",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_0557.jpg",
+   "src_sha256": "1a08e4413f8a3073bbefd232cef803fa5754b61c817efa5dbbe17d0bd820aaa5",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_0627.jpg": {
+   "bytes": 52743,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "c8e48e348c11c18e96e09274e3a8f177896aef0b9ac01ec7177d2755ce8d23b0",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_0627.jpg",
+   "src_sha256": "e80f8ac06b19538ee89ac4afd04b518373951eaabdaff7c320977f16e922be9b",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_0645.jpg": {
+   "bytes": 55154,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "b9f1240966120ed2be058937f9839f2cba81c1ab9836285b0890bdea249db550",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_0645.jpg",
+   "src_sha256": "83edb80bce3a71abd98872fe1413c70fbc937f1f3dc92b0d95d95e1cddaf0e85",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_0657.jpg": {
+   "bytes": 53697,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "e6f63abb30d7e6e5f81a2fa87a31145dc9135298e891ce0710a31f8084fa2bc1",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_0657.jpg",
+   "src_sha256": "9ab0ee64031a345c3254f5900b2bc502f4f7071a4fda48a72315d40ab1ad0a47",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_0736.jpg": {
+   "bytes": 52559,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "d95161af495eee40fc302a2803b9f6742f40e7310a2d948449fd458de1ce2ba0",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_0736.jpg",
+   "src_sha256": "eedf25557b3c1d4b293c3dee4486ae2217142616eecf6b44276e50d961dd5a0d",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_0742.jpg": {
+   "bytes": 52524,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "437dc082026438856bfdf23c0a519cff1c0fe25aec0fc4018b24e002f2b38cc1",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_0742.jpg",
+   "src_sha256": "1284b37727f0a395114865e5bf6f0ec58675dd66300399df1b01ac3895a50ea7",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_0806.jpg": {
+   "bytes": 58200,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "ee4210af3ee1c3732d1c5a7ed2db44760a31a115e413fcc95771173e02bd281b",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_0806.jpg",
+   "src_sha256": "83c2db23ee642fb20e86d8b9f006012e6863f4ed555d50ff0730cf608479bd54",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_0812.jpg": {
+   "bytes": 54055,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "5811c081bc93d18419f20c19fc9c2581370c86c436b9296eadcf619d0349c7e6",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_0812.jpg",
+   "src_sha256": "893d72fde5c1dced1d3f3000a1bc41b9e67ce121bfb5d4e9d543bbb5c48be4ef",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_0857.jpg": {
+   "bytes": 54936,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "306fca1b481741ec15cb6429b456bac5d888d0d91c5d7a9941fe856461eb41a0",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_0857.jpg",
+   "src_sha256": "9dbca259fa2bfa7196bab210ab591dbfb6ef6212af28499b22b52d1450897653",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_0912.jpg": {
+   "bytes": 53476,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "0cb65012d63b0a58a5d2462476dd3cd924093dece1e43b6fa9a0bd023f445039",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_0912.jpg",
+   "src_sha256": "90bf66f96b0e59debbd0f2565799ceacad0ac3422811e057462e713cd3bf4657",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_1018.jpg": {
+   "bytes": 58203,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "df7a8286c09337d8586b458a9afd4b1f66151ba7eb8b8a147a6e04b959fb95ff",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_1018.jpg",
+   "src_sha256": "ca408f95a37e0eb92c778544baf9a2bd6750e0dab5851c8022f1936904f45ea2",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_1039.jpg": {
+   "bytes": 54510,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "8adb96d34174aa525b1345aff113a296097ccf1947b0bfdaa2c31f48d250c3be",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_1039.jpg",
+   "src_sha256": "66bf84cd63a9ddfdba893ca75d0c2a263320e3245262ddeacd504b94b421f35d",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_1051.jpg": {
+   "bytes": 53995,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "3403072dd8879837c00dad1656b91b6625757eddcdcc125ba300179d0e23532c",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_1051.jpg",
+   "src_sha256": "0932282558979b28ed25e7ba9a5cdb2c7196e6d366e4a9aa50d48d8e2526ef1b",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_1121.jpg": {
+   "bytes": 57866,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "db46d0b239d40301ac7bd4689b2f331e87a968ec727d9ced41b1c6295920d387",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_1121.jpg",
+   "src_sha256": "f3e5d47041db92719e0a27cbdeb599701934778598c4072413c96c33ac9c4e1c",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_1127.jpg": {
+   "bytes": 56404,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "4d9235d0bdfa01b6764e7d8911a7961cb7736d720ceccd9855c06662ac97625c",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_1127.jpg",
+   "src_sha256": "4b394e9cbaa9926169e4c3b5fc3500cc837880843a82ede4ea096c30b110b84b",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_1133.jpg": {
+   "bytes": 53855,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "fdc5bd73ed02f313be20efdbc1f18a62e5ddfa5f04ced6abd548491d5d2f1d68",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_1133.jpg",
+   "src_sha256": "5109b7b77e86aa88ad3e2b3df7084744a19da1db4f0c8d566d25279fc00826f3",
+   "w": 900
+  },
+  "frames/01_eXH1_dj1PVQ/01_1227.jpg": {
+   "bytes": 53197,
+   "h": 572,
+   "lesson": "01",
+   "method": "ffmpeg",
+   "sha256": "c776fe87d75f365c790caa49e25bcb56bbebb924a8867385fe0320e10e27c8d1",
+   "src": "mentor/docs/frames/01_eXH1_dj1PVQ/01_1227.jpg",
+   "src_sha256": "748bfe46895a9726bc390c1a390a3e89632b9a53249a682303696e90392be64a",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0000.jpg": {
+   "bytes": 53521,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "d311329147f61111134a557f5a4a9ed914fcf649a4f760eec4c3c65fbac6748f",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0000.jpg",
+   "src_sha256": "061560cfbccef3f2f553b88758c0f76edade2673afb8e759b09c94c660c62c95",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0036.jpg": {
+   "bytes": 48233,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "b617d8c3e3c5e6217e9cd8209c7b4f4413aa6e1bbfe91fde55f41cae2e00ced6",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0036.jpg",
+   "src_sha256": "a3bf1b0bd679e8edd5adb42d9b6598507dcf56968a47c7d9e6896ea5033c2ca5",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0051.jpg": {
+   "bytes": 50321,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "9ec2aa14a833ad570ec3d643db42671bc81dda8de403125cf019d10b764e8a1e",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0051.jpg",
+   "src_sha256": "ecf69d671c4ca6fa49b1208391adc127ac1ee7631a24d79a41d9dff23468eb09",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0057.jpg": {
+   "bytes": 53642,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "dfb3fd598ffe4dbdd6686360d9ad154ecaac746da8c8d5d6b82263617613fd19",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0057.jpg",
+   "src_sha256": "97d5eccdb4f8ada9610739761f3f019b3fff02f214e0e60b674be3402e9d7108",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0106.jpg": {
+   "bytes": 52313,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "b1809d9aa44653f69812bb283b9ffc1bbad80fa1a6f5d08a8d9858ee0d8a0133",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0106.jpg",
+   "src_sha256": "0d7515708c386137260f0c12703fedbdba48e0a21a794b713296d6c3dd73bccc",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0157.jpg": {
+   "bytes": 53566,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "8dd40217a0b0ef9990a90cf511e5875ebc24f17fe2c607a66610e528d52d2e17",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0157.jpg",
+   "src_sha256": "5917007a87e28b0aad83096a3ec442bd685c88967284c21750d5ae46a71b1b5b",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0203.jpg": {
+   "bytes": 53149,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "cb5af02bd9ae2313185ef33b3482690ebabbabd17a416ca209b6323dec3447ca",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0203.jpg",
+   "src_sha256": "7a800cd92bfbfd2f2b83d92ec0e9ff2201ddc39ee9956cae26a4d4d8fec1bb78",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0224.jpg": {
+   "bytes": 51286,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "499ae52c8bf8044aee94911974ca91150f73bbd949772ad2d747197e89012efa",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0224.jpg",
+   "src_sha256": "fb1b98c3ae0bb89dea10798696a9fc445720e9b1b9efaf480937e6167ed227aa",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0230.jpg": {
+   "bytes": 54917,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "f6f80cce50679bcffdc95f8ad0fd047558e299d387087b750264dccbc5dd926e",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0230.jpg",
+   "src_sha256": "3e65fd4c22d51f79f28f9aca6d08fc9f5e2fa652d1af68fbf05c73f402a55b3a",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0251.jpg": {
+   "bytes": 60957,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "4cc33911bc37541c84a2c4c19fd1d3f9b07b34f0a531d55567d0bcab1b8a1e0d",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0251.jpg",
+   "src_sha256": "144ff4c74d4fc9ffc5e05db597c5059e47f9c4be25cf3e280f6cc0abe46f244c",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0315.jpg": {
+   "bytes": 26415,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "c9df0da68a878458c056b132fc580a70666fc0a97c4e3ddd52d7363451e42d3b",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0315.jpg",
+   "src_sha256": "0b466dc3447a105c596df24a0f1c0d4d6a989b48298436160672a5a8808f3231",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0327.jpg": {
+   "bytes": 31902,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "aa5c33b5eee56e59cbd538a1436627beb2bd7326aaa9c729b99c88f932bed637",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0327.jpg",
+   "src_sha256": "e727cb9887bf50c6c78d68eadee33650a78339566b608e9a6217153730eb8105",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0333.jpg": {
+   "bytes": 25030,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "b0393624f5bb4e7283dcb3c6801b323f305df21671742c8a4782b5d2df8af38a",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0333.jpg",
+   "src_sha256": "b8d901e883f8f0a43bcfa68c8eef1ce01986b62bbae89b4176a318d52c08b468",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0348.jpg": {
+   "bytes": 60525,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "1a0396f49b710b773de97b4a80bf37fc19066725134a81be16d01e1082daf834",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0348.jpg",
+   "src_sha256": "5f753061eea15519fd513643599b49c8e32013b093b6c0139296fa1abc6b9bbc",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0400.jpg": {
+   "bytes": 25631,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "3cf16a9e508fbf93cd769e720bdd13d9aa5ea981d181d4d2cb7bdc0093a574c2",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0400.jpg",
+   "src_sha256": "d93397bb48f44c5e12e3a68c64cc4011c334ba25827aab05e67f938998c7919b",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0412.jpg": {
+   "bytes": 55703,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "ecf37b8378eef3d8fd7c4c331e8c9ab58ba10648cd4fdd9ec066e890520a860b",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0412.jpg",
+   "src_sha256": "6ac5bdca8aa658289324bf3fdd9a41aaf3da2d2f549119589d2f840c28e91ee6",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0451.jpg": {
+   "bytes": 51825,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "2a5be27dd6327bb1601639f755feb14133d68bb670809b363d7572fa4eb341af",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0451.jpg",
+   "src_sha256": "d7b4489b90a97afdaaa29801b47b94685122ccd4822d773a8b6b622aa7fb4a1d",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0539.jpg": {
+   "bytes": 56438,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "af9be2c0e057f516c9dea7c9ff6473d14db4a8e56b3b1bdad04cc754fcf7a5cb",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0539.jpg",
+   "src_sha256": "102517a1cde6f026c1c6c781eee10365da8ed55d55e78817c233f1a2cb09590a",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0621.jpg": {
+   "bytes": 54702,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "9ad52df12ebaef3f66b6feaf0c91cd6e5b837c70c1d9a5bb44a85ad1b6ae1559",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0621.jpg",
+   "src_sha256": "0771c104ee5b98b6dc17d0107cb94160d4a8f9ac14adf091faf5445b2a60328f",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0721.jpg": {
+   "bytes": 52990,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "3ce816b14e33c57219e55966406b4bff7dd391f711e92aa1136141775d72b682",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0721.jpg",
+   "src_sha256": "a3e494283767fbecf2c645295b56a2c9cb3cc82acfcd419e3808d0dacc1bf827",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0754.jpg": {
+   "bytes": 59518,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "40bc95d2f03cfedf37919350667492c1912ee92fc88c0843317eb845c409f0ad",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0754.jpg",
+   "src_sha256": "25fee06b3c219e231fd801183738ee0ec2ed95570344910b79a1fffc79d945dd",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0812.jpg": {
+   "bytes": 58983,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "236e4aa66e704667ec1b43f5db059fcdb8ce1c459fcd3aab9192947b0cbff22b",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0812.jpg",
+   "src_sha256": "4cfb893a3b60381203e50673414bc3c72d2e5195b6605406aed278f4ab38e5b8",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0845.jpg": {
+   "bytes": 57438,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "01619ded9cd0e7827e015adf550a434cdee19c58222a8826bedd0c19f38a2839",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0845.jpg",
+   "src_sha256": "cc1cff0c693839ddc53b2a69a369c672b3e153f627d552ed907429299b5422f2",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0909.jpg": {
+   "bytes": 59700,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "14a175d7e2e532114bc87f2c37cb28cbf2024daa0513d46831a25028b5004b64",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0909.jpg",
+   "src_sha256": "90f222a28b155508bb4de0ea63b26902217f4b4ea39a8e531ba45aa061bfa14d",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0936.jpg": {
+   "bytes": 57660,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "790aba9ab886f7a880652f594e6dc0a3ec8e60600ec2f081d45ae529eaaeaa2b",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0936.jpg",
+   "src_sha256": "dd828334a8937bb477c05b412a017d4fb062e895b3100e9df43d261945bbae37",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_0954.jpg": {
+   "bytes": 59165,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "d35487f29598283b817262148c3f2365955964dbf36c27d78a5239058a12d801",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_0954.jpg",
+   "src_sha256": "edd88e4891baff9f2db07da62fc0c72424899a8fb71e2b9c55efd3f23f215c20",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_1000.jpg": {
+   "bytes": 58096,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "84ee7e7a4fbe5848bbb62f1fab3e42fb0fdd4c3c3d793e975f1d61f67934df70",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_1000.jpg",
+   "src_sha256": "a7cbb6a7e14043e805a75855f5be0dffbb477324ddbfb03b1c1b0110367acc77",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_1006.jpg": {
+   "bytes": 58593,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "cfee24d8bda36bc29f502ab6b82e9fd2178bc7ebbe269f6da89e17baabb3449a",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_1006.jpg",
+   "src_sha256": "aa880d396236995887c0507a2a77e4b54ea75fe27b8e90ccac5a120f8f53be5b",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_1024.jpg": {
+   "bytes": 59791,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "c4cd81ecffd224d77a27e66a1ff659d99b0831e1e1b0bf4747ae59b6fb69e7dd",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_1024.jpg",
+   "src_sha256": "a02a3e2bf83955da8419355218e3cc6ba66511d13eef87a4e2c5a595563ef8f1",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_1054.jpg": {
+   "bytes": 56498,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "fae6ff58f049b7abbcd67a2b449b6c6ea105f950835a13498fd1b2f93d76848e",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_1054.jpg",
+   "src_sha256": "15587ee65192346eff593065539791cb154fb8d25bb117db3fc04125d0a241fe",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_1100.jpg": {
+   "bytes": 54860,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "5145b7c3481a824cff904b7a0fa1c9ff9607d655d1c7de1f900eb92d15a54a3f",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_1100.jpg",
+   "src_sha256": "9f7efe56b15a91ef30661bff8bb4b1de686063b56c61cbeb4d1f58e0b2e7b1ad",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_1109.jpg": {
+   "bytes": 53428,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "44eb5d2eaa7773cb891672e263e6754b9b0824692c434dcb31e661e389158b32",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_1109.jpg",
+   "src_sha256": "6a99a892751d120c5495a247b778c68dfed9d7680540584399a944d6ffe0a967",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_1154.jpg": {
+   "bytes": 55451,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "b9164734ba7d32dd04821e9fb78cfbb05f02926098e0641ce5958f9cd25c17c3",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_1154.jpg",
+   "src_sha256": "696b3fc63ef624fb447cbe65da6db000713f4f7758f7ea6eacea447ea431322f",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_1251.jpg": {
+   "bytes": 52797,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "1252216d33b2d4d5f8464bfe3bb29eb599093d017bde06668c9200f396c16671",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_1251.jpg",
+   "src_sha256": "b698bb37b6ae0c5c13980c999c461d095f27fa585f7403f527b732a65d855e37",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_1324.jpg": {
+   "bytes": 51126,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "60ffba77a6d79eb13def797a55738c2b254b9e8c3572278fc384c622442e143a",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_1324.jpg",
+   "src_sha256": "8f36e964e554cd9bbe142eeb2b44bf417a17001bd1870bec2b494e0719741b0b",
+   "w": 900
+  },
+  "frames/02_suJBmWNUYZ0/02_1406.jpg": {
+   "bytes": 31453,
+   "h": 572,
+   "lesson": "02",
+   "method": "ffmpeg",
+   "sha256": "d1d04a3bcf227d121b427d0a99d1160269082049696bfc12c2b25c76e82cb05a",
+   "src": "mentor/docs/frames/02_suJBmWNUYZ0/02_1406.jpg",
+   "src_sha256": "71b2e087279a2b812d4c90ba6e6fc232cd33d0b4e51572822e90946d59ec6b29",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0012.jpg": {
+   "bytes": 34084,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "0746148d7693ee67a44a80be387576965b378cd271d4f24d33acda48f86c27df",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0012.jpg",
+   "src_sha256": "b74fdb4461ae38319bd5bed6d8433a74f6544bd79d06c0e65c7fc2ddaefb2c62",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0024.jpg": {
+   "bytes": 35589,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "5afeee3d590b4ce48719389d145a034e14f683440ab9d23e308d67e474b394ba",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0024.jpg",
+   "src_sha256": "4b80820a86f8397439fcf6cac02d247937649ab6b2ae0435012633044b7bbd40",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0033.jpg": {
+   "bytes": 33952,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "9d5cc0344a3b979ffbcc01e71ca5ed15a111fdedf0f1abb38d3189f29f274f0b",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0033.jpg",
+   "src_sha256": "c05aa6f4b61567aa02e6fb75a7111c475c73ea71e74cb0fa4d032d2d5635d9be",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0039.jpg": {
+   "bytes": 34931,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "7eda1a9c2741db9822c67c5a32181081cb4673ab91ca8a1a36a2ca490944ed75",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0039.jpg",
+   "src_sha256": "069061c91ce8e29511510b0ac164048610a62ab79f714050340bb9b666b07254",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0157.jpg": {
+   "bytes": 49778,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "c03e3376404c988cdf594b8515de3b4acfc2c6701850f5cfb443ccf786fb9e95",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0157.jpg",
+   "src_sha256": "c4521432265f23b13dbd4a4af331106c0ec6dd392947b0bf788892a5da81d024",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0224.jpg": {
+   "bytes": 53310,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "41ffaad15b4e24f8dc6243c69dcdba75607c8d5add5d9bf779d502781f441f5e",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0224.jpg",
+   "src_sha256": "1a33aa9e67913b263fd24dfeb4e8eef2d2cf3344360a9b1c839e7f9f3470d0e1",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0230.jpg": {
+   "bytes": 51157,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "bdcd03ecdaef59226eb71007793135af72982a27cc63ca0d51c03a47cbd956ae",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0230.jpg",
+   "src_sha256": "9bb789e510ff94abe61d8ab1cb69723d022d7ad75794b8735274e42c98b63149",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0309.jpg": {
+   "bytes": 55053,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "c6f41920bac321030e771667a0471cfda169baa1e3bf72a0105576f527ffb5ab",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0309.jpg",
+   "src_sha256": "d7705d2a5999cd7263506c1a6f25895b0346c02ce1d2f0480e128180cb754a45",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0315.jpg": {
+   "bytes": 53927,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "34f30ef409037664536b7bd3b54804814e36165c6cafc356dcaac7bb5505ea9a",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0315.jpg",
+   "src_sha256": "f75f6eeb382ca31bc129fc41b95ec71f89770349222409bc5a01cc921f41afe7",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0336.jpg": {
+   "bytes": 52438,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "7b200eef277f5b1c4da3d763c8ff325a53f302994ba8fbe9618865a8a9dda916",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0336.jpg",
+   "src_sha256": "c19ec57db1023fae41de78898a9f78a9f142d8c3c6b9f980132b37fe121aaab6",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0421.jpg": {
+   "bytes": 53549,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "50836d1fe01c50b0fa2ef043d3feb735a0792e27d84ab3cae481ba3352867ee1",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0421.jpg",
+   "src_sha256": "7d7f8c50d9a04afdecac045dd61be50f48b5146424d6c62b10616956e606fe3d",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0527.jpg": {
+   "bytes": 58020,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "0155bc6450b56d8a8f1b475bddd76e9f23a535747d59e2ed974804544ab09dce",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0527.jpg",
+   "src_sha256": "b2c476ed3203b36199fd0b8c28bcd38ee1171398a426d04ed46b676afa5f3758",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0612.jpg": {
+   "bytes": 55358,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "923420bf65501c5b1ed2f5d92dbc398bcc866094521d648a6583cd91cd831181",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0612.jpg",
+   "src_sha256": "f63919623c6079ae9276b757fc24da5628c202b85f23290073293c7896d06185",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0636.jpg": {
+   "bytes": 57469,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "8a42f562de7374020bec826840a2e0c3fdd842e0ddd8e80e5f12774d7bcc22ea",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0636.jpg",
+   "src_sha256": "c7cf3164772e62a2069ade0e3ce0440f4ff0ce6ef7f6df37e0e721634250b7d6",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0642.jpg": {
+   "bytes": 53819,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "7b869f90bae8c6516f8182bf0dba0e487286638b09de8e80f2c776add5a8de7e",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0642.jpg",
+   "src_sha256": "13ce3d2839a15489701e97cd82fa9d4f95a0b6cb8a0b9585f52fda4623eca836",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0651.jpg": {
+   "bytes": 59935,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "7ae2614fef46802495e3a33f2b31a4bce242927779129b674d2b88e832833f46",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0651.jpg",
+   "src_sha256": "da5d7a13094333cd875c5a5df90cf805009467fefb7ae44cdc2bad5b494a7806",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0700.jpg": {
+   "bytes": 57035,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "60373660473621e422a91b04b5fb48aeaa99f48f7ed2aa670838289bc8c42778",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0700.jpg",
+   "src_sha256": "5daaac9940df176e910aa6249b9f34c748cf83759053840fcd28d189682556af",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0706.jpg": {
+   "bytes": 56787,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "87d1bca7c3f77abde073dda1a226ca4ee718ddff31fc039c8521a01c1617dceb",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0706.jpg",
+   "src_sha256": "1e68e7632c3d06e1daa47a7b242de03d9ca204e26661fe76b7ca28eb60c7847a",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0718.jpg": {
+   "bytes": 57872,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "31c6bb9fe4b79f19168417fe96ca95d8481a231a0611ed97ee554b7bd2862de7",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0718.jpg",
+   "src_sha256": "72a1c0bb467ac44741890d28ed23cd4ef15c2dacca19dff281990c21f8d9aab9",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0730.jpg": {
+   "bytes": 58070,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "2e6f6546439655573126626e3feeb994319b79baaf09d6c5d23fa25052effdd0",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0730.jpg",
+   "src_sha256": "7c08db86d26ea819abfca559bc0ae18184e620f8287b83091bcf279417eea6eb",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0739.jpg": {
+   "bytes": 56878,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "96801f8ec3cc8b200c54060a634f0dd81949d217242750b8d19863585be7c3ab",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0739.jpg",
+   "src_sha256": "5055bf7209897252b206dcc6c594311969be1f26132d4dc84da6b909238398bd",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0751.jpg": {
+   "bytes": 55337,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "6d54f50a606014a6a0505418f7b2ebbba0f5e2ec94a54a68442a42cf17bceb97",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0751.jpg",
+   "src_sha256": "f02aa4aa8f1a11de3caa6127407bab9aa2029cdd5c026ae0d20396f6ebc7128c",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0806.jpg": {
+   "bytes": 52567,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "d50214c683a1fdcced684795cc0def0397502a11f2094472797daff2dd989251",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0806.jpg",
+   "src_sha256": "c95fe9cd322aebd50476093fb53d13e816a2cb2d21a6ab34ab8ba3d93c34cca3",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0818.jpg": {
+   "bytes": 53183,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "0062f491a2c50c87ad111c0d3dd264ecabd20a26730759f52a565cee5c176063",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0818.jpg",
+   "src_sha256": "ca1ccbcdcda29c4348d5cfd76053ef9c9e08971aacfd325833115ec30662a919",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0836.jpg": {
+   "bytes": 55879,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "2f2de445bce82b000bb337476ad94a16213ccf3662db0c1df0aa89cc9b858490",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0836.jpg",
+   "src_sha256": "67382d5b9d20b5d6f4db4ca0261b4d7dce665c06fe8ffe0b42019fe46d0b9f29",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0936.jpg": {
+   "bytes": 45632,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "1541e9a9cdbe2e7af403c048a9ffbb2c3ac3340d01950ad693c1372bfff41ded",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0936.jpg",
+   "src_sha256": "814c3948c6b095725204a7feca63013ba805a06e1063aba7d927398fb8418c21",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_0942.jpg": {
+   "bytes": 54746,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "e85d1700948926a2dbb330c1b8801712b76380c381e946b09e8242fee0519579",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_0942.jpg",
+   "src_sha256": "888f563b302eb5a169d63fc7d04e43b49d257bd8fe9da4b92507e627b3e0004b",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_1021.jpg": {
+   "bytes": 54180,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "00dbaa1b2b8c266dabdeb7678ded86eb4668da90fccc1a36aac63115bcee6244",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_1021.jpg",
+   "src_sha256": "ed4703652afec46e4563c3168e81dc42c5aa79c450c964e7c22f591ef9858d92",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_1048.jpg": {
+   "bytes": 53126,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "9dfbf5f5ee5fcd61604b8fedd14c338e652cb2f40f1c653196b74caa8a0f08ed",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_1048.jpg",
+   "src_sha256": "1d2292aaa392a4d048dc59f25e64009d11045ee737a0d40c29bfefe35148f65d",
+   "w": 900
+  },
+  "frames/03_ezN3aC36340/03_1118.jpg": {
+   "bytes": 54972,
+   "h": 572,
+   "lesson": "03",
+   "method": "ffmpeg",
+   "sha256": "e6aaafbc9767b04602981e6a0f0c1f47a74d9498fa5e488f1d1b9f9538f5863b",
+   "src": "mentor/docs/frames/03_ezN3aC36340/03_1118.jpg",
+   "src_sha256": "4979c280d2d8b153fd7000a1336ae6ffb6c31a9ed04facde056c58a05d014a29",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_0000.jpg": {
+   "bytes": 38868,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "dc38d20052c39a89035dc5eed0c7d246165b378748066dea72c049fed48a624c",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_0000.jpg",
+   "src_sha256": "22016d2fde3be338fb33101fb4bc4bcf7d56d882f2ba07cb1e2aa6376185132f",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_0045.jpg": {
+   "bytes": 39841,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "df7fbbf2d650650e2de381be900846193f2dffb0e726e857fab89322a1a19311",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_0045.jpg",
+   "src_sha256": "b4fb2a8f7d1e5c4d74128a700cd818486d29c5c1eb2ee76e7fb05bc048036210",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_0130.jpg": {
+   "bytes": 43740,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "0a43231ccfdcf009e88d6a63c51fbb7e84fdacc201a1704df813b1fce1bbaed5",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_0130.jpg",
+   "src_sha256": "2ddad87e9a267cb9411c685eb848731ff011a6dc7d0eb1a2e493d47932f8e545",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_0215.jpg": {
+   "bytes": 38737,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "335d28f69128fb5ebcc7f94615609cd87fe5be0b3c986e8c6c75cfdbf3a16821",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_0215.jpg",
+   "src_sha256": "93773d9edf50c4151b879c82da4e2e9626efb9c0167a608ca3e8033d46af2a7f",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_0300.jpg": {
+   "bytes": 42987,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "65278fd7aa9b7d637657e4a67b98b38b67a2020f93da0ed403bec1401a75dbce",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_0300.jpg",
+   "src_sha256": "3a83efc3cd0737bac6aa6074df8a03a31cc0eb69a910cadd8a009bd5ef40f400",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_0306.jpg": {
+   "bytes": 42438,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "8098bd44020d91006a92de2143a2339b95dbd19042f1d227704c9a12c9bf5122",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_0306.jpg",
+   "src_sha256": "4b7316a17541332763288a185407f97c858159ac8e39b168eb54ddc47109d505",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_0312.jpg": {
+   "bytes": 42679,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "ec86ca17ff2bfd9a336bf8aef7a0417a07491fc0958e3178d012e6133194d677",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_0312.jpg",
+   "src_sha256": "4a313478dc4937333e6be67d45312d221a6ae7c2dc61a6fb553a982535bde97f",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_0418.jpg": {
+   "bytes": 52853,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "d412ce4afc75919aa95493b276917b3557befaa83cd85ce043cf4d9adec447b1",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_0418.jpg",
+   "src_sha256": "1bc1d78f095a9cae5a444400c3f09eb04da9befaeb884b4caca371fe31eef917",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_0436.jpg": {
+   "bytes": 49237,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "5addfc8534520ecb2d9fd23590b88b571c829de6128887fa3d21c6d386e0cbb2",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_0436.jpg",
+   "src_sha256": "9b30476d45a9990ded8e43aef79bced465653a33628e293cf66f1f829d0ec576",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_0515.jpg": {
+   "bytes": 51082,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "4741f4b5d79349b4053ea261b7b536524d18d3186d8a666cc6edd65ea1d029eb",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_0515.jpg",
+   "src_sha256": "fa45d9f191f5672091ad331bb6bcdfd5141b09d72b39e11010f17388f55d1fe0",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_0633.jpg": {
+   "bytes": 54442,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "26d8ed9c710dece66690ea086acb4f807bd5bca8baf2cc9ce5b9f134a3b46ea0",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_0633.jpg",
+   "src_sha256": "a17cdb95959d66ef35b5e29058141c81a35acde069bbe1bbc1c8156842be832f",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_0718.jpg": {
+   "bytes": 54824,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "ba4cf56512ec50aa0f2771b13735e9ccaddef2cc13f6f72bc7c30366217e1e78",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_0718.jpg",
+   "src_sha256": "0bca44b3103b2c3ce874f37dd9a18dc900e9b038bd7fa27e606543b4d7794345",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_0800.jpg": {
+   "bytes": 50470,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "9df885cdd1dea61034cc2a2ba5c8e667c303962f904b059acaff12e7ee5c3a75",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_0800.jpg",
+   "src_sha256": "1d12d5e1aac683d1afdfcb37ca56e320a0752de68bbb05a8b895ff8df164b67f",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_0815.jpg": {
+   "bytes": 49285,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "f1f262562debf207b46c61251ca5d492ad9c350895e4091ff61e82ff89fe7c81",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_0815.jpg",
+   "src_sha256": "ebf7877fa2429575a9e0df5bdc78a251668167c474166cf856157be777b9cef0",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_0821.jpg": {
+   "bytes": 36499,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "a294cf9ab72f17dfa81f3bfe60f6149ab316a31a719ac3620be784a5e7db9b0e",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_0821.jpg",
+   "src_sha256": "4b238ef376d11607d8ab5801f049af97554a8a0e9a519bf53d8b78ee8f5a231a",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_0906.jpg": {
+   "bytes": 43399,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "2d7036d6fdb128f70ad405a8dc74abf1c310b8fdeb50ffe5b1c39028f8a92360",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_0906.jpg",
+   "src_sha256": "ea439169c6fdfd664bd1a0e5125c7f7b0c3340681c1c622bb9e825ca6ffbee97",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_0933.jpg": {
+   "bytes": 42539,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "26c170e033a836e9e2191840df4562a59b108fcec44929abc0792f172c15cc4f",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_0933.jpg",
+   "src_sha256": "9c0b3de6d7be8e7237778d4804b3a2f4c8eddc1958f368289a3193d2c2cc7c4b",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_1003.jpg": {
+   "bytes": 44242,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "e3b2b29ddfccbdc369d7dc7e9a29eaacb6f39e2a210bdd80aa82845580a4a4e8",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_1003.jpg",
+   "src_sha256": "293e024a2b2c262f378ee0bdee22e9ec8b6351142cd9692605652dbfc2808d2f",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_1048.jpg": {
+   "bytes": 43461,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "48362fad2d7503568a40eb18455d2b3c1dab337787328ad6a4e70375c15bfe98",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_1048.jpg",
+   "src_sha256": "2ded1517cab8436c27575b3bc8fa5d2f91b6d3115e76ae352ce39032219bc6a1",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_1109.jpg": {
+   "bytes": 41771,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "cec339ca281e9018c4551e1a33c16ec234309c4f2275edcf27ca194de0f8ed3f",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_1109.jpg",
+   "src_sha256": "c6235e3d0dcecb80787db5fb80779a9571cf10aacb7dfa231ef2f951b39a4171",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_1206.jpg": {
+   "bytes": 49832,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "908ed2edc2d072620f41d8dc6a13243caa37eb894c85d0e04bd7966566e6b950",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_1206.jpg",
+   "src_sha256": "7bc8c3b6e3258fbd0e06601ad41f27fb2a78e6d4b43db3284350f32202862b86",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_1245.jpg": {
+   "bytes": 50752,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "2be6c753e1ae7c6419435d6eea1fdf47a7da143a64bf8a5c686b0c23093af8b0",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_1245.jpg",
+   "src_sha256": "4f7398938eeac568825332568cf7e7436bd7602c0d2ffe70d9c18e07d3b26bd8",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_1321.jpg": {
+   "bytes": 53522,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "52127deaf2e7d4703d2d7ea363ed9cf9db214cf509ba1d6584caf36da2c98b53",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_1321.jpg",
+   "src_sha256": "6257e97dc9e5d9313a4e55c11fb6ad84a695e1d47d968d1fed4a17a15dd50341",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_1327.jpg": {
+   "bytes": 51220,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "e02937e9533f7f70a82efa8cd32e535b6023ce0ec322b30d74fa7240efdea1ca",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_1327.jpg",
+   "src_sha256": "1c4dab136200b090b26c889884e278a10e4a3349d7d748c2d9526853aca38441",
+   "w": 900
+  },
+  "frames/04_5ex-ku8A8FQ/04_1424.jpg": {
+   "bytes": 52373,
+   "h": 572,
+   "lesson": "04",
+   "method": "ffmpeg",
+   "sha256": "ac961403c855933f76fa5c9cf5526fdff851035361f5c24a53d6fe35c8bccaaa",
+   "src": "mentor/docs/frames/04_5ex-ku8A8FQ/04_1424.jpg",
+   "src_sha256": "9e153735073ed7b2882ba01bd464339dedd27cfceb8174bfe1c65f5e72897f14",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0012.jpg": {
+   "bytes": 47866,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "049d15621c0fd581b818c12274fd925c0475717e4dbdf7f75ff96635ebcfa872",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0012.jpg",
+   "src_sha256": "1ab4aff5b00e825bbe4f143b4fcd22c82aed5bfc0ee7e64077b7d80ef8e6a788",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0018.jpg": {
+   "bytes": 45212,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "091fc7a329665f1b7ce8c4aed780be39801a2caea359110c5fd1f8aef217fa33",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0018.jpg",
+   "src_sha256": "d928ba3a2884cd769fc394115c5ecde1114ac4d4a4f6df5078baaebcb4831971",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0045.jpg": {
+   "bytes": 51558,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "19740807700b83133b58671cc6af6416d0351fa385034cdf27639c4208ade902",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0045.jpg",
+   "src_sha256": "7d987c3451aacaf31070a771b8e1a502e8d5cc62a0b41dea6ef507c17e094f79",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0051.jpg": {
+   "bytes": 48481,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "13886b092794526136103cfb73bf150686e93994e7e24a3a71b6a8d4124e431a",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0051.jpg",
+   "src_sha256": "616b57ff9933398ba9b49cea094bd6169c9307f512dec22bff003942ec186088",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0136.jpg": {
+   "bytes": 47950,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "4168f740c15d086b23cfba66679e9eb0ec277fff5a3e3ffd38ad20e545b19fef",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0136.jpg",
+   "src_sha256": "2b5b6cf299b9956fbf49c90be9d67c42cd9b56e9f31a33521edf63aeab1913b3",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0221.jpg": {
+   "bytes": 48405,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "34b5b6287de36afa7213707f9a5b94dfb271c44272bafccf2cec1062013f6036",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0221.jpg",
+   "src_sha256": "f4cb9733ef3bb5455288862429846e9e0a445ab8a027deaec05b07b581c5bc3b",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0306.jpg": {
+   "bytes": 49481,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "d29276f1c448200c36bfcabdc1f7af1afc0816dcee47343479ab4cb7902ab01f",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0306.jpg",
+   "src_sha256": "5f9c2933727b3732260653103aefa1287694f05c2666d3be9990952bfa6836db",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0339.jpg": {
+   "bytes": 45937,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "b2993cbe46baec9a0909c4b4f3f44f1f1625e1c4375749f6fb96cce7ea5f9f31",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0339.jpg",
+   "src_sha256": "a28dd59686e23eaa67ea560c6c4a485055ed56812015470b8283eee45fc31a6e",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0406.jpg": {
+   "bytes": 44889,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "9281007eaf9327765515d72b544229196acb9319d2a116ee768a7ed56a5658ad",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0406.jpg",
+   "src_sha256": "5c3613bb70f41597f588da61425dd8801df9cb29c25283d3dfaff0a5f26c8763",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0427.jpg": {
+   "bytes": 46102,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "20778ebab9ffd49a97777938b3775443943e57c6aafeb5dfb303c32bb6468b9e",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0427.jpg",
+   "src_sha256": "fd4b16624fe377f073405b390618364e1efa260635cb3cfec951b1c353d397c1",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0439.jpg": {
+   "bytes": 45645,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "ecaf1d1aa322e49b3ee017e80a6152e3161a0c632f7595d37fd434238528dc07",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0439.jpg",
+   "src_sha256": "d71791797dd3d4a53ab12a6f8d7279bb9754de8bf8bd3118baf6654dfd329703",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0518.jpg": {
+   "bytes": 51227,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "40d812fb8dcd07483f11a5967c8d93a9280b80cf1c1b017457bce08e9ec542f9",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0518.jpg",
+   "src_sha256": "92d008587f3f30d5c392e502a166d9579563b67841e48b936e4ace04241b67a5",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0603.jpg": {
+   "bytes": 51193,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "7a40e0caa956a109a88550516fbe411e69d9e79c169e9ca152fe0f8ab4b871f9",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0603.jpg",
+   "src_sha256": "ec2dd65f987899207320413955e731d853b02b1c3ef5089addcc736c15fd0281",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0654.jpg": {
+   "bytes": 49489,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "7ef12f6c5927884cf90791943cec85d94a3a411969db3bf039517c403f149b0e",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0654.jpg",
+   "src_sha256": "2bfef5eb3a3df0f122cb028a22fa279809099035581acbb9039dd7708616aba3",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0700.jpg": {
+   "bytes": 48095,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "001af39e32e67ea180bb9a860bceed3f21c68c1667a2012c424a49d9f4acc159",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0700.jpg",
+   "src_sha256": "f2140148853bb7729d73c7a19cdbf309aba20898068c4af469a94e18ceeeb287",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0736.jpg": {
+   "bytes": 53175,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "a551f5700ed4de89237c60a9719cbe4146ef606022957b3ad63a3c8ebe9b5317",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0736.jpg",
+   "src_sha256": "f05813761c31d5258596efaf23f53d5a5c17c461e8f4878a269970ce93bff575",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0806.jpg": {
+   "bytes": 57740,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "43836d814892e432abcfa7e0ca4e5ae9f9700163499acf790d831f9502dafbc0",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0806.jpg",
+   "src_sha256": "2ecb77edb0ffdd0a2b87c50ce0119f35f727b6fbfc69c542d12fa1b0555771b4",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0812.jpg": {
+   "bytes": 56047,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "149489b196be7f8123e5b11516f9341725d2353e5f51abe002c7c1b4273588a9",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0812.jpg",
+   "src_sha256": "392769ccee4400f919774a0bc99128eb44baeaa2e3500f5cebbc81a66fe859e2",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0824.jpg": {
+   "bytes": 50605,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "8d4eacb3da27831391b58aff4d4bb49e85fb41d9ac6e38eaa57034bf3c3b65fe",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0824.jpg",
+   "src_sha256": "b28bda177d28f423fe0f7271474b95f9ca1dcd0527f22b37098982c6af2d0b18",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0836.jpg": {
+   "bytes": 58507,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "b5556efa26ec31306792b61c03bc06e2cd4721f1c748130089afac62c1d90bb2",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0836.jpg",
+   "src_sha256": "dc3357a77b4c72af344c6f8607ef28e85d72719feb047840b8495412347309dc",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0848.jpg": {
+   "bytes": 60302,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "9150e8cc32fb41ed7e323ff474518816ef3efcbe705bcc81643fef4b22419b33",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0848.jpg",
+   "src_sha256": "07528be3619ce48d1fd777159027dce7a5c3b6220f33ca27a2b48628989011e5",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0900.jpg": {
+   "bytes": 57295,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "b83de2a7b96b5dd6679e6665debedb4977598e2f83582276d863b98cf3c18385",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0900.jpg",
+   "src_sha256": "80351b144fac2eccbfd0157edc6c319affce22e5653080b7a6f6629a2336d78f",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0918.jpg": {
+   "bytes": 56481,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "faef225b11f1803739e800ed9fefd5b2767d29455534d64aa44c75b709188885",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0918.jpg",
+   "src_sha256": "d018735bc359267d0714a939e7978d034740fa07fb1bd1428a0fda272a143955",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_0924.jpg": {
+   "bytes": 58549,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "63912f64d184a85bf6f4548078d762975b8685f5985c2026eefdef82852ebbd0",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_0924.jpg",
+   "src_sha256": "8577642d470fce6ef9ecd124bf6e7d88422eafb8cd993fd33942818227fb5302",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_1027.jpg": {
+   "bytes": 54298,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "93951443ae4f720a8565cbc6a70bcfd2d42e5b9f877d6a3c8e25e2af7b364705",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_1027.jpg",
+   "src_sha256": "b78a30f35f93865c3dc1937f097acf35b022ab1220467109681d7dbf8a09be5d",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_1033.jpg": {
+   "bytes": 55335,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "df8f45027fa4686664c6de7d760add7cdcfc3e14fe740961b28e8b56b729c01d",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_1033.jpg",
+   "src_sha256": "0c25cf6356457f8e702a71a6a23b194bff2f41dac4cc7b43c762c9aace5b0c83",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_1054.jpg": {
+   "bytes": 55313,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "4b52b790c3bd07f802f091c6a38a957bc1d569c467e2c4dfe2d8cc1ce54cd0c1",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_1054.jpg",
+   "src_sha256": "6be6b27d7238a62395ffabbbb85c39876aa1fd030a0c027233ae450b21496f43",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_1218.jpg": {
+   "bytes": 56117,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "a9ce64fb1f8c6f0945de306acce6c6f6246f36c4e91cf38bb7b9bfa31d40c98d",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_1218.jpg",
+   "src_sha256": "c2790fc49dd84bd17ad550c723b3b6710e48359e5857b769d728f7c9be163f54",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_1230.jpg": {
+   "bytes": 58405,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "ea6261534a06f2033947f8b425588c485b86a88e629f34146aa902509cd81a6f",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_1230.jpg",
+   "src_sha256": "53ef4bb4f009c3379ce9fb94f494995849f9b0686710c523f3a651a47ea2932b",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_1236.jpg": {
+   "bytes": 56937,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "e11fc4ff939e062c6d1955cb9b9f7ec0bed1e113530ea1d88899627efd06b3ab",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_1236.jpg",
+   "src_sha256": "9c2487550177ce4bd2944566b8d6c9a039132bcfabfa590d344acf19d891ee74",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_1312.jpg": {
+   "bytes": 57011,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "7cd33e0f6ca210054e7dcc0084476d1f7e5bab0f84bc99fb4f2adf4f58218a8f",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_1312.jpg",
+   "src_sha256": "6aa785b3b416cbc63eaf3b8f5aa5cce44c195bb669984e11a5956603f89bce34",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_1339.jpg": {
+   "bytes": 56298,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "ebc1123316b88eee611465f32e075f16b4de83ad7960225275ee7dda0c5b887b",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_1339.jpg",
+   "src_sha256": "38540c31fa128867b311a72809a0cf1e80c41fc1a6a28cdadd440758de54895c",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_1354.jpg": {
+   "bytes": 57579,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "49f513defbc65b94127cc82c8c42a7687871097e6eb65868789b65bffae52870",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_1354.jpg",
+   "src_sha256": "02615a0d643d4a2c1350be7a961e5eeb34f27d695ed8d2bf87cac4ab3f54a37d",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_1430.jpg": {
+   "bytes": 46240,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "e17735cabfaed1d9e26b28f1ea7e44e8e3511be1cce54183cd16026ac8a6151d",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_1430.jpg",
+   "src_sha256": "81cc1b5e4f0b46b6947d7024062cd2cd29393d3b23eb262f2aeb8017f1d0a56f",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_1436.jpg": {
+   "bytes": 47472,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "f0d9d06bb68bad3fa18977b266f734b220d4fb540542732b084a8ccc4a3facc1",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_1436.jpg",
+   "src_sha256": "df643746f32ff4f17b40c12f2d39b455d3da2a31a1f0d07c8fb5b55d573bfc3d",
+   "w": 900
+  },
+  "frames/05_r2qrLk6Bdao/05_1442.jpg": {
+   "bytes": 43031,
+   "h": 572,
+   "lesson": "05",
+   "method": "ffmpeg",
+   "sha256": "7393da5a4934fef9a14a46da4fc54d59f4f23aa2b3831647a29dfb044644afc2",
+   "src": "mentor/docs/frames/05_r2qrLk6Bdao/05_1442.jpg",
+   "src_sha256": "182f2760a9ddc76cba7a941f45d95a1d97b9c2e12c0eaa290abe54f5dcb3605c",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_0000.jpg": {
+   "bytes": 46710,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "62c89571245d6448fd8c6b83b460ce84d6f842e37f6de43f63d256b3c137286d",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_0000.jpg",
+   "src_sha256": "149e6247baa05fe2b569a19d192d3dd7b8b8bad08cd398049d984585803b33ba",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_0109.jpg": {
+   "bytes": 52545,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "fc4fb3d28dd0c0b23cc3fc4e8731415b64412875f152c2fe3b35222e2137c396",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_0109.jpg",
+   "src_sha256": "445a9ff9a147f94afeb61bc27852c7c7505ea42621ad18760b258ed74448e814",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_0118.jpg": {
+   "bytes": 51476,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "2cb7f56415892c9506882e936847af660368897023d1a1da5e2987bc6a10bb7c",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_0118.jpg",
+   "src_sha256": "e688e7176c1408e14035949b7c171ae6449b5e0d3c2cbe80ded5340585e10d47",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_0203.jpg": {
+   "bytes": 53249,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "8e33c803fbcd6a2bd743a809ba8ecd534fb95ac84463ea5c1394fb9ad42f414a",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_0203.jpg",
+   "src_sha256": "e3f83f1a3fb7590e75615b74049eb4fab6b21249ba4dd307f8accf9a5f4b082e",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_0257.jpg": {
+   "bytes": 48826,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "81a4e8d1c8374202e36eff64c929a7462ed7e58e22710c3d3734d6d3f8814e03",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_0257.jpg",
+   "src_sha256": "e644fbcbfdc10016cc6cc52236f567ecfd65924c574d8fb9f215b2c250212b67",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_0339.jpg": {
+   "bytes": 32299,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "6ad3e65e136bae369e90eb88a4e04cd0056040300e07c653be74685b90da174b",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_0339.jpg",
+   "src_sha256": "b97ac4a607615498d9986031dcaa2cbbf5e7000178707dba5616db4834f37a9e",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_0424.jpg": {
+   "bytes": 33562,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "8c6d5ef884c0a76cbdf1ee7bd9ea849497bd49989cd46fa4106444ce2ae06ba1",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_0424.jpg",
+   "src_sha256": "bb00bb8f35c8a337d8f13d3e4393641786397676a57aeccf0852bf151d73658a",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_0509.jpg": {
+   "bytes": 33709,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "e2fd0315a26baa91a8d6c65ca4dabf0b28fd3c4b21ac53fe896854c18753ae07",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_0509.jpg",
+   "src_sha256": "a8f0e64dcc6d6c56719a72182ed3c904f54fe0fdaaf589ce0a5853dbd6a0bb5f",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_0600.jpg": {
+   "bytes": 32732,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "86a15512f0551fba8d14e6730424b8faf556593a34be7c7f1442648b1a640298",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_0600.jpg",
+   "src_sha256": "aec945e47e0c66491130afaf9a77b795846b5feb93721f9713a45c441d96cb0c",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_0633.jpg": {
+   "bytes": 42800,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "85805c3760e4cc912ed52b429970a5c2028973c87bf746e26ed03cfda0ea7c9f",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_0633.jpg",
+   "src_sha256": "86696a6719abac6916d54d395cd1186270811d8c0e7a84a879e70113a7bf69ac",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_0654.jpg": {
+   "bytes": 48530,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "3842433617655c47ad293dbf9917e6599532e1ec03dbb55f39ccb6ccb048999a",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_0654.jpg",
+   "src_sha256": "e497ba970b8ca7152804499758e1b7cdd6c0f31ea3b44abb2eb21e20132ee7e8",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_0751.jpg": {
+   "bytes": 52973,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "27bf5498f4a496a3b8fd056acbe5e8a9d1d4a88ad697f07d8ca5d7a4b673d07b",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_0751.jpg",
+   "src_sha256": "80bbea83f00d23ad1cd7a0a47383c1201a53437ea635efa7a2a9f8f0859a641b",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_0854.jpg": {
+   "bytes": 48764,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "c0211bdebe169115d882f2791db4e5432359fd6ab0ffae44f4427947885a5558",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_0854.jpg",
+   "src_sha256": "8eed7724784a353e45e9f7cba128f76e28d63c32f930e9d90217b8d9985f1bc9",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_0939.jpg": {
+   "bytes": 48032,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "d359c92c51a8c7ac5bb4b883ded671a7e22e7e7e9833c2c1c9751b3ede1228e8",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_0939.jpg",
+   "src_sha256": "226cb232de1a2a5c8fa3ea553ca3abd9a6883b5599060330043b51adf1d3efd7",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_1036.jpg": {
+   "bytes": 55881,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "3c2a54ea3f6c05d0160bb20b38561c6b8dbde7e521de6c43c833ab8c579ccf2d",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_1036.jpg",
+   "src_sha256": "149218f381963820d9675057f576ef1617ca62c64ecd22b5e5014d119f8b99cc",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_1054.jpg": {
+   "bytes": 57747,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "4628d083f48f76d40a43fb5f79e312b84ece3410b2a1b953a36b4bcd2964b65c",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_1054.jpg",
+   "src_sha256": "bd1d55988c27cd426a98fa7290f597d7ed58e629eb21c5fe9fed350d2c0d79b4",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_1106.jpg": {
+   "bytes": 60665,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "b3ac4d91013a385dd65d66b7a652265ad4aa667ed43050ca8ab74c5c00f4cb95",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_1106.jpg",
+   "src_sha256": "0c29b02be011a9285a336146b03eb6112dd95eac585740fda6e171768434f4ae",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_1121.jpg": {
+   "bytes": 56731,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "cf80cbe0af63d51fed4c7500691f2d155e39453bdbc750b8aaae521f91b3dbd7",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_1121.jpg",
+   "src_sha256": "71f50c2d7c1e7c2d18e666390bd14b679ca5e8d0e693df9739641505c84e6dda",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_1136.jpg": {
+   "bytes": 58866,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "4f68a4965b8331d19b69e6119c88ac2b97275a16cd4057f48548fcd3dae57ecc",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_1136.jpg",
+   "src_sha256": "8ea60e7f87c38593ca767ea6c11ddcd0839ea78054f81f1ebe7a8b3790f30e1c",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_1251.jpg": {
+   "bytes": 58473,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "81876cccb479ea0ed00b53e2cab24290a587cc096cfde7f19baa5c06aefd50dd",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_1251.jpg",
+   "src_sha256": "3cb2c982c71f17f4f444b0eb3f78c333cf271c1a2ab239d67219791daebde2f1",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_1303.jpg": {
+   "bytes": 57833,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "bd89b6491d3afcd45d51983549153d3f1bd8dd8e1a73d9c34cfb84d6e8393fbb",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_1303.jpg",
+   "src_sha256": "e4219d5e45c54dc2288eacea56e19f4ae37819c16a6af85c6dee3cd46bc1239b",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_1333.jpg": {
+   "bytes": 56399,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "de0d45221ae492ac4ca373f72842cad84a848e48c8698430a22afa79e27ead81",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_1333.jpg",
+   "src_sha256": "05e62f78af1fe1b6cacadd9e47084d447196692b798988a8e9b7fb078e4057ea",
+   "w": 900
+  },
+  "frames/06_pWGbtWnlHAY/06_1415.jpg": {
+   "bytes": 55176,
+   "h": 572,
+   "lesson": "06",
+   "method": "ffmpeg",
+   "sha256": "e3e863bb897efdd1df9a443c4786b3b30966fc0b8323a9818f237885124625a7",
+   "src": "mentor/docs/frames/06_pWGbtWnlHAY/06_1415.jpg",
+   "src_sha256": "29b5770673b10b2bde4f2f6ca48a4cea2538750c6b4094f61dd38c733c5cbff1",
+   "w": 900
+  },
+  "frames/07_aS9rAc_-dQU/07_0045.jpg": {
+   "bytes": 57871,
+   "h": 572,
+   "lesson": "07",
+   "method": "ffmpeg",
+   "sha256": "11e0fb12d217e888df6ee9efbeea40005691d830a0cc7c8d58d80a3509ae33a2",
+   "src": "mentor/docs/frames/07_aS9rAc_-dQU/07_0045.jpg",
+   "src_sha256": "a2bfca47e550f8379b8ba75b30e470e338cc784b60823206113af2d0086ba4bb",
+   "w": 900
+  },
+  "frames/07_aS9rAc_-dQU/07_0118.jpg": {
+   "bytes": 53212,
+   "h": 572,
+   "lesson": "07",
+   "method": "ffmpeg",
+   "sha256": "30e66c4353486decda83bfac23feefc014a33bc3c56484d9cfe460f837731b3f",
+   "src": "mentor/docs/frames/07_aS9rAc_-dQU/07_0118.jpg",
+   "src_sha256": "5c7c26f21e017c53c66dad10b7901de5b0c2294d4208b5de96ee22ab0ff7d3bc",
+   "w": 900
+  },
+  "frames/07_aS9rAc_-dQU/07_0203.jpg": {
+   "bytes": 53706,
+   "h": 572,
+   "lesson": "07",
+   "method": "ffmpeg",
+   "sha256": "9282111b1dabd8fc78620c89fa0a6db69951a7503de517bc56a402c8c9b8cb5a",
+   "src": "mentor/docs/frames/07_aS9rAc_-dQU/07_0203.jpg",
+   "src_sha256": "f3cd09a80dc47a27dee989c12ea6a3076fb69485151025d3cf7e93441e468da6",
+   "w": 900
+  },
+  "frames/07_aS9rAc_-dQU/07_0224.jpg": {
+   "bytes": 54198,
+   "h": 572,
+   "lesson": "07",
+   "method": "ffmpeg",
+   "sha256": "9c5d6e3e7cd0b7d2fc39a203f6f50982116c7ea9545c3e41b8b2622b058a53c1",
+   "src": "mentor/docs/frames/07_aS9rAc_-dQU/07_0224.jpg",
+   "src_sha256": "e5855f850b0bf0b6a5d12f4459d60d864a2e97da01586ed1cbab0349ec775c19",
+   "w": 900
+  },
+  "frames/07_aS9rAc_-dQU/07_0254.jpg": {
+   "bytes": 55142,
+   "h": 572,
+   "lesson": "07",
+   "method": "ffmpeg",
+   "sha256": "3bdf9ffd22240c180020c451e8e2af39da6b4d94f3c3f01b860bc6ff9cb2041f",
+   "src": "mentor/docs/frames/07_aS9rAc_-dQU/07_0254.jpg",
+   "src_sha256": "44c827474b58b6185073ef9296d37a907345b9e96275f8ccfa13c8038519a245",
+   "w": 900
+  },
+  "frames/07_aS9rAc_-dQU/07_0318.jpg": {
+   "bytes": 57184,
+   "h": 572,
+   "lesson": "07",
+   "method": "ffmpeg",
+   "sha256": "7a72d1e6ce5d90c6b2e0744dc509a3bd8030cb01e6255dd706d4790bf37c36d5",
+   "src": "mentor/docs/frames/07_aS9rAc_-dQU/07_0318.jpg",
+   "src_sha256": "f9220b54fd3473063257cd615f7f3a3b16ab3626f8b4e8100f2f4aebc179b0d5",
+   "w": 900
+  },
+  "frames/07_aS9rAc_-dQU/07_0330.jpg": {
+   "bytes": 57938,
+   "h": 572,
+   "lesson": "07",
+   "method": "ffmpeg",
+   "sha256": "448c441cd0a6821254c75834fb610a99695133083db8bd9a50b4bba9eb00267c",
+   "src": "mentor/docs/frames/07_aS9rAc_-dQU/07_0330.jpg",
+   "src_sha256": "b2025239ac8eefadd8e0f361c4a5755985de02a412756fa815f7f65cf0941cd5",
+   "w": 900
+  },
+  "frames/07_aS9rAc_-dQU/07_0336.jpg": {
+   "bytes": 56270,
+   "h": 572,
+   "lesson": "07",
+   "method": "ffmpeg",
+   "sha256": "9d4a6bee117b862442738a8a476fac89e976693d58c4dff80fa43dda71b05519",
+   "src": "mentor/docs/frames/07_aS9rAc_-dQU/07_0336.jpg",
+   "src_sha256": "322c902da4a470fe584a6b2a56dd0eb50d57dcc512a2b69285a5c6ebc94bcdaf",
+   "w": 900
+  },
+  "frames/07_aS9rAc_-dQU/07_0448.jpg": {
+   "bytes": 58114,
+   "h": 572,
+   "lesson": "07",
+   "method": "ffmpeg",
+   "sha256": "49a3530b2486c7e6e3e548c1ff4fc7a07b47f16c9fb2eba439e19212a83e920e",
+   "src": "mentor/docs/frames/07_aS9rAc_-dQU/07_0448.jpg",
+   "src_sha256": "d5dcd612c99fc86a5891d5692bad69fe14d9ba9025b237d202809c1e3480c5db",
+   "w": 900
+  },
+  "frames/07_aS9rAc_-dQU/07_0521.jpg": {
+   "bytes": 58897,
+   "h": 572,
+   "lesson": "07",
+   "method": "ffmpeg",
+   "sha256": "fc8e64f15d3f3460148e137b22456e6f93b43ca270130fb968346ff35227bad1",
+   "src": "mentor/docs/frames/07_aS9rAc_-dQU/07_0521.jpg",
+   "src_sha256": "09f680db292b6463e4f0eb871b3be26684d50369807704f331c5b1d491f36695",
+   "w": 900
+  },
+  "frames/07_aS9rAc_-dQU/07_0533.jpg": {
+   "bytes": 55339,
+   "h": 572,
+   "lesson": "07",
+   "method": "ffmpeg",
+   "sha256": "a18a69ca4c4e02e17644f30b3977c536643a1acdef51af99b7a450eee9806dad",
+   "src": "mentor/docs/frames/07_aS9rAc_-dQU/07_0533.jpg",
+   "src_sha256": "9c82d10b84e459401c1576a639676ea2086045d190122f9ee15c694611dd40dd",
+   "w": 900
+  },
+  "frames/07_aS9rAc_-dQU/07_0551.jpg": {
+   "bytes": 36108,
+   "h": 572,
+   "lesson": "07",
+   "method": "ffmpeg",
+   "sha256": "16374b0e44d8f634e26b6147cf66298688d9eeb7242fad2d0d9bcecb93763c15",
+   "src": "mentor/docs/frames/07_aS9rAc_-dQU/07_0551.jpg",
+   "src_sha256": "ab757710362361517b263f4732ccf13bcfae7d257425be6f28f81ba1ba3f7ce2",
+   "w": 900
+  },
+  "frames/07_aS9rAc_-dQU/07_0618.jpg": {
+   "bytes": 54431,
+   "h": 572,
+   "lesson": "07",
+   "method": "ffmpeg",
+   "sha256": "404bc73cad637b583b9e23b3e6a59ec7e4801d37d54645679ef43210f9030dcc",
+   "src": "mentor/docs/frames/07_aS9rAc_-dQU/07_0618.jpg",
+   "src_sha256": "26c4b5a8946673d0c62558ef9a83363d7fd750f687a11c1be5e2590d08bcc1e4",
+   "w": 900
+  },
+  "frames/07_aS9rAc_-dQU/07_0730.jpg": {
+   "bytes": 47748,
+   "h": 572,
+   "lesson": "07",
+   "method": "ffmpeg",
+   "sha256": "fe75306de44fc3722718ce231a501f1eb83051ec28c6f5edb9aa2250e8ad665a",
+   "src": "mentor/docs/frames/07_aS9rAc_-dQU/07_0730.jpg",
+   "src_sha256": "11288d5be9c8d0f781b5f22121e5396b0a55c66b5b5051d9703f960283bbcd4c",
+   "w": 900
+  },
+  "frames/07_aS9rAc_-dQU/07_0736.jpg": {
+   "bytes": 43171,
+   "h": 572,
+   "lesson": "07",
+   "method": "ffmpeg",
+   "sha256": "73edcf9aab904e31a6e4409a489430dcb0f908fce8128f465434d55c34f888a1",
+   "src": "mentor/docs/frames/07_aS9rAc_-dQU/07_0736.jpg",
+   "src_sha256": "16773ad56e7e97827c26895147cafd3e82e9ecedadd1f097262af054e6afe6a0",
+   "w": 900
+  },
+  "frames/07_aS9rAc_-dQU/07_0806.jpg": {
+   "bytes": 47790,
+   "h": 572,
+   "lesson": "07",
+   "method": "ffmpeg",
+   "sha256": "c1a4688e49c0866265ba721911221467f3c0547a0b709e5399d0c6e1f046487b",
+   "src": "mentor/docs/frames/07_aS9rAc_-dQU/07_0806.jpg",
+   "src_sha256": "50b2d4293988adf38ef6a3ac7aabd77bb4ab385973f50c7b9dd0aa14cb3e7023",
+   "w": 900
+  },
+  "frames/07_aS9rAc_-dQU/07_0824.jpg": {
+   "bytes": 50503,
+   "h": 572,
+   "lesson": "07",
+   "method": "ffmpeg",
+   "sha256": "7003c9e025d127b23c10ffe222beaa1cde7659b9be9f30934ea53b23ab30215a",
+   "src": "mentor/docs/frames/07_aS9rAc_-dQU/07_0824.jpg",
+   "src_sha256": "8475f450e2005457a15668cb60e9443904fc991fab6c90e7b5c9b3cf1668dc47",
+   "w": 900
+  },
+  "frames/08_Xf_PXTAQMpU/08_0057.jpg": {
+   "bytes": 47820,
+   "h": 572,
+   "lesson": "08",
+   "method": "ffmpeg",
+   "sha256": "a961f899b5cd3ff2ae1175ac981cee3596825ea6ef544869b644c7128597398d",
+   "src": "mentor/docs/frames/08_Xf_PXTAQMpU/08_0057.jpg",
+   "src_sha256": "39294916754a1fff4dbf96c138abe25ac2a9d5020a913bb2f9a589cec3efe546",
+   "w": 900
+  },
+  "frames/08_Xf_PXTAQMpU/08_0142.jpg": {
+   "bytes": 47892,
+   "h": 572,
+   "lesson": "08",
+   "method": "ffmpeg",
+   "sha256": "bd8c64613eb3707530a4224509849d4419b56cd808f21150014c698c28cee142",
+   "src": "mentor/docs/frames/08_Xf_PXTAQMpU/08_0142.jpg",
+   "src_sha256": "378db992f4055a9e75c1fa6916cdf151f03dc0002af4175983f7a9e21bb45d64",
+   "w": 900
+  },
+  "frames/08_Xf_PXTAQMpU/08_0227.jpg": {
+   "bytes": 45356,
+   "h": 572,
+   "lesson": "08",
+   "method": "ffmpeg",
+   "sha256": "59b6891826345e2460cec3a1210ca31f8ff8e73bd516b4ff3bca796707391445",
+   "src": "mentor/docs/frames/08_Xf_PXTAQMpU/08_0227.jpg",
+   "src_sha256": "04a9502619048a1bf7a18568fb2863eb4f402e7211d5929ca2444c80104056de",
+   "w": 900
+  },
+  "frames/08_Xf_PXTAQMpU/08_0321.jpg": {
+   "bytes": 48289,
+   "h": 572,
+   "lesson": "08",
+   "method": "ffmpeg",
+   "sha256": "282127321c43109a1be6c8537d346de08bde0f47f78bb55ea6de0755ee6c2c75",
+   "src": "mentor/docs/frames/08_Xf_PXTAQMpU/08_0321.jpg",
+   "src_sha256": "c7d6a8ae75b62024da934ce7dc02ef969f6caeec359286b27e56a40a79f9b118",
+   "w": 900
+  },
+  "frames/08_Xf_PXTAQMpU/08_0418.jpg": {
+   "bytes": 49347,
+   "h": 572,
+   "lesson": "08",
+   "method": "ffmpeg",
+   "sha256": "0f646b8ab03ea94b8b6437cab5bf875e7d4db169ac7a4f2e48cc961debac4277",
+   "src": "mentor/docs/frames/08_Xf_PXTAQMpU/08_0418.jpg",
+   "src_sha256": "2afd87c69fb702c60e9271e67bec90ed1d7a9fc48d1f5533c60f8dd72113db47",
+   "w": 900
+  },
+  "frames/08_Xf_PXTAQMpU/08_0442.jpg": {
+   "bytes": 47677,
+   "h": 572,
+   "lesson": "08",
+   "method": "ffmpeg",
+   "sha256": "d397e46fc1716d22e783f21fb61bf5e93d2df23b92d76415cc92634f4f37c643",
+   "src": "mentor/docs/frames/08_Xf_PXTAQMpU/08_0442.jpg",
+   "src_sha256": "e55b37e26b324a7a3a870c9ccf986daa2ca364cd7c670605e440794f64a052aa",
+   "w": 900
+  },
+  "frames/08_Xf_PXTAQMpU/08_0506.jpg": {
+   "bytes": 50009,
+   "h": 572,
+   "lesson": "08",
+   "method": "ffmpeg",
+   "sha256": "8bf412353f4facf9e3ac55d7e4a36aa63e663edb618f40227b3b097e8220b2ee",
+   "src": "mentor/docs/frames/08_Xf_PXTAQMpU/08_0506.jpg",
+   "src_sha256": "77d71b402fb9afff2003d3af6358528e59e1173b012a57f7a4c86082283d01dd",
+   "w": 900
+  },
+  "frames/08_Xf_PXTAQMpU/08_0539.jpg": {
+   "bytes": 52040,
+   "h": 572,
+   "lesson": "08",
+   "method": "ffmpeg",
+   "sha256": "02c3a1b7d1a7f27f0d7c8dc632f48df4f890d3a3602ea7e56b8d57e9bb9d20d4",
+   "src": "mentor/docs/frames/08_Xf_PXTAQMpU/08_0539.jpg",
+   "src_sha256": "4f15a4e92f16c8c6477f4630edb6a1fa77538155083d3821948ddc93baae448c",
+   "w": 900
+  },
+  "frames/08_Xf_PXTAQMpU/08_0557.jpg": {
+   "bytes": 52770,
+   "h": 572,
+   "lesson": "08",
+   "method": "ffmpeg",
+   "sha256": "8fb9d372c45deb00c89b62c089c31a524c9ce0139ca38f22864d291ee9b68107",
+   "src": "mentor/docs/frames/08_Xf_PXTAQMpU/08_0557.jpg",
+   "src_sha256": "c08cadcdda5ac3ff73883bdaf0b7b986bffeaa3233a73350b3b7fbaf1b9dcdc8",
+   "w": 900
+  },
+  "frames/08_Xf_PXTAQMpU/08_0606.jpg": {
+   "bytes": 51552,
+   "h": 572,
+   "lesson": "08",
+   "method": "ffmpeg",
+   "sha256": "852d81fd23598bfd6085ecc582130395e28ad40850484793ce3c952e10d08799",
+   "src": "mentor/docs/frames/08_Xf_PXTAQMpU/08_0606.jpg",
+   "src_sha256": "de46ae7e5575c4912ae56ea076e0b79d1cf181937754eee00be59fb1713ae5a9",
+   "w": 900
+  },
+  "frames/08_Xf_PXTAQMpU/08_0651.jpg": {
+   "bytes": 53228,
+   "h": 572,
+   "lesson": "08",
+   "method": "ffmpeg",
+   "sha256": "36d7a9060829be0cff92a99d594925555e056d6f468852dba0c6447a65109fc8",
+   "src": "mentor/docs/frames/08_Xf_PXTAQMpU/08_0651.jpg",
+   "src_sha256": "e8ff4acd7816e1e08211165a559852dad27ece0a83803c3965efaec4bb2c7c52",
+   "w": 900
+  },
+  "frames/08_Xf_PXTAQMpU/08_0712.jpg": {
+   "bytes": 52134,
+   "h": 572,
+   "lesson": "08",
+   "method": "ffmpeg",
+   "sha256": "71d60a9e39b2f9643eb7a055c27863937f950ac0de636972d86a4585c7a86205",
+   "src": "mentor/docs/frames/08_Xf_PXTAQMpU/08_0712.jpg",
+   "src_sha256": "797c2b795d6185101413ba149f4c6e4c9557eb92106aeea5f71b67255d85e565",
+   "w": 900
+  },
+  "frames/08_Xf_PXTAQMpU/08_0757.jpg": {
+   "bytes": 51706,
+   "h": 572,
+   "lesson": "08",
+   "method": "ffmpeg",
+   "sha256": "ced73f1cb0edc29d30d6e1ec0f04887e8a60af3a77e15774a50f6e8d219ea20c",
+   "src": "mentor/docs/frames/08_Xf_PXTAQMpU/08_0757.jpg",
+   "src_sha256": "6b765b27db75a95d70614068e81e1ae8bae0105bf39a0e2a5bfb3b0f6b189edb",
+   "w": 900
+  },
+  "frames/08_Xf_PXTAQMpU/08_0906.jpg": {
+   "bytes": 36668,
+   "h": 572,
+   "lesson": "08",
+   "method": "ffmpeg",
+   "sha256": "d50293bc67b491566e8342ce4014e577386a361bc6f3be55a354b06e74420f3e",
+   "src": "mentor/docs/frames/08_Xf_PXTAQMpU/08_0906.jpg",
+   "src_sha256": "6df0e207bcc856df7e8c4ebb9dd26e014c06ffe64d5ecb0abb4a66b86809a42c",
+   "w": 900
+  },
+  "frames/08_Xf_PXTAQMpU/08_0951.jpg": {
+   "bytes": 38413,
+   "h": 572,
+   "lesson": "08",
+   "method": "ffmpeg",
+   "sha256": "a0087627dd954d771a6ba07ffbddff61c209f2a4dd15194d9c7207be274d7828",
+   "src": "mentor/docs/frames/08_Xf_PXTAQMpU/08_0951.jpg",
+   "src_sha256": "f8ba3e9dcd88ba27482dcb167c6b5eb06f58b437bb78e5c007543cdc6b6fa54d",
+   "w": 900
+  }
+ },
+ "max_width": 900,
+ "method": "ffmpeg"
+}
