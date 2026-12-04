@@ -1,0 +1,699 @@
+{
+ "count": 24,
+ "entries": [
+  {
+   "claim": "Gann L4/U4 geri-girişi, MID'e stoptan (L/H) önce rastgele girişten daha sık ulaşır.",
+   "created": "2026-10-22",
+   "evidence": "MID-önce çoğunlukla %39–46 vs rastgele %42–47; havuz E[R] her TF'de negatif (15m −0.10 … 1D −0.07).",
+   "evidence_links": [
+    {
+     "path": "research/gann_breaks/REPORT.md",
+     "study": "gann_breaks"
+    }
+   ],
+   "id": "L01",
+   "instrument": [
+    "XAUUSD",
+    "EURUSD",
+    "BTCUSD",
+    "DXY"
+   ],
+   "refutation": "MID-önce oranı aynı TP/SL geometrili rastgele girişten yüksek değilse ve havuz E[R] ≤ 0 ise.",
+   "source": "seed",
+   "status": "refuted",
+   "study_verdict": "no_edge",
+   "tf": [
+    "15m",
+    "1h",
+    "4h",
+    "1D"
+   ]
+  },
+  {
+   "claim": "D1 SMA50 trend uyumu, L4/U4 geri-girişinin E[R]'sini uyumsuz olaylara göre artırır.",
+   "created": "2026-11-22",
+   "evidence": "IS +0.14R (z 2.6, 5/5), OOS +0.06R (z 1.0, 3/5) — işaret tutarlı ama OOS anlamlı değil; placebo seviyelerde de +0.08R → genel trend primi, L4'e özgü değil. gann_breaks 1h: uyumlu +0.04±0.10 vs uyumsuz −0.16±0.08.",
+   "evidence_links": [
+    {
+     "path": "research/l4u4_confluence/REPORT.md",
+     "study": "l4u4_confluence"
+    }
+   ],
+   "id": "L02",
+   "instrument": [
+    "XAUUSD",
+    "EURUSD",
+    "NAS100",
+    "GER40",
+    "BTCUSD"
+   ],
+   "refutation": "OOS farkı ≤ 0 ya da aynı fark placebo (kaydırılmış) seviyelerde de varsa (yani L4'e özgü değilse).",
+   "source": "seed",
+   "status": "open",
+   "study_verdict": "no_edge",
+   "tf": [
+    "1h",
+    "4h",
+    "1D"
+   ]
+  },
+  {
+   "claim": "Gün içinde günlük SMA50 yönünde işlem (96 bar, 2R), rastgele yönden daha iyi beklenti verir.",
+   "created": "2026-12-02",
+   "evidence": "T-SMA L1 OOS: H1 −0.003 [−0.057, +0.047], M15 +0.012 [−0.023, +0.048], H4 +0.033 [−0.032, +0.092].",
+   "evidence_links": [
+    {
+     "path": "research/fvg_lab/REPORT_chain.md",
+     "study": "fvg_chain"
+    }
+   ],
+   "id": "L03",
+   "instrument": [
+    "XAUUSD",
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "NAS100",
+    "US500",
+    "US30",
+    "GER40",
+    "BTCUSD",
+    "XTIUSD",
+    "USDX"
+   ],
+   "refutation": "Trend yönü − rastgele yön farkının OOS CI'ı 0'ı içeriyorsa.",
+   "source": "seed",
+   "status": "refuted",
+   "study_verdict": "no_edge",
+   "tf": [
+    "15m",
+    "1h",
+    "4h"
+   ]
+  },
+  {
+   "claim": "L4/U4'te teyit indikatörleri (RSI, MACD dönüşü, fitil reddi, engulfing, sıkışma, VWAP, seans…) OOS'ta kenar ekler.",
+   "created": "2026-11-22",
+   "evidence": "20 özellikten 0'ı sıkı kuralı geçti; IS→OOS etki korelasyonu rho = −0.04, işaret uyumu %52.",
+   "evidence_links": [
+    {
+     "path": "research/l4u4_confluence/REPORT.md",
+     "study": "l4u4_confluence"
+    }
+   ],
+   "id": "L04",
+   "instrument": [
+    "XAUUSD",
+    "EURUSD",
+    "NAS100",
+    "GER40",
+    "BTCUSD",
+    "USDX"
+   ],
+   "refutation": "Önceden yazılı sıkı kuralı (IS fark>0, z≥2, enstrümanların ≥%60'ı) geçen özellik OOS'ta tutmazsa / hiçbiri geçmezse.",
+   "source": "seed",
+   "status": "refuted",
+   "study_verdict": "no_edge",
+   "tf": [
+    "1h",
+    "4h",
+    "1D"
+   ]
+  },
+  {
+   "claim": "L4/U4 olayında tick-hacim spike'ı (>1.8×) MID isabetini ve E[R]'yi artırır.",
+   "created": "2026-11-22",
+   "evidence": "Hit +7.5 / +8.6 puan (IS / OOS), OOS +0.10R (z 1.7, 4/5) ama IS R z 0.7 — post-hoc aday, skora konmadı.",
+   "evidence_links": [
+    {
+     "path": "research/l4u4_confluence/REPORT.md",
+     "study": "l4u4_confluence"
+    }
+   ],
+   "id": "L05",
+   "instrument": [
+    "XAUUSD",
+    "EURUSD",
+    "NAS100",
+    "GER40",
+    "BTCUSD"
+   ],
+   "refutation": "Farklı bir feed'de ve yeni (ileriye dönük) örneklemde isabet farkı kaybolur ya da R farkı ≤ 0 kalırsa.",
+   "source": "seed",
+   "status": "open",
+   "study_verdict": "no_edge",
+   "tf": [
+    "1h",
+    "4h",
+    "1D"
+   ]
+  },
+  {
+   "claim": "L4/U4 seviyesi HVN/POC üzerindeyse geri-giriş MID'e daha sık ulaşır.",
+   "created": "2026-11-02",
+   "evidence": "HVN/POC %39 [37–42], E[R] −0.09±0.06; tam POC %36, −0.18±0.10 (en kötü sınıf); hiçbir sınıf bazı geçmiyor.",
+   "evidence_links": [
+    {
+     "path": "research/vp_confluence/REPORT.md",
+     "study": "vp_confluence"
+    }
+   ],
+   "id": "L06",
+   "instrument": [
+    "XAUUSD",
+    "EURUSD",
+    "BTCUSD",
+    "SOLUSD"
+   ],
+   "refutation": "HVN/POC sınıfı nötr/LVN ve geometri-eşli random bazdan iyi değilse.",
+   "source": "seed",
+   "status": "refuted",
+   "study_verdict": "no_edge",
+   "tf": [
+    "15m",
+    "1h",
+    "4h",
+    "1D"
+   ]
+  },
+  {
+   "claim": "Giriş ile MID arasındaki yol hacimce \"kalın\" ise geri-giriş, \"ince\" yola göre daha iyi sonuç verir.",
+   "created": "2026-11-02",
+   "evidence": "Kalın yol %45, −0.02±0.05 vs ince %38, −0.16±0.05 (fark +0.14±0.07R; 16 serinin 13'ünde) — post-hoc (~800 hücre), yalnız nötre çıkarıyor.",
+   "evidence_links": [
+    {
+     "path": "research/vp_confluence/REPORT.md",
+     "study": "vp_confluence"
+    }
+   ],
+   "id": "L07",
+   "instrument": [
+    "XAUUSD",
+    "EURUSD",
+    "BTCUSD",
+    "SOLUSD"
+   ],
+   "refutation": "Ön kayıtlı, örneklem dışı testte kalın − ince farkı CI içinde 0'a düşerse.",
+   "source": "seed",
+   "status": "open",
+   "study_verdict": "no_edge",
+   "tf": [
+    "15m",
+    "1h",
+    "4h",
+    "1D"
+   ]
+  },
+  {
+   "claim": "Her zaman dilimi için pivotları kutu seviyelerine çeken belirgin bir Gann N'i vardır.",
+   "created": "2026-11-22",
+   "evidence": "Etkiler ~%0–15, gürültüyle aynı mertebe; \"No N per TF is a clear number\".",
+   "evidence_links": [
+    {
+     "path": "research/gann_box_len/REPORT.md",
+     "study": "gann_box_len"
+    }
+   ],
+   "id": "L08",
+   "instrument": [
+    "XAUUSD",
+    "EURUSD",
+    "BTCUSD",
+    "DXY"
+   ],
+   "refutation": "En iyi N'deki çekim fazlası örnekleme gürültüsü (±7–10%) mertebesinde kalırsa.",
+   "source": "seed",
+   "status": "refuted",
+   "study_verdict": "no_edge",
+   "tf": [
+    "15m",
+    "1h",
+    "4h",
+    "1D",
+    "1W"
+   ]
+  },
+  {
+   "claim": "Bacağa çekilen retracement (Fibonacci tipi) seviyeleri pivotları çeker.",
+   "created": "2026-11-22",
+   "evidence": "Swing-anchored retracement: 15m 1.15, 1h 1.07, 4h 1.02, 1D 1.04 — gürültü mertebesi.",
+   "evidence_links": [
+    {
+     "path": "research/gann_box_len/REPORT.md",
+     "study": "gann_box_len"
+    }
+   ],
+   "id": "L09",
+   "instrument": [
+    "XAUUSD",
+    "EURUSD",
+    "BTCUSD",
+    "DXY"
+   ],
+   "refutation": "Çekim oranı ≈ 1.00 (yerel yoğunluktan farksız) çıkarsa.",
+   "source": "seed",
+   "status": "refuted",
+   "study_verdict": "no_edge",
+   "tf": [
+    "15m",
+    "1h",
+    "4h",
+    "1D"
+   ]
+  },
+  {
+   "claim": "73 barlık kutunun bir inşa varyantı (body / close / closed / filtreler) TV-parite kutusuna göre OOS kenar sağlar.",
+   "created": "2026-11-22",
+   "evidence": "Hiçbir varyant kuralı geçmedi; TV kutusu OOS ilk temas kenarı +0.001 [−0.012, 0.013]; repaint (wick_full) anlamlı daha kötü.",
+   "evidence_links": [
+    {
+     "path": "research/range_candles/B_empirical.md",
+     "study": "range_candles_b"
+    },
+    {
+     "path": "research/range_candles/B_empirical/PREREG.md",
+     "study": "range_candles_b"
+    },
+    {
+     "path": "research/range_candles/SYNTHESIS.md",
+     "study": "range_candles_b"
+    }
+   ],
+   "id": "L10",
+   "instrument": [
+    "XAUUSD",
+    "EURUSD",
+    "NAS100",
+    "GER40",
+    "USDX",
+    "BTCUSD"
+   ],
+   "refutation": "Ön kayıtlı kural: OOS fark CI'ı 0'ı dışlamaz VE IS işareti uymazsa.",
+   "source": "seed",
+   "status": "refuted",
+   "study_verdict": "no_edge",
+   "tf": [
+    "1h",
+    "4h",
+    "1D"
+   ]
+  },
+  {
+   "claim": "00:00 UTC Pazar stub mumları D1 kutusunun L4/U4'ünü belirgin şekilde kaydırır.",
+   "created": "2026-11-22",
+   "evidence": "D00 vs D22: XAU 1.23 s (günlerin %61'i), EUR 0.92 s (%50), NAS 1.49 s (%55); stub Pazartesi'ye birleştirilince 0.03–0.05 s.",
+   "evidence_links": [
+    {
+     "path": "research/range_candles/B_empirical.md",
+     "study": "range_candles_b"
+    },
+    {
+     "path": "research/range_candles/B_empirical/PREREG.md",
+     "study": "range_candles_b"
+    },
+    {
+     "path": "research/range_candles/SYNTHESIS.md",
+     "study": "range_candles_b"
+    }
+   ],
+   "id": "L11",
+   "instrument": [
+    "XAUUSD",
+    "EURUSD",
+    "NAS100"
+   ],
+   "refutation": "D00 (stub'lı) ve D22 kutuları arasındaki ortalama |ΔL4| < 0.25 row olursa.",
+   "source": "seed",
+   "status": "corroborated",
+   "study_verdict": "no_edge",
+   "tf": [
+    "1D"
+   ]
+  },
+  {
+   "claim": "FVG bölgeleri, aynı geometrideki rastgele bölgelerden daha sık tepki verir (göreli kenar).",
+   "created": "2026-12-02",
+   "evidence": "A edge OOS: M15 +0.070 [+0.056, +0.082] (IS +0.089), H1 +0.051 [+0.025, +0.078], H4 +0.059 [+0.017, +0.102].",
+   "evidence_links": [
+    {
+     "path": "research/fvg_lab/REPORT.md",
+     "study": "fvg_lab"
+    }
+   ],
+   "id": "L12",
+   "instrument": [
+    "XAUUSD",
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "NAS100",
+    "US500",
+    "US30",
+    "GER40",
+    "BTCUSD",
+    "XTIUSD",
+    "USDX"
+   ],
+   "refutation": "Gerçek − placebo farkının OOS CI'ı 0'ı içerirse ya da IS ile işaret uyuşmazsa.",
+   "source": "seed",
+   "status": "corroborated",
+   "study_verdict": "edge",
+   "tf": [
+    "15m",
+    "1h",
+    "4h"
+   ]
+  },
+  {
+   "claim": "FVG girişi (2R hedef, uzak kenar stopu) maliyet sonrası pozitif mutlak beklenti verir.",
+   "created": "2026-12-02",
+   "evidence": "A edge OOS ortalama R: M15 −0.695, H1 −0.446, H4 −0.309; göreli kenar var ama mutlak beklenti negatif.",
+   "evidence_links": [
+    {
+     "path": "research/fvg_lab/REPORT.md",
+     "study": "fvg_lab"
+    }
+   ],
+   "id": "L13",
+   "instrument": [
+    "XAUUSD",
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "NAS100",
+    "US500",
+    "US30",
+    "GER40",
+    "BTCUSD",
+    "XTIUSD",
+    "USDX"
+   ],
+   "refutation": "OOS ortalama R (gerçek işlemler, maliyet dahil) ≤ 0 ise.",
+   "source": "seed",
+   "status": "refuted",
+   "study_verdict": "edge",
+   "tf": [
+    "15m",
+    "1h",
+    "4h"
+   ]
+  },
+  {
+   "claim": "FVG girişlerinde 1 ATR stop, uzak kenar stopundan daha iyi beklenti verir.",
+   "created": "2026-12-02",
+   "evidence": "H1 A, 1.0R: uzak stop −0.573R vs 1 ATR stop −0.117R (OOS).",
+   "evidence_links": [
+    {
+     "path": "research/fvg_lab/REPORT_reaction.md",
+     "study": "fvg_reaction"
+    }
+   ],
+   "id": "L14",
+   "instrument": [
+    "XAUUSD",
+    "EURUSD",
+    "NAS100",
+    "USDX",
+    "BTCUSD",
+    "GER40"
+   ],
+   "refutation": "Aynı hedefte 1 ATR stoplu ortalama R, uzak kenar stopluya eşit ya da kötüyse.",
+   "source": "seed",
+   "status": "corroborated",
+   "study_verdict": "edge",
+   "tf": [
+    "15m",
+    "1h",
+    "4h"
+   ]
+  },
+  {
+   "claim": "FVG içinde bir Gann seviyesi bulunması (CONF) FVG'ye kenar ekler.",
+   "created": "2026-12-02",
+   "evidence": "H1 +0.005 [−0.030, +0.037]; M15 +0.037 [+0.019, +0.053] ama rastgele bölgelerde de +0.021 → Gann'a özgü değil.",
+   "evidence_links": [
+    {
+     "path": "research/fvg_lab/REPORT_gann_fvg.md",
+     "study": "fvg_gann"
+    }
+   ],
+   "id": "L15",
+   "instrument": [
+    "XAUUSD",
+    "EURUSD",
+    "NAS100",
+    "USDX",
+    "BTCUSD",
+    "GER40"
+   ],
+   "refutation": "CONF − no CONF farkı CI içinde 0 ya da aynı fark rastgele bölgelerde de varsa.",
+   "source": "seed",
+   "status": "refuted",
+   "study_verdict": "no_edge",
+   "tf": [
+    "15m",
+    "1h",
+    "4h"
+   ]
+  },
+  {
+   "claim": "Mentor Bias + Gann bölge girişi (v3/v4), hedefe korunan seviyeden önce placebodan daha sık ulaşır.",
+   "created": "2026-11-22",
+   "evidence": "v3 OOS −1.3 puan [−3.9, +1.4] (n=505); v4 OOS −5.1 puan [−7.3, −2.9] (n=799).",
+   "evidence_links": [
+    {
+     "path": "indicator_lab/eval_report_v4.md",
+     "study": "indicator_v4_eval"
+    },
+    {
+     "path": "indicator_lab/compare_v3_v4.md",
+     "study": "indicator_v4_eval"
+    }
+   ],
+   "id": "L16",
+   "instrument": [
+    "XAUUSD",
+    "EURUSD",
+    "USDX",
+    "NAS100"
+   ],
+   "refutation": "Havuz OOS hedef-önce oranı − placebo farkının CI'ı 0'ı içerir ya da negatifse.",
+   "source": "seed",
+   "status": "refuted",
+   "study_verdict": "no_edge",
+   "tf": [
+    "1h",
+    "4h",
+    "1D"
+   ]
+  },
+  {
+   "claim": "G144 kutu bias dönüşü (ucuzda al / pahalıda sat) gün içi ölçekte yön bilgisi taşır.",
+   "created": "2026-11-27",
+   "evidence": "Havuz OOS %45.8 vs placebo %49.9 → −4.2 puan [−6.6, −1.9], n=1922.",
+   "evidence_links": [
+    {
+     "path": "indicator_lab/eval_g144_report.md",
+     "study": "g144_eval"
+    }
+   ],
+   "id": "L17",
+   "instrument": [
+    "XAUUSD",
+    "EURUSD",
+    "USDX",
+    "NAS100"
+   ],
+   "refutation": "Havuz OOS isabet − placebo farkı ≤ 0 ise.",
+   "source": "seed",
+   "status": "refuted",
+   "study_verdict": "no_edge",
+   "tf": [
+    "1h",
+    "4h"
+   ]
+  },
+  {
+   "claim": "Yas pivot seviyeleri ilk temasta placebodan daha sık geri döner.",
+   "created": "2026-11-30",
+   "evidence": "OOS %47.4 (n=875) vs placebo %45.1 → +2.4 puan [−0.9, +5.4].",
+   "evidence_links": [
+    {
+     "path": "research/yas_pivots/REPORT.md",
+     "study": "yas_pivots"
+    }
+   ],
+   "id": "L18",
+   "instrument": [
+    "NAS100"
+   ],
+   "refutation": "Tüm seviyeler OOS dönüş farkının CI'ı 0'ı içerirse.",
+   "source": "seed",
+   "status": "refuted",
+   "study_verdict": "no_edge",
+   "tf": [
+    "5m"
+   ]
+  },
+  {
+   "claim": "Kalibre σ modeli gün içi dokunma olasılıklarını saf Yas ölçeğinden daha iyi tahmin eder.",
+   "created": "2026-11-30",
+   "evidence": "OOS Brier 0.1333 → 0.0725 (−%46); final model güvenilirlik sapması ≤ 6 puan.",
+   "evidence_links": [
+    {
+     "path": "research/yas_pivots/REPORT_v3.md",
+     "study": "yas_pivots_v3"
+    }
+   ],
+   "id": "L19",
+   "instrument": [
+    "NAS100"
+   ],
+   "refutation": "OOS Brier skoru saf modelden iyi değilse ya da güvenilirlik eğrisi 10 puandan fazla saparsa.",
+   "source": "seed",
+   "status": "corroborated",
+   "study_verdict": "edge",
+   "tf": [
+    "5m"
+   ]
+  },
+  {
+   "claim": "σ ≈ ortalama pencere aralığı ÷ 1.6, varlık başına ayar gerektirmeden kalibredir.",
+   "created": "2026-12-01",
+   "evidence": "EWMA/RV için c ≈ 0.55–0.62 her varlık ve pencerede; teori σ ≈ 0.63 × ortalama aralık.",
+   "evidence_links": [
+    {
+     "path": "research/yas_pivots/INTEL.md",
+     "study": "yas_intel"
+    }
+   ],
+   "id": "L20",
+   "instrument": [
+    "NAS100",
+    "US500",
+    "US30",
+    "EURUSD",
+    "XAUUSD",
+    "GBPUSD",
+    "USDJPY",
+    "BTCUSD",
+    "XTIUSD",
+    "GER40"
+   ],
+   "refutation": "Bir varlıkta en iyi kalibrasyon katsayısı c, 0.55–0.65 bandının belirgin dışına düşerse.",
+   "source": "seed",
+   "status": "corroborated",
+   "study_verdict": "edge",
+   "tf": [
+    "5m"
+   ]
+  },
+  {
+   "claim": "Üst-TF aralığının %75–87.5 bandında hedge, aynı süreli rastgele hedgeden daha çok drawdown/ulcer azaltır.",
+   "created": "2026-11-22",
+   "evidence": "Ulcer −30…−50%, placebo neredeyse azaltmıyor (ör. XAU 4h 5.3 vs placebo 7.9) — ama in-sample, hücre başına 16 varyant (best-of iyimser); getiri/DD aynı kalıyor.",
+   "evidence_links": [
+    {
+     "path": "research/hedge_band/REPORT.md",
+     "study": "hedge_band"
+    }
+   ],
+   "id": "L21",
+   "instrument": [
+    "XAUUSD",
+    "EURUSD",
+    "BTCUSD"
+   ],
+   "refutation": "Aynı toplam hedge süreli placebo ulcer'ı benzer ölçüde azaltırsa ya da sonuç örneklem dışında (yeni veri / ikinci yarı) kaybolursa.",
+   "source": "seed",
+   "status": "open",
+   "study_verdict": "inconclusive",
+   "tf": [
+    "4h",
+    "1D"
+   ]
+  },
+  {
+   "claim": "GER40 M1 bant fade + gişe yeniden girişi maliyet sonrası kenar verir.",
+   "created": "2026-11-13",
+   "evidence": "14.688 kombinasyonda IS∧OOS pozitif %0.0; walk-forward 507 işlem, −0.95 pt/işlem.",
+   "evidence_links": [
+    {
+     "path": "research/dax_band/REPORT.md",
+     "study": "dax_band"
+    },
+    {
+     "path": "research/dax_band/spec.md",
+     "study": "dax_band"
+    },
+    {
+     "path": "research/dax_band/ref_tables.md",
+     "study": "dax_band"
+    }
+   ],
+   "id": "L22",
+   "instrument": [
+    "GER40"
+   ],
+   "refutation": "IS'te seçilen konfigürasyonlar OOS / walk-forward'da maliyet sonrası kaybederse.",
+   "source": "seed",
+   "status": "refuted",
+   "study_verdict": "no_edge",
+   "tf": [
+    "1m",
+    "5m"
+   ]
+  },
+  {
+   "claim": "DAX M1'de BB/VWAP ±kσ bant fade'i (round-100 / gün seviyesi filtresiyle) maliyet sonrası kenar verir.",
+   "created": "2026-11-13",
+   "evidence": "IS t ≥ 2 olan %0 (en iyi 1.15); walk-forward 305 işlem, −1.06 pt/işlem.",
+   "evidence_links": [
+    {
+     "path": "research/dax_band/REPORT_ek_bb_vwap_EN.md",
+     "study": "dax_band_bb_vwap"
+    }
+   ],
+   "id": "L23",
+   "instrument": [
+    "GER40"
+   ],
+   "refutation": "IS t ≥ 2 olan konfigürasyon yoksa ve walk-forward negatifse.",
+   "source": "seed",
+   "status": "refuted",
+   "study_verdict": "no_edge",
+   "tf": [
+    "1m"
+   ]
+  },
+  {
+   "claim": "AUDNZD seviyesi AU–NZ 2y tahvil farkını yakından izler.",
+   "created": "2026-12-01",
+   "evidence": "Seviye korelasyonu 104 haftada 0.93, 156 haftada 0.86, 52 haftada yalnız 0.58; tek parite, tek dönem.",
+   "evidence_links": [
+    {
+     "path": "research/audnzd/REPORT.md",
+     "study": "audnzd"
+    }
+   ],
+   "id": "L24",
+   "instrument": [
+    "AUDNZD"
+   ],
+   "refutation": "Korelasyonun dağılması (ör. 104 haftalık seviye korelasyonu belirgin düşerse) ya da başka paritelerde tutmaması.",
+   "source": "seed",
+   "status": "open",
+   "study_verdict": "inconclusive",
+   "tf": [
+    "1W"
+   ]
+  }
+ ],
+ "note": "Seed conjectures derived only from the cited reports. User entries live in localStorage; export merges with these ids.",
+ "status_counts": {
+  "corroborated": 5,
+  "expired": 0,
+  "open": 5,
+  "refuted": 14
+ }
+}

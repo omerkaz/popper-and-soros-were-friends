@@ -1,0 +1,564 @@
+{
+ "fields_note": "pos = price location in the bias range (not a trade position); protected = hProt, target = hExt; gann73 = 73-bar box L4/MID/U4.",
+ "indicator": "Mentor · Bias + Gann v3 (published logic, seed tv)",
+ "missing": [],
+ "source": "indicator_lab/journal/state_log.csv",
+ "symbols": {
+  "EURUSD": {
+   "as_of": "2026-11-20 21:00",
+   "symbol": "EURUSD",
+   "tfs": {
+    "1D": {
+     "bar_utc": "2026-11-19 22:00",
+     "bias": "SHORT",
+     "bias_event": 0,
+     "bias_tf": "1W",
+     "chart": {
+      "event": 0,
+      "extreme": 1.09532,
+      "last_event": {
+       "code": -2,
+       "utc": "2026-11-11 22:00"
+      },
+      "protected": 1.20821,
+      "trend": -1
+     },
+     "close": 1.0968,
+     "data_age_h": 34.2,
+     "gann73": {
+      "L4": 1.10796,
+      "MID": 1.13324,
+      "U4": 1.15852
+     },
+     "last_bias_event": null,
+     "lock": true,
+     "log_date": "2026-11-22",
+     "logged_utc": "2026-11-22 08:10",
+     "pos": 0.509,
+     "protected": 1.23494,
+     "range": {
+      "mid": 1.09426,
+      "q1": 1.02392,
+      "q3": 1.1646
+     },
+     "stale": false,
+     "target": 0.95358,
+     "tf": "1D",
+     "zone": {
+      "in_zone": false,
+      "side": null,
+      "stars": 0
+     }
+    },
+    "1h": {
+     "bar_utc": "2026-11-20 21:00",
+     "bias": "SHORT",
+     "bias_event": 0,
+     "bias_tf": "4h",
+     "chart": {
+      "event": 0,
+      "extreme": 1.09532,
+      "last_event": {
+       "code": -2,
+       "utc": "2026-11-18 08:00"
+      },
+      "protected": 1.10235,
+      "trend": -1
+     },
+     "close": 1.0968,
+     "data_age_h": 34.2,
+     "gann73": {
+      "L4": 1.09627,
+      "MID": 1.09817,
+      "U4": 1.10006
+     },
+     "last_bias_event": {
+      "code": -1,
+      "utc": "2026-11-19 09:00"
+     },
+     "lock": true,
+     "log_date": "2026-11-22",
+     "logged_utc": "2026-11-22 08:10",
+     "pos": 0.184,
+     "protected": 1.10235,
+     "range": {
+      "mid": 1.09895,
+      "q1": 1.09725,
+      "q3": 1.10065
+     },
+     "stale": false,
+     "target": 1.09555,
+     "tf": "1h",
+     "zone": {
+      "in_zone": false,
+      "side": null,
+      "stars": 0
+     }
+    },
+    "4h": {
+     "bar_utc": "2026-11-20 18:00",
+     "bias": "SHORT",
+     "bias_event": 0,
+     "bias_tf": "1D",
+     "chart": {
+      "event": 0,
+      "extreme": 1.09555,
+      "last_event": {
+       "code": -1,
+       "utc": "2026-11-19 02:00"
+      },
+      "protected": 1.10235,
+      "trend": -1
+     },
+     "close": 1.0968,
+     "data_age_h": 34.2,
+     "gann73": {
+      "L4": 1.10057,
+      "MID": 1.11107,
+      "U4": 1.12157
+     },
+     "last_bias_event": {
+      "code": -2,
+      "utc": "2026-11-13 18:00"
+     },
+     "lock": false,
+     "log_date": "2026-11-22",
+     "logged_utc": "2026-11-22 08:10",
+     "pos": 0.013,
+     "protected": 1.20821,
+     "range": {
+      "mid": 1.15177,
+      "q1": 1.12354,
+      "q3": 1.17999
+     },
+     "stale": false,
+     "target": 1.09532,
+     "tf": "4h",
+     "zone": {
+      "in_zone": false,
+      "side": null,
+      "stars": 0
+     }
+    }
+   },
+   "tv_symbol": "FUSIONMARKETS:EURUSD"
+  },
+  "NAS100": {
+   "as_of": "2026-11-20 21:00",
+   "symbol": "NAS100",
+   "tfs": {
+    "1D": {
+     "bar_utc": "2026-11-18 23:00",
+     "bias": "LONG",
+     "bias_event": 0,
+     "bias_tf": "1W",
+     "chart": {
+      "event": 0,
+      "extreme": 31385.97,
+      "last_event": {
+       "code": 1,
+       "utc": "2026-04-15 22:00"
+      },
+      "protected": 22774.84,
+      "trend": 1
+     },
+     "close": 26429.89,
+     "data_age_h": 34.2,
+     "gann73": {
+      "L4": 27104.25,
+      "MID": 28816.94,
+      "U4": 30529.63
+     },
+     "last_bias_event": {
+      "code": 1,
+      "utc": "2026-04-23 22:00"
+     },
+     "lock": true,
+     "log_date": "2026-11-22",
+     "logged_utc": "2026-11-22 08:10",
+     "pos": 0.424,
+     "protected": 22774.84,
+     "range": {
+      "mid": 27080.4,
+      "q1": 24927.62,
+      "q3": 29233.19
+     },
+     "stale": false,
+     "target": 31385.97,
+     "tf": "1D",
+     "zone": {
+      "in_zone": false,
+      "side": null,
+      "stars": 0
+     }
+    },
+    "1h": {
+     "bar_utc": "2026-11-20 21:00",
+     "bias": "SHORT",
+     "bias_event": 0,
+     "bias_tf": "4h",
+     "chart": {
+      "event": 0,
+      "extreme": 24898.39,
+      "last_event": {
+       "code": -2,
+       "utc": "2026-11-20 15:00"
+      },
+      "protected": 26370.89,
+      "trend": -1
+     },
+     "close": 25199.84,
+     "data_age_h": 34.2,
+     "gann73": {
+      "L4": 25374.75,
+      "MID": 26327.47,
+      "U4": 27280.2
+     },
+     "last_bias_event": {
+      "code": -1,
+      "utc": "2026-11-20 14:00"
+     },
+     "lock": false,
+     "log_date": "2026-11-22",
+     "logged_utc": "2026-11-22 08:10",
+     "pos": -0.068,
+     "protected": 28591.79,
+     "range": {
+      "mid": 27003.22,
+      "q1": 26208.93,
+      "q3": 27797.5
+     },
+     "stale": false,
+     "target": 25414.64,
+     "tf": "1h",
+     "zone": {
+      "in_zone": false,
+      "side": null,
+      "stars": 0
+     }
+    },
+    "4h": {
+     "bar_utc": "2026-11-20 15:00",
+     "bias": "LONG",
+     "bias_event": 0,
+     "bias_tf": "1D",
+     "chart": {
+      "event": 0,
+      "extreme": 25414.64,
+      "last_event": {
+       "code": -1,
+       "utc": "2026-11-20 07:00"
+      },
+      "protected": 28591.79,
+      "trend": -1
+     },
+     "close": 25541.76,
+     "data_age_h": 34.2,
+     "gann73": {
+      "L4": 26407.32,
+      "MID": 27380.17,
+      "U4": 28353.02
+     },
+     "last_bias_event": {
+      "code": 1,
+      "utc": "2026-04-17 18:00"
+     },
+     "lock": true,
+     "log_date": "2026-11-22",
+     "logged_utc": "2026-11-22 08:10",
+     "pos": 0.321,
+     "protected": 22774.84,
+     "range": {
+      "mid": 27080.4,
+      "q1": 24927.62,
+      "q3": 29233.19
+     },
+     "stale": false,
+     "target": 31385.97,
+     "tf": "4h",
+     "zone": {
+      "in_zone": false,
+      "side": null,
+      "stars": 0
+     }
+    }
+   },
+   "tv_symbol": "FUSIONMARKETS:NAS100"
+  },
+  "USDX": {
+   "as_of": "2026-11-20 21:00",
+   "symbol": "USDX",
+   "tfs": {
+    "1D": {
+     "bar_utc": "2026-11-19 01:00",
+     "bias": "LONG",
+     "bias_event": 0,
+     "bias_tf": "1W",
+     "chart": {
+      "event": 0,
+      "extreme": 104.009,
+      "last_event": {
+       "code": 2,
+       "utc": "2026-10-01 00:00"
+      },
+      "protected": 95.589,
+      "trend": 1
+     },
+     "close": 103.974,
+     "data_age_h": 34.2,
+     "gann73": {
+      "L4": 99.4653,
+      "MID": 101.254,
+      "U4": 103.043
+     },
+     "last_bias_event": null,
+     "lock": true,
+     "log_date": "2026-11-22",
+     "logged_utc": "2026-11-22 08:10",
+     "pos": 0.574,
+     "protected": 89.148,
+     "range": {
+      "mid": 102.055,
+      "q1": 95.6017,
+      "q3": 108.509
+     },
+     "stale": false,
+     "target": 114.963,
+     "tf": "1D",
+     "zone": {
+      "in_zone": false,
+      "side": null,
+      "stars": 0
+     }
+    },
+    "1h": {
+     "bar_utc": "2026-11-20 21:00",
+     "bias": "LONG",
+     "bias_event": 0,
+     "bias_tf": "4h",
+     "chart": {
+      "event": 0,
+      "extreme": 104.009,
+      "last_event": {
+       "code": 2,
+       "utc": "2026-11-18 08:00"
+      },
+      "protected": 103.39,
+      "trend": 1
+     },
+     "close": 103.877,
+     "data_age_h": 34.2,
+     "gann73": {
+      "L4": 103.493,
+      "MID": 103.7,
+      "U4": 103.906
+     },
+     "last_bias_event": {
+      "code": 1,
+      "utc": "2026-11-18 12:00"
+     },
+     "lock": true,
+     "log_date": "2026-11-22",
+     "logged_utc": "2026-11-22 08:10",
+     "pos": 0.787,
+     "protected": 103.39,
+     "range": {
+      "mid": 103.7,
+      "q1": 103.545,
+      "q3": 103.854
+     },
+     "stale": false,
+     "target": 104.009,
+     "tf": "1h",
+     "zone": {
+      "in_zone": false,
+      "side": null,
+      "stars": 0
+     }
+    },
+    "4h": {
+     "bar_utc": "2026-11-20 17:00",
+     "bias": "LONG",
+     "bias_event": 0,
+     "bias_tf": "1D",
+     "chart": {
+      "event": 0,
+      "extreme": 104.009,
+      "last_event": {
+       "code": 1,
+       "utc": "2026-11-18 05:00"
+      },
+      "protected": 103.39,
+      "trend": 1
+     },
+     "close": 103.892,
+     "data_age_h": 34.2,
+     "gann73": {
+      "L4": 101.673,
+      "MID": 102.608,
+      "U4": 103.542
+     },
+     "last_bias_event": {
+      "code": 2,
+      "utc": "2026-10-02 20:00"
+     },
+     "lock": false,
+     "log_date": "2026-11-22",
+     "logged_utc": "2026-11-22 08:10",
+     "pos": 0.986,
+     "protected": 95.589,
+     "range": {
+      "mid": 99.799,
+      "q1": 97.694,
+      "q3": 101.904
+     },
+     "stale": false,
+     "target": 104.009,
+     "tf": "4h",
+     "zone": {
+      "in_zone": false,
+      "side": null,
+      "stars": 0
+     }
+    }
+   },
+   "tv_symbol": "FUSIONMARKETS:USDX"
+  },
+  "XAUUSD": {
+   "as_of": "2026-11-20 21:00",
+   "symbol": "XAUUSD",
+   "tfs": {
+    "1D": {
+     "bar_utc": "2026-11-18 23:00",
+     "bias": "LONG",
+     "bias_event": 0,
+     "bias_tf": "1W",
+     "chart": {
+      "event": 0,
+      "extreme": 5598.32,
+      "last_event": null,
+      "protected": 3120.78,
+      "trend": 1
+     },
+     "close": 3625.11,
+     "data_age_h": 34.2,
+     "gann73": {
+      "L4": 3882.71,
+      "MID": 4208.34,
+      "U4": 4533.97
+     },
+     "last_bias_event": {
+      "code": 1,
+      "utc": "2025-09-11 22:00"
+     },
+     "lock": true,
+     "log_date": "2026-11-22",
+     "logged_utc": "2026-11-22 08:10",
+     "pos": 0.204,
+     "protected": 3120.78,
+     "range": {
+      "mid": 4359.55,
+      "q1": 3740.16,
+      "q3": 4978.93
+     },
+     "stale": false,
+     "target": 5598.32,
+     "tf": "1D",
+     "zone": {
+      "in_zone": true,
+      "side": "cheap",
+      "stars": 3
+     }
+    },
+    "1h": {
+     "bar_utc": "2026-11-20 21:00",
+     "bias": "SHORT",
+     "bias_event": 0,
+     "bias_tf": "4h",
+     "chart": {
+      "event": 0,
+      "extreme": 3502.82,
+      "last_event": {
+       "code": -1,
+       "utc": "2026-11-19 15:00"
+      },
+      "protected": 3744.38,
+      "trend": -1
+     },
+     "close": 3537.89,
+     "data_age_h": 34.2,
+     "gann73": {
+      "L4": 3562.98,
+      "MID": 3683.31,
+      "U4": 3803.63
+     },
+     "last_bias_event": {
+      "code": -2,
+      "utc": "2026-11-12 18:00"
+     },
+     "lock": false,
+     "log_date": "2026-11-22",
+     "logged_utc": "2026-11-22 08:10",
+     "pos": 0.054,
+     "protected": 4148.65,
+     "range": {
+      "mid": 3825.73,
+      "q1": 3664.28,
+      "q3": 3987.19
+     },
+     "stale": false,
+     "target": 3502.82,
+     "tf": "1h",
+     "zone": {
+      "in_zone": false,
+      "side": null,
+      "stars": 0
+     }
+    },
+    "4h": {
+     "bar_utc": "2026-11-20 15:00",
+     "bias": "LONG",
+     "bias_event": 0,
+     "bias_tf": "1D",
+     "chart": {
+      "event": 0,
+      "extreme": 3502.82,
+      "last_event": {
+       "code": -2,
+       "utc": "2026-11-12 11:00"
+      },
+      "protected": 4148.65,
+      "trend": -1
+     },
+     "close": 3535.12,
+     "data_age_h": 34.2,
+     "gann73": {
+      "L4": 3620.27,
+      "MID": 3831.62,
+      "U4": 4042.97
+     },
+     "last_bias_event": null,
+     "lock": true,
+     "log_date": "2026-11-22",
+     "logged_utc": "2026-11-22 08:10",
+     "pos": 0.167,
+     "protected": 3120.78,
+     "range": {
+      "mid": 4359.55,
+      "q1": 3740.16,
+      "q3": 4978.93
+     },
+     "stale": false,
+     "target": 5598.32,
+     "tf": "4h",
+     "zone": {
+      "in_zone": true,
+      "side": "cheap",
+      "stars": 2
+     }
+    }
+   },
+   "tv_symbol": "FUSIONMARKETS:XAUUSD"
+  }
+ }
+}

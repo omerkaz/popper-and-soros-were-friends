@@ -1,0 +1,5647 @@
+{
+ "counts": {
+  "by_kind": {
+   "depends_on": 187,
+   "derived_from": 93,
+   "example_of": 10,
+   "refutes": 11,
+   "supports": 21
+  },
+  "by_type": {
+   "concept": 57,
+   "finding": 31,
+   "instrument": 14,
+   "rule": 4,
+   "source": 35
+  },
+  "edges": 322,
+  "nodes": 141
+ },
+ "edges": [
+  {
+   "from": "bal",
+   "kind": "depends_on",
+   "origin": "ontology",
+   "rel": "durumu belirler",
+   "to": "align"
+  },
+  {
+   "from": "bal",
+   "kind": "supports",
+   "origin": "ontology",
+   "rel": "dengede dönüş beklenir",
+   "to": "revedge"
+  },
+  {
+   "from": "bal",
+   "kind": "depends_on",
+   "origin": "ontology",
+   "rel": "sakin↔oynak ekseni",
+   "to": "volc"
+  },
+  {
+   "from": "carry",
+   "kind": "depends_on",
+   "origin": "ontology",
+   "rel": "faizi belirler",
+   "to": "cb"
+  },
+  {
+   "from": "cheap",
+   "kind": "example_of",
+   "origin": "ontology",
+   "rel": "alt türü",
+   "to": "revedge"
+  },
+  {
+   "from": "cheap",
+   "kind": "derived_from",
+   "origin": "ontology",
+   "rel": "sınadı",
+   "to": "selfrule"
+  },
+  {
+   "from": "cond",
+   "kind": "depends_on",
+   "origin": "ontology",
+   "rel": "koşul",
+   "to": "surprise"
+  },
+  {
+   "from": "crowd",
+   "kind": "supports",
+   "origin": "ontology",
+   "rel": "coşku/panik",
+   "to": "align"
+  },
+  {
+   "from": "crowd",
+   "kind": "derived_from",
+   "origin": "ontology.poi",
+   "rel": "Prop sektörü: ödeme alanlar ~%7",
+   "to": "src:research/prop_firms/industry.md"
+  },
+  {
+   "from": "crowd",
+   "kind": "supports",
+   "origin": "ontology",
+   "rel": "oynaklık üretir",
+   "to": "volc"
+  },
+  {
+   "from": "cta",
+   "kind": "supports",
+   "origin": "ontology",
+   "rel": "büyütür",
+   "to": "trendweek"
+  },
+  {
+   "from": "fib",
+   "kind": "example_of",
+   "origin": "ontology",
+   "rel": "çekim yok",
+   "to": "revedge"
+  },
+  {
+   "from": "fib",
+   "kind": "example_of",
+   "origin": "ontology",
+   "rel": "içerir",
+   "to": "w3"
+  },
+  {
+   "from": "gannconf",
+   "kind": "example_of",
+   "origin": "ontology",
+   "rel": "4s hücresi",
+   "to": "nosave"
+  },
+  {
+   "from": "gannconf",
+   "kind": "example_of",
+   "origin": "ontology",
+   "rel": "katkı yok",
+   "to": "revedge"
+  },
+  {
+   "from": "hier",
+   "kind": "supports",
+   "origin": "ontology",
+   "rel": "ufuklar",
+   "to": "align"
+  },
+  {
+   "from": "hier",
+   "kind": "depends_on",
+   "origin": "ontology",
+   "rel": "zemini kurar",
+   "to": "cb"
+  },
+  {
+   "from": "hier",
+   "kind": "example_of",
+   "origin": "ontology",
+   "rel": "AUDNZD tezi",
+   "to": "cond"
+  },
+  {
+   "from": "inst",
+   "kind": "supports",
+   "origin": "ontology",
+   "rel": "akış",
+   "to": "align"
+  },
+  {
+   "from": "kb:acik-emirler-dolmamis-emirler",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:ayak-izi-market-maker-in"
+  },
+  {
+   "from": "kb:acik-emirler-dolmamis-emirler",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:range-yatay-aralik"
+  },
+  {
+   "from": "kb:acik-emirler-dolmamis-emirler",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:retest"
+  },
+  {
+   "from": "kb:acik-emirler-dolmamis-emirler",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:acik-likidite-alinmis-likidite",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:likidite-liquidity"
+  },
+  {
+   "from": "kb:acik-likidite-alinmis-likidite",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:tp-hedef"
+  },
+  {
+   "from": "kb:acik-likidite-alinmis-likidite",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:yakit"
+  },
+  {
+   "from": "kb:acik-likidite-alinmis-likidite",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:alarm",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:bias"
+  },
+  {
+   "from": "kb:alarm",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:pahalilik-ucuzluk-bolgeleri-premium-discount-pd-array-pre-dis"
+  },
+  {
+   "from": "kb:alarm",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:ara-bolge",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:pahalilik-ucuzluk-bolgeleri-premium-discount-pd-array-pre-dis"
+  },
+  {
+   "from": "kb:ara-bolge",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:scalp-trend-tersine-islem"
+  },
+  {
+   "from": "kb:ara-bolge",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:ara-swing-ara-trend-internal",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:choch-egitmenin-kullanimiyla"
+  },
+  {
+   "from": "kb:ara-swing-ara-trend-internal",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:ibos-internal-bos"
+  },
+  {
+   "from": "kb:ara-swing-ara-trend-internal",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:swing-ana-swing-ve-swing-guncelleme"
+  },
+  {
+   "from": "kb:ara-swing-ara-trend-internal",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:ayak-izi-market-maker-in",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:breakout-mumu"
+  },
+  {
+   "from": "kb:ayak-izi-market-maker-in",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:kirilim-teyidi-ltf-market-shift"
+  },
+  {
+   "from": "kb:ayak-izi-market-maker-in",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:supply-demand-arz-talep-bolgesi"
+  },
+  {
+   "from": "kb:ayak-izi-market-maker-in",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:bias",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:market-yapisi-uc-hal"
+  },
+  {
+   "from": "kb:bias",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:pahalilik-ucuzluk-bolgeleri-premium-discount-pd-array-pre-dis"
+  },
+  {
+   "from": "kb:bias",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:protected-swing-korunakli-swing-targeted-swing-hedef-swing"
+  },
+  {
+   "from": "kb:bias",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:bos-break-of-structure",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:msb-market-yapisinin-yon-degistirmesi"
+  },
+  {
+   "from": "kb:bos-break-of-structure",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:swing-ana-swing-ve-swing-guncelleme"
+  },
+  {
+   "from": "kb:bos-break-of-structure",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:breaker-supplydemand-donusumu",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:engel"
+  },
+  {
+   "from": "kb:breaker-supplydemand-donusumu",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:supply-demand-arz-talep-bolgesi"
+  },
+  {
+   "from": "kb:breaker-supplydemand-donusumu",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:breakout-mumu",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:ayak-izi-market-maker-in"
+  },
+  {
+   "from": "kb:breakout-mumu",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:fake-tuzak-manipulasyon-sahte-kirilim"
+  },
+  {
+   "from": "kb:breakout-mumu",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:choch-egitmenin-kullanimiyla",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:geri-cekilme-pullback"
+  },
+  {
+   "from": "kb:choch-egitmenin-kullanimiyla",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:ibos-internal-bos"
+  },
+  {
+   "from": "kb:choch-egitmenin-kullanimiyla",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:msb-market-yapisinin-yon-degistirmesi"
+  },
+  {
+   "from": "kb:choch-egitmenin-kullanimiyla",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:engel",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:breaker-supplydemand-donusumu"
+  },
+  {
+   "from": "kb:engel",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:tp-hedef"
+  },
+  {
+   "from": "kb:engel",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:eq-denge-noktasi",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:pahalilik-ucuzluk-bolgeleri-premium-discount-pd-array-pre-dis"
+  },
+  {
+   "from": "kb:eq-denge-noktasi",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:r-risk-birimi-ve-pozisyon-boyutu"
+  },
+  {
+   "from": "kb:eq-denge-noktasi",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:equal-high-equal-low-esit-tepe-esit-dip",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:likidite-avi-fitil-atma-stop-patlatma"
+  },
+  {
+   "from": "kb:equal-high-equal-low-esit-tepe-esit-dip",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:fake-tuzak-manipulasyon-sahte-kirilim",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:breakout-mumu"
+  },
+  {
+   "from": "kb:fake-tuzak-manipulasyon-sahte-kirilim",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:likidite-avi-fitil-atma-stop-patlatma"
+  },
+  {
+   "from": "kb:fake-tuzak-manipulasyon-sahte-kirilim",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:fitil-igne-kirilim-olcutu-olarak",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:ftr",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:pivot-demand-ara-durak"
+  },
+  {
+   "from": "kb:ftr",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:fvg-fair-value-gap",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:likidite-liquidity"
+  },
+  {
+   "from": "kb:fvg-fair-value-gap",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:tp-hedef"
+  },
+  {
+   "from": "kb:fvg-fair-value-gap",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:geri-cekilme-pullback",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:choch-egitmenin-kullanimiyla"
+  },
+  {
+   "from": "kb:geri-cekilme-pullback",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:pahalilik-ucuzluk-bolgeleri-premium-discount-pd-array-pre-dis"
+  },
+  {
+   "from": "kb:geri-cekilme-pullback",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:pivot-demand-ara-durak"
+  },
+  {
+   "from": "kb:geri-cekilme-pullback",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:ibos-internal-bos",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:ara-swing-ara-trend-internal"
+  },
+  {
+   "from": "kb:ibos-internal-bos",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:choch-egitmenin-kullanimiyla"
+  },
+  {
+   "from": "kb:ibos-internal-bos",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:kirilim-teyidi-ltf-market-shift",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:msb-market-yapisinin-yon-degistirmesi"
+  },
+  {
+   "from": "kb:kirilim-teyidi-ltf-market-shift",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:retest"
+  },
+  {
+   "from": "kb:kirilim-teyidi-ltf-market-shift",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:zaman-dilimi-eslesmesi-htf-ltf"
+  },
+  {
+   "from": "kb:kirilim-teyidi-ltf-market-shift",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:kompres-yapi-compress-trend-likiditesi",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:acik-likidite-alinmis-likidite"
+  },
+  {
+   "from": "kb:kompres-yapi-compress-trend-likiditesi",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:range-supply-demand-ana-bolge-ve-alan-secimi"
+  },
+  {
+   "from": "kb:kompres-yapi-compress-trend-likiditesi",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:likidite-avi-fitil-atma-stop-patlatma",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:equal-high-equal-low-esit-tepe-esit-dip"
+  },
+  {
+   "from": "kb:likidite-avi-fitil-atma-stop-patlatma",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:fake-tuzak-manipulasyon-sahte-kirilim"
+  },
+  {
+   "from": "kb:likidite-avi-fitil-atma-stop-patlatma",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:likidite-liquidity",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:acik-likidite-alinmis-likidite"
+  },
+  {
+   "from": "kb:likidite-liquidity",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:kirilim-teyidi-ltf-market-shift"
+  },
+  {
+   "from": "kb:likidite-liquidity",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:likidite-avi-fitil-atma-stop-patlatma"
+  },
+  {
+   "from": "kb:likidite-liquidity",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:yakit"
+  },
+  {
+   "from": "kb:likidite-liquidity",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:market-maker-market-yapici",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:ayak-izi-market-maker-in"
+  },
+  {
+   "from": "kb:market-maker-market-yapici",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:parcali-alim"
+  },
+  {
+   "from": "kb:market-maker-market-yapici",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:range-yatay-aralik"
+  },
+  {
+   "from": "kb:market-maker-market-yapici",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:market-yapisi-uc-hal",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:bias"
+  },
+  {
+   "from": "kb:market-yapisi-uc-hal",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:bos-break-of-structure"
+  },
+  {
+   "from": "kb:market-yapisi-uc-hal",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:msb-market-yapisinin-yon-degistirmesi"
+  },
+  {
+   "from": "kb:market-yapisi-uc-hal",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:swing-ana-swing-ve-swing-guncelleme"
+  },
+  {
+   "from": "kb:market-yapisi-uc-hal",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:msb-market-yapisinin-yon-degistirmesi",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:bos-break-of-structure"
+  },
+  {
+   "from": "kb:msb-market-yapisinin-yon-degistirmesi",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:choch-egitmenin-kullanimiyla"
+  },
+  {
+   "from": "kb:msb-market-yapisinin-yon-degistirmesi",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:kirilim-teyidi-ltf-market-shift"
+  },
+  {
+   "from": "kb:msb-market-yapisinin-yon-degistirmesi",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:ote",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:pahalilik-ucuzluk-bolgeleri-premium-discount-pd-array-pre-dis",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:ara-bolge"
+  },
+  {
+   "from": "kb:pahalilik-ucuzluk-bolgeleri-premium-discount-pd-array-pre-dis",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:bias"
+  },
+  {
+   "from": "kb:pahalilik-ucuzluk-bolgeleri-premium-discount-pd-array-pre-dis",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:eq-denge-noktasi"
+  },
+  {
+   "from": "kb:pahalilik-ucuzluk-bolgeleri-premium-discount-pd-array-pre-dis",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:parcali-alim",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:acik-emirler-dolmamis-emirler"
+  },
+  {
+   "from": "kb:parcali-alim",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:geri-cekilme-pullback"
+  },
+  {
+   "from": "kb:parcali-alim",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:range-yatay-aralik"
+  },
+  {
+   "from": "kb:parcali-alim",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:pivot-demand-ara-durak",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:ftr"
+  },
+  {
+   "from": "kb:pivot-demand-ara-durak",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:range-yatay-aralik"
+  },
+  {
+   "from": "kb:pivot-demand-ara-durak",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:protected-swing-korunakli-swing-targeted-swing-hedef-swing",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:bias"
+  },
+  {
+   "from": "kb:protected-swing-korunakli-swing-targeted-swing-hedef-swing",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:swing-ana-swing-ve-swing-guncelleme"
+  },
+  {
+   "from": "kb:protected-swing-korunakli-swing-targeted-swing-hedef-swing",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:r-risk-birimi-ve-pozisyon-boyutu",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:eq-denge-noktasi"
+  },
+  {
+   "from": "kb:r-risk-birimi-ve-pozisyon-boyutu",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:stop"
+  },
+  {
+   "from": "kb:r-risk-birimi-ve-pozisyon-boyutu",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:range-supply-demand-ana-bolge-ve-alan-secimi",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:kompres-yapi-compress-trend-likiditesi"
+  },
+  {
+   "from": "kb:range-supply-demand-ana-bolge-ve-alan-secimi",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:pivot-demand-ara-durak"
+  },
+  {
+   "from": "kb:range-supply-demand-ana-bolge-ve-alan-secimi",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:range-yatay-aralik",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:breakout-mumu"
+  },
+  {
+   "from": "kb:range-yatay-aralik",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:range-supply-demand-ana-bolge-ve-alan-secimi"
+  },
+  {
+   "from": "kb:range-yatay-aralik",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:retest"
+  },
+  {
+   "from": "kb:range-yatay-aralik",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:retest",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:acik-emirler-dolmamis-emirler"
+  },
+  {
+   "from": "kb:retest",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:kirilim-teyidi-ltf-market-shift"
+  },
+  {
+   "from": "kb:retest",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:scalp-trend-tersine-islem",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:ara-bolge"
+  },
+  {
+   "from": "kb:scalp-trend-tersine-islem",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:stop",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:supply-demand-arz-talep-bolgesi",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:swing-ana-swing-ve-swing-guncelleme",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:ara-swing-ara-trend-internal"
+  },
+  {
+   "from": "kb:swing-ana-swing-ve-swing-guncelleme",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:bos-break-of-structure"
+  },
+  {
+   "from": "kb:swing-ana-swing-ve-swing-guncelleme",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:msb-market-yapisinin-yon-degistirmesi"
+  },
+  {
+   "from": "kb:swing-ana-swing-ve-swing-guncelleme",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:protected-swing-korunakli-swing-targeted-swing-hedef-swing"
+  },
+  {
+   "from": "kb:swing-ana-swing-ve-swing-guncelleme",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:tp-hedef",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:acik-likidite-alinmis-likidite"
+  },
+  {
+   "from": "kb:tp-hedef",
+   "kind": "depends_on",
+   "origin": "kb.related",
+   "rel": "İlgili",
+   "to": "kb:engel"
+  },
+  {
+   "from": "kb:tp-hedef",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:uc-kondisyon",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:yakit",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "kb:zaman-dilimi-eslesmesi-htf-ltf",
+   "kind": "derived_from",
+   "origin": "kb",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "liq",
+   "kind": "example_of",
+   "origin": "ontology",
+   "rel": "özel formu",
+   "to": "loop"
+  },
+  {
+   "from": "liq",
+   "kind": "depends_on",
+   "origin": "ontology",
+   "rel": "arar",
+   "to": "mm"
+  },
+  {
+   "from": "liq",
+   "kind": "derived_from",
+   "origin": "ontology",
+   "rel": "sınadı",
+   "to": "placebo"
+  },
+  {
+   "from": "liq",
+   "kind": "refutes",
+   "origin": "ontology",
+   "rel": "tepki var, yön yok",
+   "to": "revedge"
+  },
+  {
+   "from": "liq",
+   "kind": "supports",
+   "origin": "ontology",
+   "rel": "delip döner",
+   "to": "stop"
+  },
+  {
+   "from": "manip",
+   "kind": "example_of",
+   "origin": "ontology",
+   "rel": "ölçülebilir hali",
+   "to": "mm"
+  },
+  {
+   "from": "mm",
+   "kind": "derived_from",
+   "origin": "ontology.poi",
+   "rel": "Likidite modülü (m6)",
+   "to": "src:https://omerkaz.github.io/smc-temeli/"
+  },
+  {
+   "from": "placebo",
+   "kind": "derived_from",
+   "origin": "ontology.poi",
+   "rel": "Pine regresyon laboratuvarı",
+   "to": "src:indicator_lab/README.md"
+  },
+  {
+   "from": "revedge",
+   "kind": "derived_from",
+   "origin": "ontology",
+   "rel": "sınadı",
+   "to": "placebo"
+  },
+  {
+   "evidence": "carry POI cites research/audnzd/REPORT.md",
+   "from": "rs:audnzd",
+   "kind": "derived_from",
+   "origin": "ontology.poi",
+   "to": "carry"
+  },
+  {
+   "evidence": "cb POI cites research/audnzd/REPORT.md",
+   "from": "rs:audnzd",
+   "kind": "derived_from",
+   "origin": "ontology.poi",
+   "to": "cb"
+  },
+  {
+   "evidence": "hier POI cites research/audnzd/REPORT.md",
+   "from": "rs:audnzd",
+   "kind": "derived_from",
+   "origin": "ontology.poi",
+   "to": "hier"
+  },
+  {
+   "from": "rs:audnzd",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:AUDNZD"
+  },
+  {
+   "from": "rs:audnzd",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:research/audnzd/REPORT.md"
+  },
+  {
+   "from": "rs:dax_band",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:GER40"
+  },
+  {
+   "evidence": "`REPORT_ek_bb_vwap_EN.md` dosyasında. Sonuç aynı: red.",
+   "from": "rs:dax_band",
+   "kind": "supports",
+   "origin": "research.mention",
+   "to": "rs:dax_band_bb_vwap"
+  },
+  {
+   "from": "rs:dax_band",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:research/dax_band/REPORT.md"
+  },
+  {
+   "from": "rs:dax_band",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:research/dax_band/ref_tables.md"
+  },
+  {
+   "from": "rs:dax_band",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:research/dax_band/spec.md"
+  },
+  {
+   "from": "rs:dax_band_bb_vwap",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:GER40"
+  },
+  {
+   "from": "rs:dax_band_bb_vwap",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:research/dax_band/REPORT_ek_bb_vwap_EN.md"
+  },
+  {
+   "evidence": "cheap POI cites research/fvg_lab/REPORT_chain.md",
+   "from": "rs:fvg_chain",
+   "kind": "refutes",
+   "origin": "ontology.poi",
+   "to": "cheap"
+  },
+  {
+   "from": "rs:fvg_chain",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:BTCUSD"
+  },
+  {
+   "from": "rs:fvg_chain",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:EURUSD"
+  },
+  {
+   "from": "rs:fvg_chain",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:GBPUSD"
+  },
+  {
+   "from": "rs:fvg_chain",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:GER40"
+  },
+  {
+   "from": "rs:fvg_chain",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:NAS100"
+  },
+  {
+   "from": "rs:fvg_chain",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:US30"
+  },
+  {
+   "from": "rs:fvg_chain",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:US500"
+  },
+  {
+   "from": "rs:fvg_chain",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:USDJPY"
+  },
+  {
+   "from": "rs:fvg_chain",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:USDX"
+  },
+  {
+   "from": "rs:fvg_chain",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:XAUUSD"
+  },
+  {
+   "from": "rs:fvg_chain",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:XTIUSD"
+  },
+  {
+   "from": "rs:fvg_chain",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:research/fvg_lab/REPORT_chain.md"
+  },
+  {
+   "evidence": "trendgate POI cites research/fvg_lab/REPORT_chain.md",
+   "from": "rs:fvg_chain",
+   "kind": "refutes",
+   "origin": "ontology.poi",
+   "to": "trendgate"
+  },
+  {
+   "evidence": "gannconf POI cites research/fvg_lab/REPORT_gann_fvg.md",
+   "from": "rs:fvg_gann",
+   "kind": "refutes",
+   "origin": "ontology.poi",
+   "to": "gannconf"
+  },
+  {
+   "from": "rs:fvg_gann",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:BTCUSD"
+  },
+  {
+   "from": "rs:fvg_gann",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:EURUSD"
+  },
+  {
+   "from": "rs:fvg_gann",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:GER40"
+  },
+  {
+   "from": "rs:fvg_gann",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:NAS100"
+  },
+  {
+   "from": "rs:fvg_gann",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:USDX"
+  },
+  {
+   "from": "rs:fvg_gann",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:XAUUSD"
+  },
+  {
+   "from": "rs:fvg_gann",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:research/fvg_lab/REPORT_gann_fvg.md"
+  },
+  {
+   "from": "rs:fvg_lab",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:BTCUSD"
+  },
+  {
+   "from": "rs:fvg_lab",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:EURUSD"
+  },
+  {
+   "from": "rs:fvg_lab",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:GBPUSD"
+  },
+  {
+   "from": "rs:fvg_lab",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:GER40"
+  },
+  {
+   "from": "rs:fvg_lab",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:NAS100"
+  },
+  {
+   "from": "rs:fvg_lab",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:US30"
+  },
+  {
+   "from": "rs:fvg_lab",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:US500"
+  },
+  {
+   "from": "rs:fvg_lab",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:USDJPY"
+  },
+  {
+   "from": "rs:fvg_lab",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:USDX"
+  },
+  {
+   "from": "rs:fvg_lab",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:XAUUSD"
+  },
+  {
+   "from": "rs:fvg_lab",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:XTIUSD"
+  },
+  {
+   "evidence": "liq POI cites research/fvg_lab/REPORT.md",
+   "from": "rs:fvg_lab",
+   "kind": "supports",
+   "origin": "ontology.poi",
+   "to": "liq"
+  },
+  {
+   "from": "rs:fvg_lab",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:research/fvg_lab/REPORT.md"
+  },
+  {
+   "from": "rs:fvg_reaction",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:BTCUSD"
+  },
+  {
+   "from": "rs:fvg_reaction",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:EURUSD"
+  },
+  {
+   "from": "rs:fvg_reaction",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:GER40"
+  },
+  {
+   "from": "rs:fvg_reaction",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:NAS100"
+  },
+  {
+   "from": "rs:fvg_reaction",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:USDX"
+  },
+  {
+   "from": "rs:fvg_reaction",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:XAUUSD"
+  },
+  {
+   "evidence": "liq POI cites research/fvg_lab/REPORT_reaction.md",
+   "from": "rs:fvg_reaction",
+   "kind": "supports",
+   "origin": "ontology.poi",
+   "to": "liq"
+  },
+  {
+   "from": "rs:fvg_reaction",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:research/fvg_lab/REPORT_reaction.md"
+  },
+  {
+   "evidence": "stop POI cites research/fvg_lab/REPORT_reaction.md",
+   "from": "rs:fvg_reaction",
+   "kind": "supports",
+   "origin": "ontology.poi",
+   "to": "stop"
+  },
+  {
+   "evidence": "cheap POI cites indicator_lab/eval_g144_report.md",
+   "from": "rs:g144_eval",
+   "kind": "refutes",
+   "origin": "ontology.poi",
+   "to": "cheap"
+  },
+  {
+   "from": "rs:g144_eval",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:EURUSD"
+  },
+  {
+   "from": "rs:g144_eval",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:NAS100"
+  },
+  {
+   "from": "rs:g144_eval",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:USDX"
+  },
+  {
+   "from": "rs:g144_eval",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:XAUUSD"
+  },
+  {
+   "from": "rs:g144_eval",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:indicator_lab/eval_g144_report.md"
+  },
+  {
+   "evidence": "fib POI cites research/gann_box_len/REPORT.md",
+   "from": "rs:gann_box_len",
+   "kind": "refutes",
+   "origin": "ontology.poi",
+   "to": "fib"
+  },
+  {
+   "evidence": "gannconf POI cites research/gann_box_len/REPORT.md",
+   "from": "rs:gann_box_len",
+   "kind": "refutes",
+   "origin": "ontology.poi",
+   "to": "gannconf"
+  },
+  {
+   "from": "rs:gann_box_len",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:BTCUSD"
+  },
+  {
+   "from": "rs:gann_box_len",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:DXY"
+  },
+  {
+   "from": "rs:gann_box_len",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:EURUSD"
+  },
+  {
+   "from": "rs:gann_box_len",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:XAUUSD"
+  },
+  {
+   "evidence": "consistent with gann_breaks REPORT.md",
+   "from": "rs:gann_box_len",
+   "kind": "supports",
+   "origin": "research.mention",
+   "to": "rs:gann_breaks"
+  },
+  {
+   "from": "rs:gann_box_len",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:research/gann_box_len/REPORT.md"
+  },
+  {
+   "from": "rs:gann_breaks",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:BTCUSD"
+  },
+  {
+   "from": "rs:gann_breaks",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:DXY"
+  },
+  {
+   "from": "rs:gann_breaks",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:EURUSD"
+  },
+  {
+   "from": "rs:gann_breaks",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:XAUUSD"
+  },
+  {
+   "evidence": "revedge POI cites research/gann_breaks/REPORT.md",
+   "from": "rs:gann_breaks",
+   "kind": "refutes",
+   "origin": "ontology.poi",
+   "to": "revedge"
+  },
+  {
+   "from": "rs:gann_breaks",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:research/gann_breaks/REPORT.md"
+  },
+  {
+   "from": "rs:hedge_band",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:BTCUSD"
+  },
+  {
+   "from": "rs:hedge_band",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:EURUSD"
+  },
+  {
+   "from": "rs:hedge_band",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:XAUUSD"
+  },
+  {
+   "evidence": "Data: `../gann_breaks/raw`",
+   "from": "rs:hedge_band",
+   "kind": "derived_from",
+   "origin": "research.mention",
+   "to": "rs:gann_breaks"
+  },
+  {
+   "from": "rs:hedge_band",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:research/hedge_band/REPORT.md"
+  },
+  {
+   "from": "rs:indicator_v3_eval",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:EURUSD"
+  },
+  {
+   "from": "rs:indicator_v3_eval",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:NAS100"
+  },
+  {
+   "from": "rs:indicator_v3_eval",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:USDX"
+  },
+  {
+   "from": "rs:indicator_v3_eval",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:XAUUSD"
+  },
+  {
+   "from": "rs:indicator_v3_eval",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:indicator_lab/eval_report_v3.md"
+  },
+  {
+   "from": "rs:indicator_v4_eval",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:EURUSD"
+  },
+  {
+   "from": "rs:indicator_v4_eval",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:NAS100"
+  },
+  {
+   "from": "rs:indicator_v4_eval",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:USDX"
+  },
+  {
+   "from": "rs:indicator_v4_eval",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:XAUUSD"
+  },
+  {
+   "evidence": "# v3 vs v4 — primary metric delta",
+   "from": "rs:indicator_v4_eval",
+   "kind": "derived_from",
+   "origin": "research.mention",
+   "to": "rs:indicator_v3_eval"
+  },
+  {
+   "from": "rs:indicator_v4_eval",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:indicator_lab/compare_v3_v4.md"
+  },
+  {
+   "from": "rs:indicator_v4_eval",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:indicator_lab/eval_report_v4.md"
+  },
+  {
+   "evidence": "zone POI cites indicator_lab/eval_report_v4.md, indicator_lab/compare_v3_v4.md",
+   "from": "rs:indicator_v4_eval",
+   "kind": "refutes",
+   "origin": "ontology.poi",
+   "to": "zone"
+  },
+  {
+   "from": "rs:l4u4_confluence",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:BTCUSD"
+  },
+  {
+   "from": "rs:l4u4_confluence",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:EURUSD"
+  },
+  {
+   "from": "rs:l4u4_confluence",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:GER40"
+  },
+  {
+   "from": "rs:l4u4_confluence",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:NAS100"
+  },
+  {
+   "from": "rs:l4u4_confluence",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:USDX"
+  },
+  {
+   "from": "rs:l4u4_confluence",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:XAUUSD"
+  },
+  {
+   "evidence": "önceki `gann_breaks` bulgusunun teyidi",
+   "from": "rs:l4u4_confluence",
+   "kind": "supports",
+   "origin": "research.mention",
+   "to": "rs:gann_breaks"
+  },
+  {
+   "evidence": "önceki VP çalışmasıyla aynı",
+   "from": "rs:l4u4_confluence",
+   "kind": "supports",
+   "origin": "research.mention",
+   "to": "rs:vp_confluence"
+  },
+  {
+   "from": "rs:l4u4_confluence",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:research/l4u4_confluence/REPORT.md"
+  },
+  {
+   "from": "rs:range_candles_b",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:BTCUSD"
+  },
+  {
+   "from": "rs:range_candles_b",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:EURUSD"
+  },
+  {
+   "from": "rs:range_candles_b",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:GER40"
+  },
+  {
+   "from": "rs:range_candles_b",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:NAS100"
+  },
+  {
+   "from": "rs:range_candles_b",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:USDX"
+  },
+  {
+   "from": "rs:range_candles_b",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:XAUUSD"
+  },
+  {
+   "evidence": "This matches `gann_box_len`.",
+   "from": "rs:range_candles_b",
+   "kind": "supports",
+   "origin": "research.mention",
+   "to": "rs:gann_box_len"
+  },
+  {
+   "from": "rs:range_candles_b",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:research/range_candles/B_empirical.md"
+  },
+  {
+   "from": "rs:range_candles_b",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:research/range_candles/B_empirical/PREREG.md"
+  },
+  {
+   "from": "rs:range_candles_b",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:research/range_candles/SYNTHESIS.md"
+  },
+  {
+   "from": "rs:vp_confluence",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:BTCUSD"
+  },
+  {
+   "from": "rs:vp_confluence",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:EURUSD"
+  },
+  {
+   "from": "rs:vp_confluence",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:SOLUSD"
+  },
+  {
+   "from": "rs:vp_confluence",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:XAUUSD"
+  },
+  {
+   "evidence": "revedge POI cites research/vp_confluence/REPORT.md",
+   "from": "rs:vp_confluence",
+   "kind": "refutes",
+   "origin": "ontology.poi",
+   "to": "revedge"
+  },
+  {
+   "evidence": "Olay/sonuç mantığı birebir `~/markets/gann_breaks.py`'den",
+   "from": "rs:vp_confluence",
+   "kind": "derived_from",
+   "origin": "research.mention",
+   "to": "rs:gann_breaks"
+  },
+  {
+   "from": "rs:vp_confluence",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:research/vp_confluence/REPORT.md"
+  },
+  {
+   "from": "rs:yas_intel",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:BTCUSD"
+  },
+  {
+   "from": "rs:yas_intel",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:EURUSD"
+  },
+  {
+   "from": "rs:yas_intel",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:GBPUSD"
+  },
+  {
+   "from": "rs:yas_intel",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:GER40"
+  },
+  {
+   "from": "rs:yas_intel",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:NAS100"
+  },
+  {
+   "from": "rs:yas_intel",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:US30"
+  },
+  {
+   "from": "rs:yas_intel",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:US500"
+  },
+  {
+   "from": "rs:yas_intel",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:USDJPY"
+  },
+  {
+   "from": "rs:yas_intel",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:XAUUSD"
+  },
+  {
+   "from": "rs:yas_intel",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:XTIUSD"
+  },
+  {
+   "evidence": "UX unchanged from v3",
+   "from": "rs:yas_intel",
+   "kind": "derived_from",
+   "origin": "research.mention",
+   "to": "rs:yas_pivots_v3"
+  },
+  {
+   "from": "rs:yas_intel",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:research/yas_pivots/INTEL.md"
+  },
+  {
+   "evidence": "volc POI cites research/yas_pivots/INTEL.md",
+   "from": "rs:yas_intel",
+   "kind": "supports",
+   "origin": "ontology.poi",
+   "to": "volc"
+  },
+  {
+   "from": "rs:yas_pivots",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:NAS100"
+  },
+  {
+   "evidence": "revedge POI cites research/yas_pivots/REPORT.md",
+   "from": "rs:yas_pivots",
+   "kind": "refutes",
+   "origin": "ontology.poi",
+   "to": "revedge"
+  },
+  {
+   "from": "rs:yas_pivots",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:research/yas_pivots/REPORT.md"
+  },
+  {
+   "from": "rs:yas_pivots_v3",
+   "kind": "depends_on",
+   "origin": "research.data",
+   "to": "inst:NAS100"
+  },
+  {
+   "from": "rs:yas_pivots_v3",
+   "kind": "derived_from",
+   "origin": "research.path",
+   "to": "src:research/yas_pivots/REPORT_v3.md"
+  },
+  {
+   "evidence": "volc POI cites research/yas_pivots/REPORT_v3.md",
+   "from": "rs:yas_pivots_v3",
+   "kind": "supports",
+   "origin": "ontology.poi",
+   "to": "volc"
+  },
+  {
+   "from": "selfrule",
+   "kind": "derived_from",
+   "origin": "ontology.poi",
+   "rel": "Hesap denetimi",
+   "to": "src:research/audit_2026-10/REPORT.md"
+  },
+  {
+   "from": "stop",
+   "kind": "depends_on",
+   "origin": "ontology",
+   "rel": "stop ölçeği",
+   "to": "volc"
+  },
+  {
+   "from": "surprise",
+   "kind": "supports",
+   "origin": "ontology",
+   "rel": "yeniden fiyatlar",
+   "to": "hier"
+  },
+  {
+   "from": "surprise",
+   "kind": "supports",
+   "origin": "ontology",
+   "rel": "sıçrama",
+   "to": "volc"
+  },
+  {
+   "from": "trendgate",
+   "kind": "derived_from",
+   "origin": "ontology",
+   "rel": "sınadı",
+   "to": "placebo"
+  },
+  {
+   "from": "trendweek",
+   "kind": "depends_on",
+   "origin": "ontology",
+   "rel": "maliyet/getiri",
+   "to": "carry"
+  },
+  {
+   "from": "trendweek",
+   "kind": "derived_from",
+   "origin": "ontology",
+   "rel": "sıradaki test",
+   "to": "selfrule"
+  },
+  {
+   "from": "trendweek",
+   "kind": "derived_from",
+   "origin": "ontology",
+   "rel": "ölçek yanlış",
+   "to": "trendgate"
+  },
+  {
+   "from": "volc",
+   "kind": "derived_from",
+   "origin": "ontology",
+   "rel": "sınadı",
+   "to": "placebo"
+  },
+  {
+   "from": "volc",
+   "kind": "derived_from",
+   "origin": "ontology.poi",
+   "rel": "Pine: Yas Pivots v3",
+   "to": "src:pine/yas_pivots_v3.pine"
+  },
+  {
+   "from": "volc",
+   "kind": "derived_from",
+   "origin": "ontology",
+   "rel": "ölçülür",
+   "to": "w1"
+  },
+  {
+   "from": "w1",
+   "kind": "depends_on",
+   "origin": "ontology",
+   "rel": "fiyatı değiştirir",
+   "to": "loop"
+  },
+  {
+   "from": "w1",
+   "kind": "derived_from",
+   "origin": "ontology.poi",
+   "rel": "cTrader trendbar verisi (bid)",
+   "to": "src:research/l4u4_confluence/fetch_bars.py"
+  },
+  {
+   "from": "w1",
+   "kind": "derived_from",
+   "origin": "ontology.poi",
+   "rel": "TV ↔ cTrader feed paritesi",
+   "to": "src:research/range_candles/D_feeds_sessions.md"
+  },
+  {
+   "from": "w2",
+   "kind": "supports",
+   "origin": "ontology",
+   "rel": "besler",
+   "to": "loop"
+  },
+  {
+   "from": "w2",
+   "kind": "derived_from",
+   "origin": "ontology.poi",
+   "rel": "Kendi hesap denetimi: FOMO, ortalama düşürme",
+   "to": "src:research/audit_2026-10/REPORT.md"
+  },
+  {
+   "from": "w3",
+   "kind": "supports",
+   "origin": "ontology",
+   "rel": "besler",
+   "to": "loop"
+  },
+  {
+   "from": "w3",
+   "kind": "derived_from",
+   "origin": "ontology.poi",
+   "rel": "SMC Temeli müfredatı",
+   "to": "src:https://omerkaz.github.io/smc-temeli/"
+  },
+  {
+   "from": "w3",
+   "kind": "derived_from",
+   "origin": "ontology.poi",
+   "rel": "Playlist bilgi tabanı",
+   "to": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+  },
+  {
+   "from": "zone",
+   "kind": "example_of",
+   "origin": "ontology",
+   "rel": "alt türü",
+   "to": "revedge"
+  },
+  {
+   "from": "zone",
+   "kind": "example_of",
+   "origin": "ontology",
+   "rel": "içerir",
+   "to": "w3"
+  }
+ ],
+ "nodes": [
+  {
+   "falsifier": "Hizalanma önceden ölçülebilir bir skora çevrilirse test edilebilir.",
+   "group": "actors",
+   "group_label": "2 · Aktörler ve güç hiyerarşisi",
+   "id": "align",
+   "label": "Ufuklar hizalıysa göç, çatışıyorsa denge",
+   "ontology_kind": "ilişki",
+   "origin": "ontology",
+   "sources": [],
+   "status": "M",
+   "summary": "Makro + akış + kalabalık aynı yöndeyse trend; değilse aralık.",
+   "type": "concept"
+  },
+  {
+   "falsifier": "Haftalık testte 'aralık içi' haftaların karşı uca dönme oranı rastgele haftalardan farksızsa.",
+   "group": "states",
+   "group_label": "3 · Durumlar",
+   "id": "bal",
+   "label": "Denge / göç ayrımı",
+   "ontology_kind": "kavram",
+   "origin": "ontology",
+   "sources": [],
+   "status": "A",
+   "summary": "Fiyat önceki haftanın aralığında mı, dışında mı? Auction Market Theory, Wyckoff, AMD aynı ikiliğin dilleri.",
+   "type": "concept"
+  },
+  {
+   "group": "events",
+   "group_label": "5 · Olaylar ve sürpriz",
+   "id": "carry",
+   "label": "Carry ve swap",
+   "ontology_kind": "kavram",
+   "origin": "ontology",
+   "sources": [
+    {
+     "label": "AUDNZD raporu",
+     "path": "research/audnzd/REPORT.md",
+     "url": null
+    }
+   ],
+   "status": "T",
+   "summary": "Swing'de maliyet = swap. AUDNZD long +0.352 pip/gün, short −0.804. Brent short Haziran'a kadar ≈ −$21/varil (başabaş 77.6).",
+   "type": "concept"
+  },
+  {
+   "group": "actors",
+   "group_label": "2 · Aktörler ve güç hiyerarşisi",
+   "id": "cb",
+   "label": "Merkez bankası",
+   "ontology_kind": "aktör",
+   "origin": "ontology",
+   "sources": [
+    {
+     "label": "RBA 4.85% / RBNZ 2.75%, fark ve beklenti yolu",
+     "path": "research/audnzd/REPORT.md",
+     "url": null
+    }
+   ],
+   "summary": "Ufuk: yıllar. Amaç: enflasyon, istihdam, istikrar. İz: faiz zemini, rejim.",
+   "type": "concept"
+  },
+  {
+   "group": "mech",
+   "group_label": "4 · Mekanizmalar ve seviyeler",
+   "id": "cheap",
+   "label": "Ucuzda al / pahalıda sat (gün içi)",
+   "ontology_kind": "iddia",
+   "origin": "ontology",
+   "sources": [
+    {
+     "label": "G144 değerlendirme",
+     "path": "indicator_lab/eval_g144_report.md",
+     "url": null
+    },
+    {
+     "label": "Zincir testi",
+     "path": "research/fvg_lab/REPORT_chain.md",
+     "url": null
+    }
+   ],
+   "status": "Y",
+   "summary": "G144 kutu bias'ı −4.2 puan OOS; zincirde 'yer' katmanı 0 ya da negatif.",
+   "type": "finding"
+  },
+  {
+   "group": "method",
+   "group_label": "6 · Yöntem",
+   "id": "cond",
+   "label": "Koşullu tahmin",
+   "ontology_kind": "kural",
+   "origin": "ontology",
+   "sources": [],
+   "summary": "Bilimsel: 'Eğer RBNZ artırır ve 2y fark < 0.75 → AUDNZD 1.18–1.20 eğilimi artar.' Kehanet: 'AUDNZD 1.28'e gider.'",
+   "type": "rule"
+  },
+  {
+   "group": "actors",
+   "group_label": "2 · Aktörler ve güç hiyerarşisi",
+   "id": "crowd",
+   "label": "Kalabalık",
+   "ontology_kind": "aktör",
+   "origin": "ontology",
+   "sources": [
+    {
+     "label": "Prop sektörü: ödeme alanlar ~%7",
+     "path": "research/prop_firms/industry.md",
+     "url": null
+    }
+   ],
+   "summary": "Ufuk: gün–hafta. Kısıt: teminat, stop-out. İz: coşku, panik, aşırı uzama.",
+   "type": "concept"
+  },
+  {
+   "group": "actors",
+   "group_label": "2 · Aktörler ve güç hiyerarşisi",
+   "id": "cta",
+   "label": "Sistematik (CTA)",
+   "ontology_kind": "aktör",
+   "origin": "ontology",
+   "sources": [],
+   "summary": "Ufuk: hafta–ay. Amaç: trend takibi. İz: trendi büyütmek.",
+   "type": "concept"
+  },
+  {
+   "falsifier": "Ön kayıtlı: 0.618/0.786'da dokunuşta tepki, aynı sayıda rastgele orana göre.",
+   "group": "mech",
+   "group_label": "4 · Mekanizmalar ve seviyeler",
+   "id": "fib",
+   "label": "Piyasa harmoniktir (Fibonacci)",
+   "ontology_kind": "iddia",
+   "origin": "ontology",
+   "sources": [
+    {
+     "label": "Gann kutu uzunluğu (retracement çekimi)",
+     "path": "research/gann_box_len/REPORT.md",
+     "url": null
+    }
+   ],
+   "status": "M",
+   "summary": "Bacağa çekilen retracement seviyeleri çekim göstermedi (1.02; 1.00 = çekim yok). Çok çizgi = her zaman birine yakın. %50'nin gerekçesi müzayede (adil değer), Fibonacci değil.",
+   "type": "finding"
+  },
+  {
+   "group": "mech",
+   "group_label": "4 · Mekanizmalar ve seviyeler",
+   "id": "gannconf",
+   "label": "Gann seviyesi çakışması",
+   "ontology_kind": "iddia",
+   "origin": "ontology",
+   "sources": [
+    {
+     "label": "FVG × Gann",
+     "path": "research/fvg_lab/REPORT_gann_fvg.md",
+     "url": null
+    },
+    {
+     "label": "Gann kutu uzunluğu",
+     "path": "research/gann_box_len/REPORT.md",
+     "url": null
+    }
+   ],
+   "status": "Y",
+   "summary": "Gann çizgileri rastgele ızgaradan farksız; FVG'ye katkısı yok (1s +0.005R).",
+   "type": "finding"
+  },
+  {
+   "evidence": "Tek parite, tek dönem.",
+   "falsifier": "Korelasyonun dağılması ya da başka paritelerde tutmaması.",
+   "group": "actors",
+   "group_label": "2 · Aktörler ve güç hiyerarşisi",
+   "id": "hier",
+   "label": "Ufuk hiyerarşisi",
+   "ontology_kind": "ilişki",
+   "origin": "ontology",
+   "sources": [
+    {
+     "label": "AUDNZD raporu §2",
+     "path": "research/audnzd/REPORT.md",
+     "url": null
+    }
+   ],
+   "status": "T",
+   "summary": "Uzun ufuk nereye, kısa ufuk nasıl gidileceğini belirler. AUDNZD ile AU–NZ 2y tahvil farkı korelasyonu 104 haftada 0.93.",
+   "type": "concept"
+  },
+  {
+   "group": "actors",
+   "group_label": "2 · Aktörler ve güç hiyerarşisi",
+   "id": "inst",
+   "label": "Kurum / hedger",
+   "ontology_kind": "aktör",
+   "origin": "ontology",
+   "sources": [],
+   "summary": "Ufuk: ay–çeyrek. Amaç: riski dengelemek. İz: portföy dengeleme, ay sonu akışları.",
+   "type": "concept"
+  },
+  {
+   "group": "instrument",
+   "group_label": "Enstrümanlar",
+   "id": "inst:AUDNZD",
+   "label": "AUDNZD",
+   "origin": "research",
+   "sources": [],
+   "summary": "AUDNZD: araştırmalarda kullanılan enstrüman.",
+   "type": "instrument"
+  },
+  {
+   "group": "instrument",
+   "group_label": "Enstrümanlar",
+   "id": "inst:BTCUSD",
+   "label": "BTCUSD",
+   "origin": "research",
+   "sources": [],
+   "summary": "BTCUSD: araştırmalarda kullanılan enstrüman.",
+   "type": "instrument"
+  },
+  {
+   "group": "instrument",
+   "group_label": "Enstrümanlar",
+   "id": "inst:DXY",
+   "label": "DXY",
+   "origin": "research",
+   "sources": [],
+   "summary": "DXY: araştırmalarda kullanılan enstrüman.",
+   "type": "instrument"
+  },
+  {
+   "group": "instrument",
+   "group_label": "Enstrümanlar",
+   "id": "inst:EURUSD",
+   "label": "EURUSD",
+   "origin": "research",
+   "sources": [],
+   "summary": "EURUSD: araştırmalarda kullanılan enstrüman.",
+   "type": "instrument"
+  },
+  {
+   "group": "instrument",
+   "group_label": "Enstrümanlar",
+   "id": "inst:GBPUSD",
+   "label": "GBPUSD",
+   "origin": "research",
+   "sources": [],
+   "summary": "GBPUSD: araştırmalarda kullanılan enstrüman.",
+   "type": "instrument"
+  },
+  {
+   "group": "instrument",
+   "group_label": "Enstrümanlar",
+   "id": "inst:GER40",
+   "label": "GER40",
+   "origin": "research",
+   "sources": [],
+   "summary": "GER40: araştırmalarda kullanılan enstrüman.",
+   "type": "instrument"
+  },
+  {
+   "group": "instrument",
+   "group_label": "Enstrümanlar",
+   "id": "inst:NAS100",
+   "label": "NAS100",
+   "origin": "research",
+   "sources": [],
+   "summary": "NAS100: araştırmalarda kullanılan enstrüman.",
+   "type": "instrument"
+  },
+  {
+   "group": "instrument",
+   "group_label": "Enstrümanlar",
+   "id": "inst:SOLUSD",
+   "label": "SOLUSD",
+   "origin": "research",
+   "sources": [],
+   "summary": "SOLUSD: araştırmalarda kullanılan enstrüman.",
+   "type": "instrument"
+  },
+  {
+   "group": "instrument",
+   "group_label": "Enstrümanlar",
+   "id": "inst:US30",
+   "label": "US30",
+   "origin": "research",
+   "sources": [],
+   "summary": "US30: araştırmalarda kullanılan enstrüman.",
+   "type": "instrument"
+  },
+  {
+   "group": "instrument",
+   "group_label": "Enstrümanlar",
+   "id": "inst:US500",
+   "label": "US500",
+   "origin": "research",
+   "sources": [],
+   "summary": "US500: araştırmalarda kullanılan enstrüman.",
+   "type": "instrument"
+  },
+  {
+   "group": "instrument",
+   "group_label": "Enstrümanlar",
+   "id": "inst:USDJPY",
+   "label": "USDJPY",
+   "origin": "research",
+   "sources": [],
+   "summary": "USDJPY: araştırmalarda kullanılan enstrüman.",
+   "type": "instrument"
+  },
+  {
+   "group": "instrument",
+   "group_label": "Enstrümanlar",
+   "id": "inst:USDX",
+   "label": "USDX",
+   "origin": "research",
+   "sources": [],
+   "summary": "USDX: araştırmalarda kullanılan enstrüman.",
+   "type": "instrument"
+  },
+  {
+   "group": "instrument",
+   "group_label": "Enstrümanlar",
+   "id": "inst:XAUUSD",
+   "label": "XAUUSD",
+   "origin": "research",
+   "sources": [],
+   "summary": "XAUUSD: araştırmalarda kullanılan enstrüman.",
+   "type": "instrument"
+  },
+  {
+   "group": "instrument",
+   "group_label": "Enstrümanlar",
+   "id": "inst:XTIUSD",
+   "label": "XTIUSD",
+   "origin": "research",
+   "sources": [],
+   "summary": "XTIUSD: araştırmalarda kullanılan enstrüman.",
+   "type": "instrument"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:acik-emirler-dolmamis-emirler",
+   "label": "Açık emirler (dolmamış emirler)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Açık emirler (dolmamış emirler)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0512.jpg",
+     "label": "Ders 01 · 05:12",
+     "lesson": "01",
+     "minute": "05:12"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0627.jpg",
+     "label": "Ders 01 · 06:27",
+     "lesson": "01",
+     "minute": "06:27"
+    }
+   ],
+   "summary": "Market maker'ın range'de dolduramadığı emir kısmı. \"100 milyon dolarlık emirlerin belki 30 milyonluk kısmı doldu, geri kalanları hâlâ açık duruyor.\" Retest beklentisinin gerekçesidir.",
+   "type": "concept"
+  },
+  {
+   "contradictions": [
+    "Ç6"
+   ],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:acik-likidite-alinmis-likidite",
+   "label": "Açık likidite / alınmış likidite",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Açık likidite / alınmış likidite",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0912.jpg",
+     "label": "Ders 01 · 09:12",
+     "lesson": "01",
+     "minute": "09:12"
+    },
+    {
+     "frame": "frames/06_pWGbtWnlHAY/06_1333.jpg",
+     "label": "Ders 06 · 13:33",
+     "lesson": "06",
+     "minute": "13:33"
+    }
+   ],
+   "summary": "Açık likidite henüz alınmamış, geride bırakılmış likiditedir; alınmış likidite, fiyatın ötesine geçip stopları patlattığı seviyedir. Temel kural: \"Hedefte açık likidite arıyoruz, entry noktasında alınmış bir likidite arıyoruz.\"",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:alarm",
+   "label": "Alarm",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Alarm",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_0000.jpg",
+     "label": "Ders 02 · 00:00",
+     "lesson": "02",
+     "minute": "00:00"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_0327.jpg",
+     "label": "Ders 02 · 03:27",
+     "lesson": "02",
+     "minute": "03:27"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_0136.jpg",
+     "label": "Ders 05 · 01:36",
+     "lesson": "05",
+     "minute": "01:36"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_1354.jpg",
+     "label": "Ders 05 · 13:39",
+     "lesson": "05",
+     "minute": "13:39"
+    }
+   ],
+   "summary": "Belirlenen bölgeye fiyat alarmı kurup ekrandan uzaklaşmak. \"Alarm atıyorum… alarmım çaldı, 5 dakikalıkta incelemeye başladım.\"",
+   "type": "concept"
+  },
+  {
+   "contradictions": [
+    "Ç9"
+   ],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:ara-bolge",
+   "label": "Ara bölge",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Ara bölge",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_0824.jpg",
+     "label": "Ders 05 · 08:24",
+     "lesson": "05",
+     "minute": "08:24"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_0051.jpg",
+     "label": "Ders 05 · 00:51",
+     "lesson": "05",
+     "minute": "00:51"
+    }
+   ],
+   "summary": "Pre-dis aracında EQ'nun iki yanındaki ortadaki iki (yeşil) çeyrek. \"Şu ara bölgelerin hiçbirinde işlem almam.\"",
+   "type": "concept"
+  },
+  {
+   "contradictions": [
+    "Ç8"
+   ],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:ara-swing-ara-trend-internal",
+   "label": "Ara swing / ara trend / internal",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Ara swing / ara trend / internal",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0312.jpg",
+     "label": "Ders 04 · 03:12",
+     "lesson": "04",
+     "minute": "03:12"
+    },
+    {
+     "frame": "frames/06_pWGbtWnlHAY/06_0000.jpg",
+     "label": "Ders 06 · 00:00",
+     "lesson": "06",
+     "minute": "00:00"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0633.jpg",
+     "label": "Ders 04 · 06:33",
+     "lesson": "04",
+     "minute": "06:33"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0718.jpg",
+     "label": "Ders 04 · 07:18",
+     "lesson": "04",
+     "minute": "07:18"
+    },
+    {
+     "frame": "frames/07_aS9rAc_-dQU/07_0118.jpg",
+     "label": "Ders 07 · 01:18",
+     "lesson": "07",
+     "minute": "01:18"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0815.jpg",
+     "label": "Ders 04 · 08:15",
+     "lesson": "04",
+     "minute": "08:15"
+    }
+   ],
+   "summary": "Ana swing tepe ve dibi arasında kalan küçük tepe ve dipler. \"Şu iki çizgi arasındaki hareketlerin hiçbirini dikkate almıyoruz. Bunların hiçbiri market yapısını bozan hareketler değil.\" \"Bunların hepsi ara trend.\"",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:ayak-izi-market-maker-in",
+   "label": "Ayak izi (market maker'ın)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Ayak izi (market maker'ın)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0445.jpg",
+     "label": "Ders 01 · 04:45",
+     "lesson": "01",
+     "minute": "04:45"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0712.jpg",
+     "label": "Ders 08 · 07:12",
+     "lesson": "08",
+     "minute": "07:12"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0742.jpg",
+     "label": "Ders 01 · 07:42",
+     "lesson": "01",
+     "minute": "07:42"
+    }
+   ],
+   "summary": "Market maker'ın grafikte bırakmak zorunda kaldığı iz. İki somut biçimi anlatılır:",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:bias",
+   "label": "Bias",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Bias",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_1206.jpg",
+     "label": "Ders 04 · 12:06",
+     "lesson": "04",
+     "minute": "12:06"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_0900.jpg",
+     "label": "Ders 05 · 09:00",
+     "lesson": "05",
+     "minute": "09:00"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_0045.jpg",
+     "label": "Ders 05 · 00:45",
+     "lesson": "05",
+     "minute": "00:45"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_0700.jpg",
+     "label": "Ders 05 · 07:00",
+     "lesson": "05",
+     "minute": "07:00"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0436.jpg",
+     "label": "Ders 04 · 04:36",
+     "lesson": "04",
+     "minute": "04:36"
+    }
+   ],
+   "summary": "4 saatlik market yapısından belirlenen yön ile \"hangi bölgelerde hangi işlemi aramamız gerektiği\" bilgisi.",
+   "type": "concept"
+  },
+  {
+   "contradictions": [
+    "Ç1"
+   ],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:bos-break-of-structure",
+   "label": "BOS (Break of Structure)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · BOS (Break of Structure)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0821.jpg",
+     "label": "Ders 04 · 08:21",
+     "lesson": "04",
+     "minute": "08:21"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0815.jpg",
+     "label": "Ders 04 · 08:15",
+     "lesson": "04",
+     "minute": "08:15"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0418.jpg",
+     "label": "Ders 04 · 04:18",
+     "lesson": "04",
+     "minute": "04:18"
+    }
+   ],
+   "summary": "\"Marketin yapısını bozmadan eski tepenin geçilmesi, yeni bir tepe oluşması; market yönünde tepe kırılımına BOS deniyor.\"",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:breaker-supplydemand-donusumu",
+   "label": "Breaker / supply→demand dönüşümü",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Breaker / supply→demand dönüşümü",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/03_ezN3aC36340/03_0012.jpg",
+     "label": "Ders 03 · 00:12",
+     "lesson": "03",
+     "minute": "00:12"
+    },
+    {
+     "frame": "frames/03_ezN3aC36340/03_0024.jpg",
+     "label": "Ders 03 · 00:24",
+     "lesson": "03",
+     "minute": "00:24"
+    },
+    {
+     "frame": "frames/03_ezN3aC36340/03_0033.jpg",
+     "label": "Ders 03 · 00:33",
+     "lesson": "03",
+     "minute": "00:33"
+    },
+    {
+     "frame": "frames/03_ezN3aC36340/03_0039.jpg",
+     "label": "Ders 03 · 00:39",
+     "lesson": "03",
+     "minute": "00:39"
+    },
+    {
+     "frame": "frames/03_ezN3aC36340/03_0751.jpg",
+     "label": "Ders 03 · 07:51",
+     "lesson": "03",
+     "minute": "07:51"
+    }
+   ],
+   "summary": "\"Önce supply'dı, sonra demand olmuş.\" Eğitmen buna \"breaker ve dönüşüm konusu\" der ve ayrıca işleneceğini söyler.",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:breakout-mumu",
+   "label": "Breakout mumu",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Breakout mumu",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0445.jpg",
+     "label": "Ders 01 · 04:45",
+     "lesson": "01",
+     "minute": "04:45"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0736.jpg",
+     "label": "Ders 01 · 07:36",
+     "lesson": "01",
+     "minute": "07:36"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_0348.jpg",
+     "label": "Ders 02 · 03:48",
+     "lesson": "02",
+     "minute": "03:48"
+    }
+   ],
+   "summary": "Range'den çıkışı veren mum. \"Range'den hacimli bir şekilde çıkan mumu market maker'ın ayak izi diye değerlendiriyoruz.\"",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:choch-egitmenin-kullanimiyla",
+   "label": "CHoCH (eğitmenin kullanımıyla)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · CHoCH (eğitmenin kullanımıyla)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_1003.jpg",
+     "label": "Ders 04 · 10:03",
+     "lesson": "04",
+     "minute": "10:03"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_1048.jpg",
+     "label": "Ders 04 · 10:48",
+     "lesson": "04",
+     "minute": "10:48"
+    }
+   ],
+   "summary": "\"Market gittiği yönün tersine, geri çekilmelerinde küçük zaman diliminde market structure break yaptığı zaman buna CHoCH deniyor.\"",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:engel",
+   "label": "Engel",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Engel",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/03_ezN3aC36340/03_0730.jpg",
+     "label": "Ders 03 · 07:30",
+     "lesson": "03",
+     "minute": "07:30"
+    },
+    {
+     "frame": "frames/03_ezN3aC36340/03_0700.jpg",
+     "label": "Ders 03 · 07:00",
+     "lesson": "03",
+     "minute": "07:00"
+    },
+    {
+     "frame": "frames/03_ezN3aC36340/03_0642.jpg",
+     "label": "Ders 03 · 06:42",
+     "lesson": "03",
+     "minute": "06:42"
+    },
+    {
+     "frame": "frames/03_ezN3aC36340/03_0751.jpg",
+     "label": "Ders 03 · 07:51",
+     "lesson": "03",
+     "minute": "07:51"
+    }
+   ],
+   "summary": "Bir bölgeden işlem düşünülürken hedef yolunda duran karşı bölgeler. \"Burada ilk karşılaşacağı bir engel var; hadi bunu geçti diyelim, burada karşılaşacağı bir engel var.\"",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:eq-denge-noktasi",
+   "label": "EQ (denge noktası)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · EQ (denge noktası)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_0224.jpg",
+     "label": "Ders 02 · 02:24",
+     "lesson": "02",
+     "minute": "02:24"
+    },
+    {
+     "frame": "frames/07_aS9rAc_-dQU/07_0330.jpg",
+     "label": "Ders 07 · 03:30",
+     "lesson": "07",
+     "minute": "03:30"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_0051.jpg",
+     "label": "Ders 05 · 00:51",
+     "lesson": "05",
+     "minute": "00:51"
+    }
+   ],
+   "summary": "Bir range'in ya da bölgenin orta noktası (0.5). İki ayrı kullanımı vardır:",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:equal-high-equal-low-esit-tepe-esit-dip",
+   "label": "Equal high / equal low (eşit tepe / eşit dip)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Equal high / equal low (eşit tepe / eşit dip)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0418.jpg",
+     "label": "Ders 08 · 04:18",
+     "lesson": "08",
+     "minute": "04:18"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0442.jpg",
+     "label": "Ders 08 · 04:42",
+     "lesson": "08",
+     "minute": "04:42"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0506.jpg",
+     "label": "Ders 08 · 05:06",
+     "lesson": "08",
+     "minute": "05:06"
+    }
+   ],
+   "summary": "Fiyat bir noktadan döner, sonra aynı noktaya \"üstündeki likiditesini almadan (biraz aşağısı da olabilir, aynı seviyede de olabilir)\" tekrar gelip döner. Equal low tersidir. \"Biz buralarda likidite, tuzak arayacağız.\"",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:fake-tuzak-manipulasyon-sahte-kirilim",
+   "label": "Fake / tuzak / manipülasyon (sahte kırılım)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Fake / tuzak / manipülasyon (sahte kırılım)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0812.jpg",
+     "label": "Ders 01 · 08:12",
+     "lesson": "01",
+     "minute": "08:12"
+    }
+   ],
+   "summary": "\"Mum bir anda yukarı çıkıyor, burada bir manipülasyon yapıyor; bazen fitilde kalıyor, bazen de birkaç mum kapatıp direkt aşağı doğru vuruyor.\"",
+   "type": "concept"
+  },
+  {
+   "contradictions": [
+    "Ç1"
+   ],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:fitil-igne-kirilim-olcutu-olarak",
+   "label": "Fitil / iğne (kırılım ölçütü olarak)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Fitil / iğne (kırılım ölçütü olarak)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0418.jpg",
+     "label": "Ders 04 · 04:18",
+     "lesson": "04",
+     "minute": "04:18"
+    },
+    {
+     "frame": "frames/06_pWGbtWnlHAY/06_0339.jpg",
+     "label": "Ders 06 · 03:39",
+     "lesson": "06",
+     "minute": "03:39"
+    },
+    {
+     "frame": "frames/07_aS9rAc_-dQU/07_0736.jpg",
+     "label": "Ders 07 · 07:36",
+     "lesson": "07",
+     "minute": "07:36"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0606.jpg",
+     "label": "Ders 08 · 06:06",
+     "lesson": "08",
+     "minute": "06:06"
+    }
+   ],
+   "summary": "Swing yapıda: \"Fitilleri dikkate almıyoruz market kırılımında, sadece mum kapanışlarını dikkate alıyoruz.\" \"Mum kapanışı varsa doğru, fitilse yanlış.\"",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:ftr",
+   "label": "FTR",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · FTR",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_1121.jpg",
+     "label": "Ders 01 · 11:21",
+     "lesson": "01",
+     "minute": "11:21"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_1133.jpg",
+     "label": "Ders 01 · 11:33",
+     "lesson": "01",
+     "minute": "11:33"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0057.jpg",
+     "label": "Ders 08 · 00:57",
+     "lesson": "08",
+     "minute": "00:57"
+    }
+   ],
+   "summary": "Eğitmen pivot demand'i tarif ederken anar: \"arada FTR yapısı dediğimiz, tek mumlu pivot demand'ler bırakıyor… bir tane düşüş, bir tane yükseliş mumu gibi.\" D08'de \"türetilen yapılar\" arasında sayılır.",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:fvg-fair-value-gap",
+   "label": "FVG (Fair Value Gap)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · FVG (Fair Value Gap)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0142.jpg",
+     "label": "Ders 08 · 01:42",
+     "lesson": "08",
+     "minute": "01:42"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0906.jpg",
+     "label": "Ders 08 · 09:06",
+     "lesson": "08",
+     "minute": "09:06"
+    }
+   ],
+   "summary": "Tanımı yapılmamıştır. \"Çok basit bir konu\"; \"FVG de zaten bir likidite\", yani hedef olarak kullanılabilir.",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:geri-cekilme-pullback",
+   "label": "Geri çekilme (pullback)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Geri çekilme (pullback)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0309.jpg",
+     "label": "Ders 01 · 03:09",
+     "lesson": "01",
+     "minute": "03:09"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0000.jpg",
+     "label": "Ders 04 · 00:00",
+     "lesson": "04",
+     "minute": "00:00"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_1436.jpg",
+     "label": "Ders 05 · 14:36",
+     "lesson": "05",
+     "minute": "14:36"
+    }
+   ],
+   "summary": "\"Yükselen bir fiyat hareketinde geri çekilmelerin hiçbiri aslında fiyatın düşüşü değildir; fiyatın daha yükseğe çıkabilmesi için hız alması, bir rampaya doğru yaklaşması.\" Gerekçe: market maker'ın maliyet düşürmesi.",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:ibos-internal-bos",
+   "label": "iBOS (internal BOS)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · iBOS (internal BOS)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_1109.jpg",
+     "label": "Ders 04 · 11:09",
+     "lesson": "04",
+     "minute": "11:09"
+    }
+   ],
+   "summary": "CHoCH'tan sonra \"swing trendde marketimiz yükseliyor ama ara trendde, geri çekilmede marketimiz düşen market.\" CHoCH ilk kırılımdır; ara trendin devam kırılımları iBOS'tur.",
+   "type": "concept"
+  },
+  {
+   "contradictions": [
+    "Ç1"
+   ],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:kirilim-teyidi-ltf-market-shift",
+   "label": "Kırılım teyidi (LTF) / market shift",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Kırılım teyidi (LTF) / market shift",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/07_aS9rAc_-dQU/07_0224.jpg",
+     "label": "Ders 07 · 02:24",
+     "lesson": "07",
+     "minute": "02:24"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0906.jpg",
+     "label": "Ders 08 · 09:06",
+     "lesson": "08",
+     "minute": "09:06"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_0057.jpg",
+     "label": "Ders 02 · 00:57",
+     "lesson": "02",
+     "minute": "00:57"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_0348.jpg",
+     "label": "Ders 02 · 03:48",
+     "lesson": "02",
+     "minute": "03:48"
+    },
+    {
+     "frame": "frames/06_pWGbtWnlHAY/06_1136.jpg",
+     "label": "Ders 06 · 11:36",
+     "lesson": "06",
+     "minute": "11:36"
+    },
+    {
+     "frame": "frames/07_aS9rAc_-dQU/07_0118.jpg",
+     "label": "Ders 07 · 01:18",
+     "lesson": "07",
+     "minute": "01:18"
+    },
+    {
+     "frame": "frames/03_ezN3aC36340/03_0421.jpg",
+     "label": "Ders 03 · 04:21",
+     "lesson": "03",
+     "minute": "04:21"
+    }
+   ],
+   "summary": "HTF bölgesine gelindiğinde ya da likidite alındığında, küçük zaman diliminde bias yönünde gelen yapı kırılımı. Eğitmen \"kırılım\", \"market shift\" ve \"msb\" ifadelerini bu işlevde birbirinin yerine kullanır.",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:kompres-yapi-compress-trend-likiditesi",
+   "label": "Kompres yapı (compress) / trend likiditesi",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Kompres yapı (compress) / trend likiditesi",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_0936.jpg",
+     "label": "Ders 02 · 09:36",
+     "lesson": "02",
+     "minute": "09:36"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0506.jpg",
+     "label": "Ders 08 · 05:06",
+     "lesson": "08",
+     "minute": "05:06"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_0954.jpg",
+     "label": "Ders 02 · 09:54",
+     "lesson": "02",
+     "minute": "09:54"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0539.jpg",
+     "label": "Ders 08 · 05:39",
+     "lesson": "08",
+     "minute": "05:39"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_1000.jpg",
+     "label": "Ders 02 · 10:00",
+     "lesson": "02",
+     "minute": "10:00"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_1006.jpg",
+     "label": "Ders 02 · 10:06",
+     "lesson": "02",
+     "minute": "10:06"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_1024.jpg",
+     "label": "Ders 02 · 10:24",
+     "lesson": "02",
+     "minute": "10:24"
+    }
+   ],
+   "summary": "\"Fiyat bir önceki demand'ini test ede ede gidiyor ve giderken acayip bir likidite bırakıyor. Bunu range supply/demand olarak alamayız.\" Eğitmenin \"en çok sevdiği\" likidite tipidir.",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:likidite-avi-fitil-atma-stop-patlatma",
+   "label": "Likidite avı (fitil atma / stop patlatma)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Likidite avı (fitil atma / stop patlatma)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0606.jpg",
+     "label": "Ders 08 · 06:06",
+     "lesson": "08",
+     "minute": "06:06"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0651.jpg",
+     "label": "Ders 08 · 06:51",
+     "lesson": "08",
+     "minute": "06:51"
+    }
+   ],
+   "summary": "Çoğunluğun destek/direnç saydığı belirgin seviyenin ötesine fitil atılıp stopların alınması ve fiyatın ters yöne gönderilmesi. \"Trader'ları avlamak için bir daha gelişinde üste doğru bir fitil atıyor, buradaki emirleri alıp stopları patlatarak fiyatı aşağı gönderiyor.\"",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:likidite-liquidity",
+   "label": "Likidite (liquidity)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Likidite (liquidity)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0227.jpg",
+     "label": "Ders 08 · 02:27",
+     "lesson": "08",
+     "minute": "02:27"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0857.jpg",
+     "label": "Ders 01 · 08:57",
+     "lesson": "01",
+     "minute": "08:57"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0321.jpg",
+     "label": "Ders 08 · 03:21",
+     "lesson": "08",
+     "minute": "03:21"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0539.jpg",
+     "label": "Ders 08 · 05:39",
+     "lesson": "08",
+     "minute": "05:39"
+    },
+    {
+     "frame": "frames/03_ezN3aC36340/03_0936.jpg",
+     "label": "Ders 03 · 09:36",
+     "lesson": "03",
+     "minute": "09:36"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0712.jpg",
+     "label": "Ders 08 · 07:12",
+     "lesson": "08",
+     "minute": "07:12"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0757.jpg",
+     "label": "Ders 08 · 07:57",
+     "lesson": "08",
+     "minute": "07:57"
+    },
+    {
+     "frame": "frames/03_ezN3aC36340/03_0942.jpg",
+     "label": "Ders 03 · 09:42",
+     "lesson": "03",
+     "minute": "09:42"
+    },
+    {
+     "frame": "frames/07_aS9rAc_-dQU/07_0618.jpg",
+     "label": "Ders 07 · 06:18",
+     "lesson": "07",
+     "minute": "06:18"
+    },
+    {
+     "frame": "frames/03_ezN3aC36340/03_1021.jpg",
+     "label": "Ders 03 · 10:21",
+     "lesson": "03",
+     "minute": "10:21"
+    }
+   ],
+   "summary": "\"Bana göre likidite, ettiğimiz kârlar ve zararlardır… Bizim zararımız likidite olur; market yapıcı da bizim zararımızdan ettiği kârla marketi yönetir.\" \"Market likiditeden likiditeye doğru hareket ediyor.\"",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:market-maker-market-yapici",
+   "label": "Market maker (market yapıcı)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Market maker (market yapıcı)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0012.jpg",
+     "label": "Ders 01 · 00:12",
+     "lesson": "01",
+     "minute": "00:12"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0227.jpg",
+     "label": "Ders 08 · 02:27",
+     "lesson": "08",
+     "minute": "02:27"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_1051.jpg",
+     "label": "Ders 01 · 10:51",
+     "lesson": "01",
+     "minute": "10:51"
+    },
+    {
+     "frame": "frames/03_ezN3aC36340/03_0157.jpg",
+     "label": "Ders 03 · 01:57",
+     "lesson": "03",
+     "minute": "01:57"
+    }
+   ],
+   "summary": "Fiyatı hareket ettiren büyük oyuncu. Parçalı işlem yapmak zorundadır; range'lerde mal toplar veya dağıtır; küçük yatırımcının zararını \"yakıt\" olarak kullanır.",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:market-yapisi-uc-hal",
+   "label": "Market yapısı (üç hal)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Market yapısı (üç hal)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0045.jpg",
+     "label": "Ders 04 · 00:00",
+     "lesson": "04",
+     "minute": "00:00"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0130.jpg",
+     "label": "Ders 04 · 00:45",
+     "lesson": "04",
+     "minute": "00:45"
+    }
+   ],
+   "summary": "Yükselen: \"Eski dip kırılmıyor, yeni daha yüksek bir tepe yapıyor.\"",
+   "type": "concept"
+  },
+  {
+   "contradictions": [
+    "Ç8"
+   ],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:msb-market-yapisinin-yon-degistirmesi",
+   "label": "MSB (market yapısının yön değiştirmesi)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · MSB (market yapısının yön değiştirmesi)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0906.jpg",
+     "label": "Ders 04 · 09:06",
+     "lesson": "04",
+     "minute": "09:06"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0815.jpg",
+     "label": "Ders 04 · 08:15",
+     "lesson": "04",
+     "minute": "08:15"
+    },
+    {
+     "frame": "frames/07_aS9rAc_-dQU/07_0224.jpg",
+     "label": "Ders 07 · 02:24",
+     "lesson": "07",
+     "minute": "02:24"
+    }
+   ],
+   "summary": "\"Market yapısının yönünü değiştirmesi.\" Yükselen markette \"eski dip noktasının altında bir mum kapanışı\" gelmesi. Swing hareketlere aittir.",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:ote",
+   "label": "OTE",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · OTE",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_1048.jpg",
+     "label": "Ders 04 · 10:48",
+     "lesson": "04",
+     "minute": "10:48"
+    },
+    {
+     "frame": "frames/07_aS9rAc_-dQU/07_0336.jpg",
+     "label": "Ders 07 · 03:36",
+     "lesson": "07",
+     "minute": "03:36"
+    }
+   ],
+   "summary": "Yalnızca CHoCH bağlamında, geri çekilmenin gidebileceği yer olarak anılır (\"belki OTE bölgesine kadar\"). ASR'de \"Otel bölgesi\" olarak geçer, tanım yoktur. D07'deki \"otelde / otelden\" ifadeleri de OTE olabilir (belirsiz).",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:pahalilik-ucuzluk-bolgeleri-premium-discount-pd-array-pre-dis",
+   "label": "Pahalılık / ucuzluk bölgeleri (premium / discount, \"PD array\", \"pre-dis\")",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Pahalılık / ucuzluk bölgeleri (premium / discount, \"PD array\", \"pre-dis\")",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_0018.jpg",
+     "label": "Ders 05 · 00:18",
+     "lesson": "05",
+     "minute": "00:18"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_0045.jpg",
+     "label": "Ders 05 · 00:45",
+     "lesson": "05",
+     "minute": "00:45"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_0051.jpg",
+     "label": "Ders 05 · 00:51",
+     "lesson": "05",
+     "minute": "00:51"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_1054.jpg",
+     "label": "Ders 05 · 10:54",
+     "lesson": "05",
+     "minute": "10:54"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_0518.jpg",
+     "label": "Ders 05 · 05:18",
+     "lesson": "05",
+     "minute": "05:18"
+    },
+    {
+     "frame": "frames/06_pWGbtWnlHAY/06_0751.jpg",
+     "label": "Ders 06 · 07:51",
+     "lesson": "06",
+     "minute": "07:51"
+    }
+   ],
+   "summary": "\"Bu PD array diyorlar ya, ucuzluk ve pahalılık bölgeleri.\" Seçilen 4s swing'in high'ı ile low'u arasında EQ'nun üstü pahalılık, altı ucuzluktur.",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:parcali-alim",
+   "label": "Parçalı alım",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Parçalı alım",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0233.jpg",
+     "label": "Ders 01 · 02:33",
+     "lesson": "01",
+     "minute": "02:33"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0309.jpg",
+     "label": "Ders 01 · 03:09",
+     "lesson": "01",
+     "minute": "03:09"
+    }
+   ],
+   "summary": "Büyük emrin bölünerek doldurulması. \"Market maker bu sorunu çözmek için parçalı alım yapmak zorunda.\" Bir kısmını alır, fiyat yükselir; maliyeti düşürmek için fiyatı aşağı çekip daha fazla alır.",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:pivot-demand-ara-durak",
+   "label": "Pivot demand (\"ara durak\")",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Pivot demand (\"ara durak\")",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/03_ezN3aC36340/03_0230.jpg",
+     "label": "Ders 03 · 02:30",
+     "lesson": "03",
+     "minute": "02:30"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_1133.jpg",
+     "label": "Ders 01 · 11:33",
+     "lesson": "01",
+     "minute": "11:33"
+    },
+    {
+     "frame": "frames/03_ezN3aC36340/03_0315.jpg",
+     "label": "Ders 03 · 03:15",
+     "lesson": "03",
+     "minute": "03:15"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_1127.jpg",
+     "label": "Ders 01 · 11:27",
+     "lesson": "01",
+     "minute": "11:27"
+    },
+    {
+     "frame": "frames/03_ezN3aC36340/03_0636.jpg",
+     "label": "Ders 03 · 06:36",
+     "lesson": "03",
+     "minute": "06:36"
+    }
+   ],
+   "summary": "\"Fiyat bazen range'e gelmiyor, ara geri çekilme yapıyor; şurada bir iki mumluk, farklı renkli bir görüntü oluşuyor, fiyat yukarı gidiyor. Buna da biz pivot [demand diyoruz].\" \"Tek mumlu, 2 mumlu alanlar… FTR diye bahsedilen yapıya benziyor.\"",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:protected-swing-korunakli-swing-targeted-swing-hedef-swing",
+   "label": "Protected swing (korunaklı swing) / targeted swing (hedef swing)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Protected swing (korunaklı swing) / targeted swing (hedef swing)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_0406.jpg",
+     "label": "Ders 05 · 04:06",
+     "lesson": "05",
+     "minute": "04:06"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_0427.jpg",
+     "label": "Ders 05 · 04:27",
+     "lesson": "05",
+     "minute": "04:27"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_0439.jpg",
+     "label": "Ders 05 · 04:39",
+     "lesson": "05",
+     "minute": "04:39"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_0339.jpg",
+     "label": "Ders 05 · 03:39",
+     "lesson": "05",
+     "minute": "03:39"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_0700.jpg",
+     "label": "Ders 05 · 07:00",
+     "lesson": "05",
+     "minute": "07:00"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0130.jpg",
+     "label": "Ders 04 · 01:30",
+     "lesson": "04",
+     "minute": "01:30"
+    }
+   ],
+   "summary": "Trend sürdükçe kırılmaması beklenen swing protected, trend yönünde kırılması beklenen swing targeted'dır.",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:r-risk-birimi-ve-pozisyon-boyutu",
+   "label": "R (risk birimi) ve pozisyon boyutu",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · R (risk birimi) ve pozisyon boyutu",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_0539.jpg",
+     "label": "Ders 02 · 05:39",
+     "lesson": "02",
+     "minute": "05:39"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_0621.jpg",
+     "label": "Ders 02 · 06:21",
+     "lesson": "02",
+     "minute": "06:21"
+    },
+    {
+     "frame": "frames/06_pWGbtWnlHAY/06_0109.jpg",
+     "label": "Ders 06 · 00:42",
+     "lesson": "06",
+     "minute": "00:42"
+    },
+    {
+     "frame": "frames/06_pWGbtWnlHAY/06_0118.jpg",
+     "label": "Ders 06 · 01:18",
+     "lesson": "06",
+     "minute": "01:18"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_1354.jpg",
+     "label": "Ders 05 · 13:54",
+     "lesson": "05",
+     "minute": "13:54"
+    }
+   ],
+   "summary": "Stop olunca kaybedilecek sabit tutar. \"1R'ım 20 dolar.\" TradingView pozisyon aracında risk yüzde yerine para birimine çevrilir; araç girilecek miktarı verir.",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:range-supply-demand-ana-bolge-ve-alan-secimi",
+   "label": "Range supply/demand (ana bölge) ve alan seçimi",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Range supply/demand (ana bölge) ve alan seçimi",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/03_ezN3aC36340/03_0224.jpg",
+     "label": "Ders 03 · 02:24",
+     "lesson": "03",
+     "minute": "02:24"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_0754.jpg",
+     "label": "Ders 02 · 07:54",
+     "lesson": "02",
+     "minute": "07:54"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_0909.jpg",
+     "label": "Ders 02 · 09:09",
+     "lesson": "02",
+     "minute": "09:09"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_0812.jpg",
+     "label": "Ders 02 · 08:12",
+     "lesson": "02",
+     "minute": "08:12"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_0845.jpg",
+     "label": "Ders 02 · 08:45",
+     "lesson": "02",
+     "minute": "08:45"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_0936.jpg",
+     "label": "Ders 02 · 09:36",
+     "lesson": "02",
+     "minute": "09:36"
+    }
+   ],
+   "summary": "Toplama (ya da dağıtım) range'inden oluşan ana bölge; \"ana demand\".",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:range-yatay-aralik",
+   "label": "Range (yatay aralık)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Range (yatay aralık)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0421.jpg",
+     "label": "Ders 01 · 04:21",
+     "lesson": "01",
+     "minute": "04:21"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0645.jpg",
+     "label": "Ders 01 · 06:45",
+     "lesson": "01",
+     "minute": "06:45"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_1039.jpg",
+     "label": "Ders 01 · 10:39",
+     "lesson": "01",
+     "minute": "10:39"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_1051.jpg",
+     "label": "Ders 01 · 10:51",
+     "lesson": "01",
+     "minute": "10:51"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0806.jpg",
+     "label": "Ders 01 · 08:06",
+     "lesson": "01",
+     "minute": "08:06"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_1018.jpg",
+     "label": "Ders 01 · 10:18",
+     "lesson": "01",
+     "minute": "10:18"
+    },
+    {
+     "frame": "frames/06_pWGbtWnlHAY/06_0633.jpg",
+     "label": "Ders 06 · 06:33",
+     "lesson": "06",
+     "minute": "06:33"
+    }
+   ],
+   "summary": "Fiyatın bir aralıkta gidip geldiği, market maker'ın al-yükselt-az sat-düşür-daha çok al döngüsüyle mal topladığı (ya da dağıttığı) yer. Alıcı-satıcı kavgası olarak da okunur.",
+   "type": "concept"
+  },
+  {
+   "contradictions": [
+    "Ç3"
+   ],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:retest",
+   "label": "Retest",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Retest",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0454.jpg",
+     "label": "Ders 01 · 04:54",
+     "lesson": "01",
+     "minute": "04:54"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0518.jpg",
+     "label": "Ders 01 · 05:18",
+     "lesson": "01",
+     "minute": "05:18"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_0106.jpg",
+     "label": "Ders 02 · 01:06",
+     "lesson": "02",
+     "minute": "01:06"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0951.jpg",
+     "label": "Ders 08 · 09:51",
+     "lesson": "08",
+     "minute": "09:51"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0627.jpg",
+     "label": "Ders 01 · 06:27",
+     "lesson": "01",
+     "minute": "06:27"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0812.jpg",
+     "label": "Ders 01 · 08:12",
+     "lesson": "01",
+     "minute": "08:12"
+    }
+   ],
+   "summary": "Kırılan yapıya ya da bölgeye fiyatın geri dönmesi; giriş anı. Gerekçe açık emirlerdir.",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:scalp-trend-tersine-islem",
+   "label": "Scalp (trend tersine işlem)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Scalp (trend tersine işlem)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_0136.jpg",
+     "label": "Ders 05 · 01:36",
+     "lesson": "05",
+     "minute": "01:36"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_0221.jpg",
+     "label": "Ders 05 · 02:21",
+     "lesson": "05",
+     "minute": "02:21"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_0306.jpg",
+     "label": "Ders 05 · 03:06",
+     "lesson": "05",
+     "minute": "03:06"
+    }
+   ],
+   "summary": "4s yöne ters, fiyat hedef bölgeye giderken alınan kısa işlem. Gerekçe: bölgeye geliş 3-4 gün sürebilir; \"yoksa işlemsiz kalırız\".",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:stop",
+   "label": "Stop",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Stop",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_0203.jpg",
+     "label": "Ders 02 · 02:03",
+     "lesson": "02",
+     "minute": "02:03"
+    },
+    {
+     "frame": "frames/07_aS9rAc_-dQU/07_0318.jpg",
+     "label": "Ders 07 · 03:18",
+     "lesson": "07",
+     "minute": "03:18"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_0224.jpg",
+     "label": "Ders 02 · 02:24",
+     "lesson": "02",
+     "minute": "02:24"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_1054.jpg",
+     "label": "Ders 05 · 10:54",
+     "lesson": "05",
+     "minute": "10:54"
+    },
+    {
+     "frame": "frames/07_aS9rAc_-dQU/07_0448.jpg",
+     "label": "Ders 07 · 04:48",
+     "lesson": "07",
+     "minute": "04:48"
+    }
+   ],
+   "summary": "Yerleşim: LTF range kendi içinde likidite aldıysa stop o fitilin altına konur; almadıysa \"mutlaka solda bir tane yer\" aranır (ASR bozuk, kısmen belirsiz). Likidite alımı kurgusunda stop, alımı yapan fitilin hemen altındadır (karede 1844.72). İki emirde stop ortaktır.",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:supply-demand-arz-talep-bolgesi",
+   "label": "Supply / demand (arz / talep bölgesi)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Supply / demand (arz / talep bölgesi)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0057.jpg",
+     "label": "Ders 01 · 00:57",
+     "lesson": "01",
+     "minute": "00:57"
+    },
+    {
+     "frame": "frames/03_ezN3aC36340/03_0336.jpg",
+     "label": "Ders 03 · 03:36",
+     "lesson": "03",
+     "minute": "03:36"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_1024.jpg",
+     "label": "Ders 02 · 10:24",
+     "lesson": "02",
+     "minute": "10:24"
+    }
+   ],
+   "summary": "Smart money'nin ayak izlerinin bulunduğu alanlar. Türleri: range supply/demand (ana), pivot (ara durak), dönüşmüş bölge (breaker).",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:swing-ana-swing-ve-swing-guncelleme",
+   "label": "Swing (ana swing) ve swing güncelleme",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Swing (ana swing) ve swing güncelleme",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0215.jpg",
+     "label": "Ders 04 · 02:15",
+     "lesson": "04",
+     "minute": "02:15"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0300.jpg",
+     "label": "Ders 04 · 03:00",
+     "lesson": "04",
+     "minute": "03:00"
+    },
+    {
+     "frame": "frames/06_pWGbtWnlHAY/06_0633.jpg",
+     "label": "Ders 06 · 06:33",
+     "lesson": "06",
+     "minute": "06:33"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0306.jpg",
+     "label": "Ders 04 · 03:06",
+     "lesson": "04",
+     "minute": "03:06"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_1321.jpg",
+     "label": "Ders 04 · 13:21",
+     "lesson": "04",
+     "minute": "13:21"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0312.jpg",
+     "label": "Ders 04 · 03:12",
+     "lesson": "04",
+     "minute": "03:12"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0418.jpg",
+     "label": "Ders 04 · 04:18",
+     "lesson": "04",
+     "minute": "04:18"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0436.jpg",
+     "label": "Ders 04 · 04:36",
+     "lesson": "04",
+     "minute": "04:36"
+    },
+    {
+     "frame": "frames/06_pWGbtWnlHAY/06_0854.jpg",
+     "label": "Ders 06 · 08:54",
+     "lesson": "06",
+     "minute": "08:54"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_0515.jpg",
+     "label": "Ders 04 · 05:15",
+     "lesson": "04",
+     "minute": "05:15"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_1327.jpg",
+     "label": "Ders 04 · 13:27",
+     "lesson": "04",
+     "minute": "13:27"
+    },
+    {
+     "frame": "frames/06_pWGbtWnlHAY/06_0424.jpg",
+     "label": "Ders 06 · 04:24",
+     "lesson": "06",
+     "minute": "04:24"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_1436.jpg",
+     "label": "Ders 05 · 14:36",
+     "lesson": "05",
+     "minute": "14:36"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_1442.jpg",
+     "label": "Ders 05 · 14:42",
+     "lesson": "05",
+     "minute": "14:42"
+    },
+    {
+     "frame": "frames/06_pWGbtWnlHAY/06_0600.jpg",
+     "label": "Ders 06 · 06:00",
+     "lesson": "06",
+     "minute": "06:00"
+    }
+   ],
+   "summary": "Market yapısını oluşturan ana tepe ve dip noktaları.",
+   "type": "concept"
+  },
+  {
+   "contradictions": [
+    "Ç2"
+   ],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:tp-hedef",
+   "label": "TP (hedef)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · TP (hedef)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/01_eXH1_dj1PVQ/01_0912.jpg",
+     "label": "Ders 01 · 09:12",
+     "lesson": "01",
+     "minute": "09:12"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0906.jpg",
+     "label": "Ders 08 · 09:06",
+     "lesson": "08",
+     "minute": "09:06"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_0157.jpg",
+     "label": "Ders 02 · 01:57",
+     "lesson": "02",
+     "minute": "01:57"
+    },
+    {
+     "frame": "frames/07_aS9rAc_-dQU/07_0448.jpg",
+     "label": "Ders 07 · 04:48",
+     "lesson": "07",
+     "minute": "04:48"
+    },
+    {
+     "frame": "frames/05_r2qrLk6Bdao/05_1054.jpg",
+     "label": "Ders 05 · 10:54",
+     "lesson": "05",
+     "minute": "10:54"
+    }
+   ],
+   "summary": "Hedefte açık likidite (ya da açık FVG) aranır.",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:uc-kondisyon",
+   "label": "Üç kondisyon",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Üç kondisyon",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0057.jpg",
+     "label": "Ders 08 · 00:57",
+     "lesson": "08",
+     "minute": "00:57"
+    }
+   ],
+   "summary": "Supply-demand, market yapısı, likidite. \"Bu üç kondisyonu çok iyi bilen markette kesinlikle başarılı olacaktır.\" Bilmeyen \"belki kumar oynar gibi şansa birkaç kere kazanacaktır ama… kazandığını fazlasıyla markete geri verecektir.\"",
+   "type": "concept"
+  },
+  {
+   "contradictions": [],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:yakit",
+   "label": "Yakıt",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Yakıt",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/07_aS9rAc_-dQU/07_0618.jpg",
+     "label": "Ders 07 · 06:18",
+     "lesson": "07",
+     "minute": "06:18"
+    },
+    {
+     "frame": "frames/08_Xf_PXTAQMpU/08_0606.jpg",
+     "label": "Ders 08 · 06:06",
+     "lesson": "08",
+     "minute": "06:06"
+    }
+   ],
+   "summary": "Alınan likidite. \"Bu yakıt fiyatı yukarıya ya da aşağıya götürecektir\" / \"bu yakıt yeterli olmamıştır\".",
+   "type": "concept"
+  },
+  {
+   "contradictions": [
+    "Ç4"
+   ],
+   "group": "kb-glossary",
+   "group_label": "Mentor sözlüğü",
+   "id": "kb:zaman-dilimi-eslesmesi-htf-ltf",
+   "label": "Zaman dilimi eşleşmesi (HTF / LTF)",
+   "origin": "kb",
+   "sources": [
+    {
+     "label": "KB §2 · Zaman dilimi eşleşmesi (HTF / LTF)",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md"
+    },
+    {
+     "frame": "frames/03_ezN3aC36340/03_0336.jpg",
+     "label": "Ders 03 · 03:36",
+     "lesson": "03",
+     "minute": "03:36"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_1324.jpg",
+     "label": "Ders 02 · 13:24",
+     "lesson": "02",
+     "minute": "13:24"
+    },
+    {
+     "frame": "frames/04_5ex-ku8A8FQ/04_1206.jpg",
+     "label": "Ders 04 · 12:06",
+     "lesson": "04",
+     "minute": "12:06"
+    },
+    {
+     "frame": "frames/06_pWGbtWnlHAY/06_1303.jpg",
+     "label": "Ders 06 · 13:03",
+     "lesson": "06",
+     "minute": "13:03"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_1251.jpg",
+     "label": "Ders 02 · 12:51",
+     "lesson": "02",
+     "minute": "12:51"
+    },
+    {
+     "frame": "frames/02_suJBmWNUYZ0/02_1154.jpg",
+     "label": "Ders 02 · 11:54",
+     "lesson": "02",
+     "minute": "11:54"
+    },
+    {
+     "frame": "frames/07_aS9rAc_-dQU/07_0551.jpg",
+     "label": "Ders 07 · 05:51",
+     "lesson": "07",
+     "minute": "05:51"
+    }
+   ],
+   "summary": "\"Her zaman bize iki tane zaman diliminde grafik lazım.\" Ekrandaki not: \"htf 4s ltf 15m / htf 1s ltf 5m\".",
+   "type": "concept"
+  },
+  {
+   "evidence": "Etki küçük; mutlak beklenti her varyantta negatif.",
+   "group": "mech",
+   "group_label": "4 · Mekanizmalar ve seviyeler",
+   "id": "liq",
+   "label": "Likidite çekimi",
+   "ontology_kind": "iddia",
+   "origin": "ontology",
+   "sources": [
+    {
+     "label": "FVG tepki profili",
+     "path": "research/fvg_lab/REPORT_reaction.md",
+     "url": null
+    },
+    {
+     "label": "FVG varyantları",
+     "path": "research/fvg_lab/REPORT.md",
+     "url": null
+    }
+   ],
+   "status": "T",
+   "summary": "Fiyat emir yoğunluğuna yönelir. FVG kutuları rastgele kutudan +2–6 puan daha sık tepki verir; her TF, IS ve OOS.",
+   "type": "finding"
+  },
+  {
+   "falsifier": "Genel haliyle yanlışlanamaz; özel formları test edilir (bkz. likidite çekimi).",
+   "group": "worlds",
+   "group_label": "1 · Üç dünya",
+   "id": "loop",
+   "label": "Refleksif döngü",
+   "ontology_kind": "ilişki",
+   "origin": "ontology",
+   "sources": [],
+   "status": "M",
+   "summary": "Dünya 3 → Dünya 2 → Dünya 1 → güncellenmiş Dünya 2. Herkes stopu PWH üstüne koyarsa likidite gerçekten orada birikir. Sonuç: hiçbir bulgu kalıcı değildir, ölçüm sürekli olmalı.",
+   "type": "concept"
+  },
+  {
+   "falsifier": "Bu oran rastgele haftalardan farksız çıkarsa.",
+   "group": "mech",
+   "group_label": "4 · Mekanizmalar ve seviyeler",
+   "id": "manip",
+   "label": "Akıllı para manipüle eder",
+   "ontology_kind": "iddia",
+   "origin": "ontology",
+   "sources": [],
+   "status": "M",
+   "summary": "Ölçülebilir hali likidite arayışı. Test formu: PWH süpürülüp kapanış içeride kalırsa PWL'ye ulaşma oranı rastgele haftalardan yüksek mi?",
+   "type": "finding"
+  },
+  {
+   "group": "actors",
+   "group_label": "2 · Aktörler ve güç hiyerarşisi",
+   "id": "mm",
+   "label": "Likidite sağlayıcı",
+   "ontology_kind": "aktör",
+   "origin": "ontology",
+   "sources": [
+    {
+     "label": "Likidite modülü (m6)",
+     "path": null,
+     "url": "https://omerkaz.github.io/smc-temeli/"
+    }
+   ],
+   "summary": "Ufuk: dakika–gün. Amaç: envanteri yönetmek. İz: likidite arayışı, stop süpürmesi.",
+   "type": "concept"
+  },
+  {
+   "group": "method",
+   "group_label": "6 · Yöntem",
+   "id": "nosave",
+   "label": "Kurtarıcı hipotezi reddet",
+   "ontology_kind": "kural",
+   "origin": "ontology",
+   "sources": [],
+   "summary": "'Bu sembolde değil ama şunda çalışıyor' ön kayıt yoksa geçersiz. Örnek: FVG×Gann 4s CONF+ALIGN +0.11 → sadece gelecekte doğrulanacak hipotez.",
+   "type": "rule"
+  },
+  {
+   "group": "method",
+   "group_label": "6 · Yöntem",
+   "id": "placebo",
+   "label": "Placebo + IS/OOS + ön kayıt",
+   "ontology_kind": "kural",
+   "origin": "ontology",
+   "sources": [
+    {
+     "label": "Pine regresyon laboratuvarı",
+     "path": "indicator_lab/README.md",
+     "url": null
+    }
+   ],
+   "summary": "Aynı geometri, rastgele zaman. Bir seferde tek değişken. Sonuçtan önce kayıt. 28 serinin birkaçı şansla pozitif çıkar.",
+   "type": "rule"
+  },
+  {
+   "group": "mech",
+   "group_label": "4 · Mekanizmalar ve seviyeler",
+   "id": "revedge",
+   "label": "Seviyede dönüş edge'i",
+   "ontology_kind": "iddia",
+   "origin": "ontology",
+   "sources": [
+    {
+     "label": "Yas pivot testi",
+     "path": "research/yas_pivots/REPORT.md",
+     "url": null
+    },
+    {
+     "label": "Gann kırılımları",
+     "path": "research/gann_breaks/REPORT.md",
+     "url": null
+    },
+    {
+     "label": "Hacim profili",
+     "path": "research/vp_confluence/REPORT.md",
+     "url": null
+    }
+   ],
+   "status": "Y",
+   "summary": "Yas pivotları +2.4 puan [−0.9, +5.4]; Gann L4/U4 → MID %39–46 vs rastgele %42–47; hacim profili POC'ta %36.",
+   "type": "finding"
+  },
+  {
+   "N": 104,
+   "ci": null,
+   "claim": "AUDNZD, AU–NZ 2y tahvil farkını yakından izler (ufuk hiyerarşisi: uzun ufuk nereye gidileceğini belirler).",
+   "group": "research",
+   "group_label": "Araştırma bulguları",
+   "id": "rs:audnzd",
+   "in_out_of_sample": "Tek parite, tek dönem; IS/OOS yok.",
+   "label": "AUDNZD: AU–NZ faiz farkı ve 1.22 → 1.28 makro vakası",
+   "origin": "research",
+   "sources": [
+    {
+     "label": "research/audnzd/REPORT.md",
+     "path": "research/audnzd/REPORT.md"
+    }
+   ],
+   "study": "audnzd",
+   "summary": "Seviyelerde korelasyon 104 haftada 0.93, 156 haftada 0.86, 52 haftada yalnız 0.58; haftalık değişimlerde 0.56. 104 haftalık regresyon adil değeri ≈1.181; 1.28 için fark ≈ +1.70pp gerekir.",
+   "type": "finding",
+   "verdict": "inconclusive"
+  },
+  {
+   "N": 507,
+   "ci": {
+    "est": -1.86,
+    "hi": 3.0,
+    "lo": -7.0,
+    "metric": "IS şampiyonu OOS beklenti",
+    "sample": "OOS",
+    "unit": "pt/işlem"
+   },
+   "claim": "GER40 M1 bant fade + gişe yeniden girişi kombinasyonlarından biri maliyet sonrası OOS kenar gösterir.",
+   "group": "research",
+   "group_label": "Araştırma bulguları",
+   "id": "rs:dax_band",
+   "in_out_of_sample": "IS %65 (→ 2026-02-25) / OOS %35 + walk-forward (9 ay eğitim, 3 ay test).",
+   "label": "GER40 bant fade + seviye gişesi (toll-booth)",
+   "origin": "research",
+   "sources": [
+    {
+     "label": "research/dax_band/REPORT.md",
+     "path": "research/dax_band/REPORT.md"
+    },
+    {
+     "label": "research/dax_band/spec.md",
+     "path": "research/dax_band/spec.md"
+    },
+    {
+     "label": "research/dax_band/ref_tables.md",
+     "path": "research/dax_band/ref_tables.md"
+    }
+   ],
+   "study": "dax_band",
+   "summary": "İkisinde birden pozitif: %0.0. IS en iyi 20 konfigürasyonun 20'si OOS'ta kayıp. Walk-forward birleşik OOS 507 işlem, −0.95 pt/işlem; hiçbir pencere pozitif değil.",
+   "type": "finding",
+   "verdict": "no_edge"
+  },
+  {
+   "N": 305,
+   "ci": null,
+   "claim": "BB/VWAP bant fade'i (round-100 / gün seviyesi filtresiyle) DAX M1'de maliyet ve OOS sonrası kenar verir.",
+   "group": "research",
+   "group_label": "Araştırma bulguları",
+   "id": "rs:dax_band_bb_vwap",
+   "in_out_of_sample": "IS 2024-10 → 2025-12 / OOS 2026-01 → 2026-11 + çeyreklik walk-forward.",
+   "label": "DAX bant fade: BB/VWAP bantları + yuvarlak seviye filtresi",
+   "origin": "research",
+   "sources": [
+    {
+     "label": "research/dax_band/REPORT_ek_bb_vwap_EN.md",
+     "path": "research/dax_band/REPORT_ek_bb_vwap_EN.md"
+    }
+   ],
+   "study": "dax_band_bb_vwap",
+   "summary": "Konfigürasyonların %1.1'i hem IS hem OOS net pozitif; IS t ≥ 2 olan %0 (en iyi IS t 1.15, sıfır hipotezinde beklenen ~2.9). Walk-forward 305 işlem, −1.06 pt/işlem.",
+   "type": "finding",
+   "verdict": "no_edge"
+  },
+  {
+   "N": 27500,
+   "ci": {
+    "est": -0.003,
+    "hi": 0.047,
+    "lo": -0.057,
+    "metric": "T-SMA L1 trend vs rastgele yön, H1",
+    "sample": "OOS",
+    "unit": "R"
+   },
+   "claim": "Günlük SMA50 / 60 günlük momentum yönünde işlem (96 bar, 2R) rastgele yönden iyidir; \"yer\" (ucuz/pahalı) katmanı ayrıca katkı verir.",
+   "group": "research",
+   "group_label": "Araştırma bulguları",
+   "id": "rs:fvg_chain",
+   "in_out_of_sample": "IS %65 / OOS %35; IS Δ yanında.",
+   "label": "Tez zinciri: yön → konum → FVG tetiği",
+   "origin": "research",
+   "sources": [
+    {
+     "label": "research/fvg_lab/REPORT_chain.md",
+     "path": "research/fvg_lab/REPORT_chain.md"
+    }
+   ],
+   "study": "fvg_chain",
+   "summary": "Trend katmanı (T-SMA L1) H1 −0.003 [−0.057, +0.047]; M15 +0.012 [−0.023, +0.048]; H4 +0.033 [−0.032, +0.092]. Konum katmanı H1 +0.013 [−0.110, +0.149], M15 T-MOM −0.057. FVG katmanı ekliyor (M15 trend+loc +0.134 [+0.069, +0.201]).",
+   "type": "finding",
+   "verdict": "no_edge"
+  },
+  {
+   "N": 16208,
+   "ci": {
+    "est": 0.005,
+    "hi": 0.037,
+    "lo": -0.03,
+    "metric": "H1 FVG CONF − no CONF, 1R",
+    "sample": "OOS",
+    "unit": "R"
+   },
+   "claim": "FVG içinde Gann seviyesi (CONF) veya Gann yön uyumu (ALIGN) FVG'ye kenar ekler.",
+   "group": "research",
+   "group_label": "Araştırma bulguları",
+   "id": "rs:fvg_gann",
+   "in_out_of_sample": "OOS, IS yanında.",
+   "label": "FVG × Gann kutusu: Gann bir şey katıyor mu?",
+   "origin": "research",
+   "sources": [
+    {
+     "label": "research/fvg_lab/REPORT_gann_fvg.md",
+     "path": "research/fvg_lab/REPORT_gann_fvg.md"
+    }
+   ],
+   "study": "fvg_gann",
+   "summary": "H1 FVG: CONF − no CONF 1R +0.005 [−0.030, +0.037]; ALIGN − AGAINST +0.038 [−0.013, +0.086]. M15 CONF farkı +0.037 [+0.019, +0.053] ama rastgele bölgelerde de +0.021 — Gann'a özgü değil.",
+   "type": "finding",
+   "verdict": "no_edge"
+  },
+  {
+   "N": 69343,
+   "ci": {
+    "est": 0.07,
+    "hi": 0.082,
+    "lo": 0.056,
+    "metric": "A edge M15, gerçek − placebo",
+    "sample": "OOS",
+    "unit": "R"
+   },
+   "claim": "FVG bölgesinden giriş, aynı geometrideki rastgele placebo girişten daha iyi sonuç verir (göreli tepki).",
+   "group": "research",
+   "group_label": "Araştırma bulguları",
+   "id": "rs:fvg_lab",
+   "in_out_of_sample": "IS %65 / OOS %35 seri başına; IS Δ yanında raporlandı.",
+   "label": "FVG strateji laboratuvarı: varyantlar vs placebo",
+   "origin": "research",
+   "sources": [
+    {
+     "label": "research/fvg_lab/REPORT.md",
+     "path": "research/fvg_lab/REPORT.md"
+    }
+   ],
+   "study": "fvg_lab",
+   "summary": "Göreli: A edge M15 +0.070 R [+0.056, +0.082] (IS +0.089), H1 +0.051 [+0.025, +0.078], H4 +0.059 [+0.017, +0.102]. Mutlak: gerçek ortalama R neredeyse her varyantta negatif (A M15 −0.695).",
+   "type": "finding",
+   "verdict": "edge"
+  },
+  {
+   "N": 16208,
+   "ci": {
+    "est": 0.035,
+    "hi": 0.061,
+    "lo": 0.014,
+    "metric": "H1 A 1 ATR stop 1.0R, gerçek − placebo",
+    "sample": "OOS",
+    "unit": "R"
+   },
+   "claim": "FVG girişlerinde 1 ATR stop, uzak kenar stopundan daha iyi beklenti verir (bölge sık sık bir kez delinip tepki verir).",
+   "group": "research",
+   "group_label": "Araştırma bulguları",
+   "id": "rs:fvg_reaction",
+   "in_out_of_sample": "OOS tablolar, IS Δ yanında.",
+   "label": "FVG tepki profili: hedef taraması ve stop mesafesi",
+   "origin": "research",
+   "sources": [
+    {
+     "label": "research/fvg_lab/REPORT_reaction.md",
+     "path": "research/fvg_lab/REPORT_reaction.md"
+    }
+   ],
+   "study": "fvg_reaction",
+   "summary": "H1 A, 1.0R hedef: uzak stop ortalama −0.573R, 1 ATR stop −0.117R. Placebo farkı her iki stopta da pozitif (far +0.053 [+0.035, +0.072]; atr +0.035 [+0.014, +0.061]).",
+   "type": "finding",
+   "verdict": "edge"
+  },
+  {
+   "N": 1922,
+   "ci": {
+    "est": -4.2,
+    "hi": -1.9,
+    "lo": -6.6,
+    "metric": "OOS isabet − placebo",
+    "sample": "OOS",
+    "unit": "puan"
+   },
+   "claim": "G144 bias dönüşü, simetrik ±(H−L)/6 bariyerinde placebodan daha sık doğru tarafa çıkar.",
+   "group": "research",
+   "group_label": "Araştırma bulguları",
+   "id": "rs:g144_eval",
+   "in_out_of_sample": "IS / OOS ayrı raporlandı.",
+   "label": "G144 kutu bias'ı: simetrik bariyer vs placebo",
+   "origin": "research",
+   "sources": [
+    {
+     "label": "indicator_lab/eval_g144_report.md",
+     "path": "indicator_lab/eval_g144_report.md"
+    }
+   ],
+   "study": "g144_eval",
+   "summary": "Havuz OOS: gerçek %45.8 vs placebo %49.9 → kenar −4.2 puan, 95% CI [−6.6, −1.9], n=1922.",
+   "type": "finding",
+   "verdict": "no_edge"
+  },
+  {
+   "N": null,
+   "ci": null,
+   "claim": "Zaman dilimi başına bir Gann N'i, zigzag pivotlarını kutu seviyelerine (L4…U4) yerel yoğunluğun üstünde çeker.",
+   "group": "research",
+   "group_label": "Araştırma bulguları",
+   "id": "rs:gann_box_len",
+   "in_out_of_sample": "İlk/ikinci yarı (h1/h2) karşılaştırması; ayrı OOS yok.",
+   "label": "Gann kutu uzunluğu: hangi N dönüşleri seviyeye çeker?",
+   "origin": "research",
+   "sources": [
+    {
+     "label": "research/gann_box_len/REPORT.md",
+     "path": "research/gann_box_len/REPORT.md"
+    }
+   ],
+   "study": "gann_box_len",
+   "summary": "Havuz fazlası en iyi N'de 1.03–1.27; etkiler ~%0–15, örnekleme gürültüsüyle aynı mertebe. Bacak bazlı retracement: 15m 1.15, 1h 1.07, 4h 1.02, 1D 1.04.",
+   "type": "finding",
+   "verdict": "no_edge"
+  },
+  {
+   "N": 1345,
+   "ci": {
+    "est": -0.08,
+    "hi": -0.02,
+    "lo": -0.14,
+    "metric": "Havuz 1h E[R], SL=L/H",
+    "sample": "full (IS/OOS ayrımı yok)",
+    "unit": "R"
+   },
+   "claim": "L4/U4 geri-girişi MID'e stoptan (kutu ucu) önce rastgele girişten daha sık ulaşır.",
+   "group": "research",
+   "group_label": "Araştırma bulguları",
+   "id": "rs:gann_breaks",
+   "in_out_of_sample": "IS/OOS ayrımı yok; rastgele-giriş bazına karşı tam örnek. Rejim tablosu lookahead içerir (betimleyici).",
+   "label": "Gann 144 kutusu: L4/U4 geri-giriş → MID",
+   "origin": "research",
+   "sources": [
+    {
+     "label": "research/gann_breaks/REPORT.md",
+     "path": "research/gann_breaks/REPORT.md"
+    }
+   ],
+   "study": "gann_breaks",
+   "summary": "MID'in kutu ucundan önce gelme oranı çoğunlukla %39–46, rastgele baz çoğunlukla %42–47. Havuz E[R] (net, SL=L/H): 15m −0.10 · 1h −0.08 · 4h −0.08 · 1D −0.07 — hiçbir TF'de pozitif değil. Tek tutarlı ayrıştırıcı D1 SMA50 uyumu (1h: uyumlu +0.04±0.10, uyumsuz −0.16±0.08).",
+   "type": "finding",
+   "verdict": "no_edge"
+  },
+  {
+   "N": null,
+   "ci": null,
+   "claim": "Üst-TF aralığının %75–87.5 bandında hedge, aynı toplam hedge süresine sahip rastgele zamanlamadan daha çok acıyı (ulcer/maxDD) azaltır.",
+   "group": "research",
+   "group_label": "Araştırma bulguları",
+   "id": "rs:hedge_band",
+   "in_out_of_sample": "In-sample; cTrader yeniden koşusunda bar sayısına göre yarılar.",
+   "label": "Çekirdek + %100 hedge, üst-TF aralığının %75–87.5 bandında",
+   "origin": "research",
+   "sources": [
+    {
+     "label": "research/hedge_band/REPORT.md",
+     "path": "research/hedge_band/REPORT.md"
+    }
+   ],
+   "study": "hedge_band",
+   "summary": "Acı belirgin düşüyor (maxDD −20…−50%, ulcer −30…−50%); aynı hedge süreli placebo acıyı neredeyse azaltmıyor. Ama getiri de orantılı düşüyor: return/maxDD yaklaşık aynı (\"daha fazla kenar değil, aynı kenarın yumuşak hali\"). cTrader XAU 4h 2019-09+: box·≥2TF·touch·s87.5 iki yarıda da daha iyi getiri ve daha düşük DD — aday.",
+   "type": "finding",
+   "verdict": "inconclusive"
+  },
+  {
+   "N": 505,
+   "ci": {
+    "est": -1.3,
+    "hi": 1.4,
+    "lo": -3.9,
+    "metric": "OOS hedef-önce oranı − placebo",
+    "sample": "OOS",
+    "unit": "puan"
+   },
+   "claim": "v3 bölge girişleri hedefe (hExt) korunan seviyeden (hProt) önce placebodan daha sık ulaşır.",
+   "group": "research",
+   "group_label": "Araştırma bulguları",
+   "id": "rs:indicator_v3_eval",
+   "in_out_of_sample": "IS ilk %65 / OOS %35 her seri.",
+   "label": "Mentor Bias + Gann v3: bölge girişleri vs placebo",
+   "origin": "research",
+   "sources": [
+    {
+     "label": "indicator_lab/eval_report_v3.md",
+     "path": "indicator_lab/eval_report_v3.md"
+    }
+   ],
+   "study": "indicator_v3_eval",
+   "summary": "Birincil metrik OOS: −1.3 puan, 95% CI [−3.9, +1.4], n = 505.",
+   "type": "finding",
+   "verdict": "no_edge"
+  },
+  {
+   "N": 799,
+   "ci": {
+    "est": -5.1,
+    "hi": -2.9,
+    "lo": -7.3,
+    "metric": "OOS hedef-önce oranı − placebo",
+    "sample": "OOS",
+    "unit": "puan"
+   },
+   "claim": "v4 bölge girişleri hedefe korunan seviyeden önce placebodan daha sık ulaşır (ve v3'ten iyidir).",
+   "group": "research",
+   "group_label": "Araştırma bulguları",
+   "id": "rs:indicator_v4_eval",
+   "in_out_of_sample": "IS ilk %65 / OOS %35 her seri.",
+   "label": "Mentor Bias + Gann v4: bölge girişleri vs placebo",
+   "origin": "research",
+   "sources": [
+    {
+     "label": "indicator_lab/eval_report_v4.md",
+     "path": "indicator_lab/eval_report_v4.md"
+    },
+    {
+     "label": "indicator_lab/compare_v3_v4.md",
+     "path": "indicator_lab/compare_v3_v4.md"
+    }
+   ],
+   "study": "indicator_v4_eval",
+   "summary": "Birincil metrik OOS: −5.1 puan, 95% CI [−7.3, −2.9], n = 799 (anlamlı negatif). v4 − v3 farkı −3.8 [−7.1, −0.3].",
+   "type": "finding",
+   "verdict": "no_edge"
+  },
+  {
+   "N": 15870,
+   "ci": {
+    "est": 0.11,
+    "hi": 0.24,
+    "lo": -0.02,
+    "metric": "Skor≥2 vs ≤1 OOS farkı, H1",
+    "sample": "OOS",
+    "unit": "R"
+   },
+   "claim": "20 aday öncü (RSI, MACD, fitil, hacim, seans…) L4/U4 geri-girişine OOS'ta kenar ekler.",
+   "group": "research",
+   "group_label": "Araştırma bulguları",
+   "id": "rs:l4u4_confluence",
+   "in_out_of_sample": "IS %65 / OOS %35 her seri; OOS başlangıcı ≈ 2020–2021 D1, 2023–2024 H1/H4.",
+   "label": "L4/U4 öncü teyitleri + konfluans skoru",
+   "origin": "research",
+   "sources": [
+    {
+     "label": "research/l4u4_confluence/REPORT.md",
+     "path": "research/l4u4_confluence/REPORT.md"
+    }
+   ],
+   "study": "l4u4_confluence",
+   "summary": "20 öncünün hiçbiri sıkı OOS testini geçmedi; IS→OOS etki korelasyonu rho = −0.04, işaret uyumu %52. Tek tutarlı bileşen D1 trend (IS +0.14R z 2.6, OOS +0.06R z 1.0) ve placebo seviyelerde de var (+0.08R). Ham REV E[R] H1 −0.11 · H4 −0.05 · D1 −0.07.",
+   "type": "finding",
+   "verdict": "no_edge"
+  },
+  {
+   "N": 7261,
+   "ci": {
+    "est": 0.001,
+    "hi": 0.013,
+    "lo": -0.012,
+    "metric": "TV kutusu OOS ilk temas kenarı",
+    "sample": "OOS",
+    "unit": "oran"
+   },
+   "claim": "Kutu inşa varyantlarından biri (body/close/closed/repaint, HTF seans, filtreler) TV-parite kutusuna göre OOS kenar sağlar.",
+   "group": "research",
+   "group_label": "Araştırma bulguları",
+   "id": "rs:range_candles_b",
+   "in_out_of_sample": "Ön kayıtlı IS %65 / OOS %35; karar kuralı: OOS fark CI 0'ı dışlamalı VE IS işareti uymalı.",
+   "label": "Gann kutusu (N=73): mum inşası fark eder mi?",
+   "origin": "research",
+   "sources": [
+    {
+     "label": "research/range_candles/B_empirical.md",
+     "path": "research/range_candles/B_empirical.md"
+    },
+    {
+     "label": "research/range_candles/B_empirical/PREREG.md",
+     "path": "research/range_candles/B_empirical/PREREG.md"
+    },
+    {
+     "label": "research/range_candles/SYNTHESIS.md",
+     "path": "research/range_candles/SYNTHESIS.md"
+    }
+   ],
+   "study": "range_candles_b",
+   "summary": "Hiçbir varyant OOS'ta placebo seviyelere üstün değil (çekim ≈1.0, ilk temas kenarı ≈0.00). Tek anlamlı fark repaint (wick_full) — anlamlı derecede daha kötü. Pazar stub mumları D1 L4'ü ~1–1.5 row kaydırıyor.",
+   "type": "finding",
+   "verdict": "no_edge"
+  },
+  {
+   "N": 5588,
+   "ci": {
+    "est": -0.09,
+    "hi": -0.03,
+    "lo": -0.15,
+    "metric": "HVN/POC sınıfı E[R]",
+    "sample": "full",
+    "unit": "R"
+   },
+   "claim": "L4/U4 seviyesi HVN/POC'ta ise geri-giriş MID'e daha sık ulaşır.",
+   "group": "research",
+   "group_label": "Araştırma bulguları",
+   "id": "rs:vp_confluence",
+   "in_out_of_sample": "IS/OOS ayrımı yok; iki zaman yarısı kontrolü; random baza karşı.",
+   "label": "Volume Profile × Gann 144: POC/HVN/LVN konfluansı",
+   "origin": "research",
+   "sources": [
+    {
+     "label": "research/vp_confluence/REPORT.md",
+     "path": "research/vp_confluence/REPORT.md"
+    }
+   ],
+   "study": "vp_confluence",
+   "summary": "H1 tutmadı, işaret ters: HVN/POC MID-önce %39 [37–42], E[R] −0.09±0.06; seviye tam POC'ta %36, −0.18±0.10. D1 SMA50 filtresiyle de VP bir şey eklemiyor. Saf temas farkı (+3.6 puan) yalnız temas barının içinde.",
+   "type": "finding",
+   "verdict": "no_edge"
+  },
+  {
+   "N": null,
+   "ci": null,
+   "claim": "σ ≈ ortalama aralık ÷ 1.6, varlık başına ayar gerektirmeden kalibredir.",
+   "group": "research",
+   "group_label": "Araştırma bulguları",
+   "id": "rs:yas_intel",
+   "in_out_of_sample": "IS %65 / OOS %35 pencere.",
+   "label": "Yas v4 intel: varlık başına σ kaynağı",
+   "origin": "research",
+   "sources": [
+    {
+     "label": "research/yas_pivots/INTEL.md",
+     "path": "research/yas_pivots/INTEL.md"
+    }
+   ],
+   "study": "yas_intel",
+   "summary": "EWMA/RV için c ≈ 0.55–0.62 her varlık ve pencerede; teori σ ≈ 0.63 × ortalama aralık. IV yalnız doğru vadeyle (VIX1D) az katkı veriyor (−3…−6% Brier).",
+   "type": "finding",
+   "verdict": "edge"
+  },
+  {
+   "N": 875,
+   "ci": {
+    "est": 2.4,
+    "hi": 5.4,
+    "lo": -0.9,
+    "metric": "OOS dönüş oranı − placebo",
+    "sample": "OOS",
+    "unit": "puan"
+   },
+   "claim": "VXN tabanlı ±σ pivot seviyeleri ilk temasta yazı-turadan / placebodan daha sık geri döner.",
+   "group": "research",
+   "group_label": "Araştırma bulguları",
+   "id": "rs:yas_pivots",
+   "in_out_of_sample": "IS 644 gün / OOS 347 gün (2025-07-10’dan).",
+   "label": "Yas pivotları: NAS100 ilk temas tepkisi",
+   "origin": "research",
+   "sources": [
+    {
+     "label": "research/yas_pivots/REPORT.md",
+     "path": "research/yas_pivots/REPORT.md"
+    }
+   ],
+   "study": "yas_pivots",
+   "summary": "Tüm seviyeler OOS %47.4 (n=875) vs placebo %45.1 → +2.4 puan [−0.9, +5.4]; IS %45.9. ±0.25σ kırılımı sonrası devam: −1.7 puan [−6.3, +3.1].",
+   "type": "finding",
+   "verdict": "no_edge"
+  },
+  {
+   "N": 57056,
+   "ci": null,
+   "claim": "Kalibre σ modeli, dokunma olasılıklarını saf Yas ölçeğinden OOS'ta daha iyi tahmin eder (Brier).",
+   "group": "research",
+   "group_label": "Araştırma bulguları",
+   "id": "rs:yas_pivots_v3",
+   "in_out_of_sample": "IS 643 gün / OOS 347 gün (2025-07-10’dan).",
+   "label": "Yas Pivots v3: kalibre beklenen hareket modeli",
+   "origin": "research",
+   "sources": [
+    {
+     "label": "research/yas_pivots/REPORT_v3.md",
+     "path": "research/yas_pivots/REPORT_v3.md"
+    }
+   ],
+   "study": "yas_pivots_v3",
+   "summary": "OOS Brier: saf Yas 0.1333 → M2 0.0767 → final 0.0725 (saf modele göre −%46). Bu bir kalibrasyon (olasılık doğruluğu) sonucudur, yönlü işlem kenarı değildir.",
+   "type": "finding",
+   "verdict": "edge"
+  },
+  {
+   "group": "method",
+   "group_label": "6 · Yöntem",
+   "id": "selfrule",
+   "label": "En güçlü inanca en sert test",
+   "ontology_kind": "kural",
+   "origin": "ontology",
+   "sources": [
+    {
+     "label": "Hesap denetimi",
+     "path": "research/audit_2026-10/REPORT.md",
+     "url": null
+    }
+   ],
+   "summary": "'Ucuzda karşı-trend büyük lot' gün içi ölçekte yanlışlandı; haftalık ölçekte henüz test edilmedi.",
+   "type": "rule"
+  },
+  {
+   "group": "source",
+   "id": "src:https://omerkaz.github.io/smc-temeli/",
+   "label": "SMC Temeli müfredatı",
+   "sources": [
+    {
+     "exists": false,
+     "label": "SMC Temeli müfredatı",
+     "path": null,
+     "url": "https://omerkaz.github.io/smc-temeli/"
+    }
+   ],
+   "summary": "https://omerkaz.github.io/smc-temeli/",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:indicator_lab/README.md",
+   "label": "Pine regresyon laboratuvarı",
+   "sources": [
+    {
+     "exists": true,
+     "label": "Pine regresyon laboratuvarı",
+     "path": "indicator_lab/README.md",
+     "url": null
+    }
+   ],
+   "summary": "indicator_lab/README.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:indicator_lab/compare_v3_v4.md",
+   "label": "indicator_lab/compare_v3_v4.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "indicator_lab/compare_v3_v4.md",
+     "path": "indicator_lab/compare_v3_v4.md",
+     "url": null
+    }
+   ],
+   "summary": "indicator_lab/compare_v3_v4.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:indicator_lab/eval_g144_report.md",
+   "label": "indicator_lab/eval_g144_report.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "indicator_lab/eval_g144_report.md",
+     "path": "indicator_lab/eval_g144_report.md",
+     "url": null
+    }
+   ],
+   "summary": "indicator_lab/eval_g144_report.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:indicator_lab/eval_report_v3.md",
+   "label": "indicator_lab/eval_report_v3.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "indicator_lab/eval_report_v3.md",
+     "path": "indicator_lab/eval_report_v3.md",
+     "url": null
+    }
+   ],
+   "summary": "indicator_lab/eval_report_v3.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:indicator_lab/eval_report_v4.md",
+   "label": "indicator_lab/eval_report_v4.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "indicator_lab/eval_report_v4.md",
+     "path": "indicator_lab/eval_report_v4.md",
+     "url": null
+    }
+   ],
+   "summary": "indicator_lab/eval_report_v4.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:indicator_lab/parity_report.md",
+   "label": "v3 TV ↔ Python parite raporu",
+   "sources": [
+    {
+     "exists": true,
+     "label": "v3 TV ↔ Python parite raporu",
+     "path": "indicator_lab/parity_report.md",
+     "url": null
+    }
+   ],
+   "summary": "indicator_lab/parity_report.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:mentor/docs/MENTOR_KNOWLEDGE_BASE.md",
+   "label": "Playlist bilgi tabanı",
+   "sources": [
+    {
+     "exists": true,
+     "label": "Playlist bilgi tabanı",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md",
+     "url": null
+    }
+   ],
+   "summary": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:pine/yas_pivots_v3.pine",
+   "label": "Pine: Yas Pivots v3",
+   "sources": [
+    {
+     "exists": true,
+     "label": "Pine: Yas Pivots v3",
+     "path": "pine/yas_pivots_v3.pine",
+     "url": null
+    }
+   ],
+   "summary": "pine/yas_pivots_v3.pine",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/audit_2026-10/REPORT.md",
+   "label": "Kendi hesap denetimi: FOMO, ortalama düşürme",
+   "sources": [
+    {
+     "exists": true,
+     "label": "Kendi hesap denetimi: FOMO, ortalama düşürme",
+     "path": "research/audit_2026-10/REPORT.md",
+     "url": null
+    }
+   ],
+   "summary": "research/audit_2026-10/REPORT.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/audnzd/REPORT.md",
+   "label": "research/audnzd/REPORT.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "research/audnzd/REPORT.md",
+     "path": "research/audnzd/REPORT.md",
+     "url": null
+    }
+   ],
+   "summary": "research/audnzd/REPORT.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/dax_band/REPORT.md",
+   "label": "research/dax_band/REPORT.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "research/dax_band/REPORT.md",
+     "path": "research/dax_band/REPORT.md",
+     "url": null
+    }
+   ],
+   "summary": "research/dax_band/REPORT.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/dax_band/REPORT_ek_bb_vwap_EN.md",
+   "label": "research/dax_band/REPORT_ek_bb_vwap_EN.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "research/dax_band/REPORT_ek_bb_vwap_EN.md",
+     "path": "research/dax_band/REPORT_ek_bb_vwap_EN.md",
+     "url": null
+    }
+   ],
+   "summary": "research/dax_band/REPORT_ek_bb_vwap_EN.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/dax_band/ref_tables.md",
+   "label": "research/dax_band/ref_tables.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "research/dax_band/ref_tables.md",
+     "path": "research/dax_band/ref_tables.md",
+     "url": null
+    }
+   ],
+   "summary": "research/dax_band/ref_tables.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/dax_band/spec.md",
+   "label": "research/dax_band/spec.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "research/dax_band/spec.md",
+     "path": "research/dax_band/spec.md",
+     "url": null
+    }
+   ],
+   "summary": "research/dax_band/spec.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/fvg_lab/REPORT.md",
+   "label": "research/fvg_lab/REPORT.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "research/fvg_lab/REPORT.md",
+     "path": "research/fvg_lab/REPORT.md",
+     "url": null
+    }
+   ],
+   "summary": "research/fvg_lab/REPORT.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/fvg_lab/REPORT_chain.md",
+   "label": "research/fvg_lab/REPORT_chain.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "research/fvg_lab/REPORT_chain.md",
+     "path": "research/fvg_lab/REPORT_chain.md",
+     "url": null
+    }
+   ],
+   "summary": "research/fvg_lab/REPORT_chain.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/fvg_lab/REPORT_gann_fvg.md",
+   "label": "research/fvg_lab/REPORT_gann_fvg.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "research/fvg_lab/REPORT_gann_fvg.md",
+     "path": "research/fvg_lab/REPORT_gann_fvg.md",
+     "url": null
+    }
+   ],
+   "summary": "research/fvg_lab/REPORT_gann_fvg.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/fvg_lab/REPORT_reaction.md",
+   "label": "research/fvg_lab/REPORT_reaction.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "research/fvg_lab/REPORT_reaction.md",
+     "path": "research/fvg_lab/REPORT_reaction.md",
+     "url": null
+    }
+   ],
+   "summary": "research/fvg_lab/REPORT_reaction.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/gann_box_len/REPORT.md",
+   "label": "research/gann_box_len/REPORT.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "research/gann_box_len/REPORT.md",
+     "path": "research/gann_box_len/REPORT.md",
+     "url": null
+    }
+   ],
+   "summary": "research/gann_box_len/REPORT.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/gann_breaks/REPORT.md",
+   "label": "research/gann_breaks/REPORT.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "research/gann_breaks/REPORT.md",
+     "path": "research/gann_breaks/REPORT.md",
+     "url": null
+    }
+   ],
+   "summary": "research/gann_breaks/REPORT.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/hedge_band/REPORT.md",
+   "label": "research/hedge_band/REPORT.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "research/hedge_band/REPORT.md",
+     "path": "research/hedge_band/REPORT.md",
+     "url": null
+    }
+   ],
+   "summary": "research/hedge_band/REPORT.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/l4u4_confluence/REPORT.md",
+   "label": "research/l4u4_confluence/REPORT.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "research/l4u4_confluence/REPORT.md",
+     "path": "research/l4u4_confluence/REPORT.md",
+     "url": null
+    }
+   ],
+   "summary": "research/l4u4_confluence/REPORT.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/l4u4_confluence/fetch_bars.py",
+   "label": "cTrader trendbar verisi (bid)",
+   "sources": [
+    {
+     "exists": true,
+     "label": "cTrader trendbar verisi (bid)",
+     "path": "research/l4u4_confluence/fetch_bars.py",
+     "url": null
+    }
+   ],
+   "summary": "research/l4u4_confluence/fetch_bars.py",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/prop_firms/industry.md",
+   "label": "Prop sektörü: ödeme alanlar ~%7",
+   "sources": [
+    {
+     "exists": true,
+     "label": "Prop sektörü: ödeme alanlar ~%7",
+     "path": "research/prop_firms/industry.md",
+     "url": null
+    }
+   ],
+   "summary": "research/prop_firms/industry.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/range_candles/A_gann_sources.md",
+   "label": "Range candles A: Gann kaynakları",
+   "sources": [
+    {
+     "exists": true,
+     "label": "Range candles A: Gann kaynakları",
+     "path": "research/range_candles/A_gann_sources.md",
+     "url": null
+    }
+   ],
+   "summary": "research/range_candles/A_gann_sources.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/range_candles/B_empirical.md",
+   "label": "research/range_candles/B_empirical.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "research/range_candles/B_empirical.md",
+     "path": "research/range_candles/B_empirical.md",
+     "url": null
+    }
+   ],
+   "summary": "research/range_candles/B_empirical.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/range_candles/B_empirical/PREREG.md",
+   "label": "research/range_candles/B_empirical/PREREG.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "research/range_candles/B_empirical/PREREG.md",
+     "path": "research/range_candles/B_empirical/PREREG.md",
+     "url": null
+    }
+   ],
+   "summary": "research/range_candles/B_empirical/PREREG.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/range_candles/C_smc_range_rules.md",
+   "label": "Range candles C: SMC range kuralları",
+   "sources": [
+    {
+     "exists": true,
+     "label": "Range candles C: SMC range kuralları",
+     "path": "research/range_candles/C_smc_range_rules.md",
+     "url": null
+    }
+   ],
+   "summary": "research/range_candles/C_smc_range_rules.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/range_candles/D_feeds_sessions.md",
+   "label": "TV ↔ cTrader feed paritesi",
+   "sources": [
+    {
+     "exists": true,
+     "label": "TV ↔ cTrader feed paritesi",
+     "path": "research/range_candles/D_feeds_sessions.md",
+     "url": null
+    }
+   ],
+   "summary": "research/range_candles/D_feeds_sessions.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/range_candles/SYNTHESIS.md",
+   "label": "research/range_candles/SYNTHESIS.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "research/range_candles/SYNTHESIS.md",
+     "path": "research/range_candles/SYNTHESIS.md",
+     "url": null
+    }
+   ],
+   "summary": "research/range_candles/SYNTHESIS.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/vp_confluence/REPORT.md",
+   "label": "research/vp_confluence/REPORT.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "research/vp_confluence/REPORT.md",
+     "path": "research/vp_confluence/REPORT.md",
+     "url": null
+    }
+   ],
+   "summary": "research/vp_confluence/REPORT.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/yas_pivots/INTEL.md",
+   "label": "research/yas_pivots/INTEL.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "research/yas_pivots/INTEL.md",
+     "path": "research/yas_pivots/INTEL.md",
+     "url": null
+    }
+   ],
+   "summary": "research/yas_pivots/INTEL.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/yas_pivots/REPORT.md",
+   "label": "research/yas_pivots/REPORT.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "research/yas_pivots/REPORT.md",
+     "path": "research/yas_pivots/REPORT.md",
+     "url": null
+    }
+   ],
+   "summary": "research/yas_pivots/REPORT.md",
+   "type": "source"
+  },
+  {
+   "group": "source",
+   "id": "src:research/yas_pivots/REPORT_v3.md",
+   "label": "research/yas_pivots/REPORT_v3.md",
+   "sources": [
+    {
+     "exists": true,
+     "label": "research/yas_pivots/REPORT_v3.md",
+     "path": "research/yas_pivots/REPORT_v3.md",
+     "url": null
+    }
+   ],
+   "summary": "research/yas_pivots/REPORT_v3.md",
+   "type": "source"
+  },
+  {
+   "group": "mech",
+   "group_label": "4 · Mekanizmalar ve seviyeler",
+   "id": "stop",
+   "label": "Dar stop zarar verir",
+   "ontology_kind": "iddia",
+   "origin": "ontology",
+   "sources": [
+    {
+     "label": "Tepki profili",
+     "path": "research/fvg_lab/REPORT_reaction.md",
+     "url": null
+    }
+   ],
+   "status": "T",
+   "summary": "FVG'de kutu stop'u yerine 1 ATR: 1s 1R'de −0.57R → −0.12R. Kutu sık sık bir kez delinip sonra tepki verir.",
+   "type": "finding"
+  },
+  {
+   "falsifier": "Sürpriz yönünde getiri rastgele günlerden farksızsa.",
+   "group": "events",
+   "group_label": "5 · Olaylar ve sürpriz",
+   "id": "surprise",
+   "label": "Sürpriz yeniden fiyatlamayı tetikler",
+   "ontology_kind": "iddia",
+   "origin": "ontology",
+   "sources": [],
+   "status": "A",
+   "summary": "Literatürde güçlü. Bizde test edilmedi: CPI/NFP/PCE sürprizi → 1–5 gün sürüklenme.",
+   "type": "finding"
+  },
+  {
+   "group": "states",
+   "group_label": "3 · Durumlar",
+   "id": "trendgate",
+   "label": "Gün içi trend kapısı",
+   "ontology_kind": "iddia",
+   "origin": "ontology",
+   "sources": [
+    {
+     "label": "Zincir testi",
+     "path": "research/fvg_lab/REPORT_chain.md",
+     "url": null
+    }
+   ],
+   "status": "Y",
+   "summary": "Günlük SMA50 / 60 günlük momentum yönünde, 96 mum içinde 2R: rastgele yönden farksız (1s: −0.003R).",
+   "type": "finding"
+  },
+  {
+   "falsifier": "20 haftalık yönde 2–6 haftalık pozisyon, swap dahil, OOS'ta placebo'yu geçmezse.",
+   "group": "states",
+   "group_label": "3 · Durumlar",
+   "id": "trendweek",
+   "label": "Haftalık/aylık trend primi",
+   "ontology_kind": "iddia",
+   "origin": "ontology",
+   "sources": [],
+   "status": "A",
+   "summary": "Literatürde en sağlam yön katmanı (zaman serisi momentumu). Kendi ölçeğinde henüz test etmedik.",
+   "type": "finding"
+  },
+  {
+   "falsifier": "Kalibrasyon farkının OOS'ta 10 puanı aşması.",
+   "group": "states",
+   "group_label": "3 · Durumlar",
+   "id": "volc",
+   "label": "Oynaklık kalıcıdır ve √zaman ile ölçeklenir",
+   "ontology_kind": "iddia",
+   "origin": "ontology",
+   "sources": [
+    {
+     "label": "Yas v3 raporu",
+     "path": "research/yas_pivots/REPORT_v3.md",
+     "url": null
+    },
+    {
+     "label": "Çoklu varlık intel",
+     "path": "research/yas_pivots/INTEL.md",
+     "url": null
+    },
+    {
+     "label": "Pine: Yas Pivots v3",
+     "path": "pine/yas_pivots_v3.pine",
+     "url": null
+    }
+   ],
+   "status": "T",
+   "summary": "Kalibre dokunma olasılıkları 11 sembolde OOS tuttu. Brier: saf formül 0.133 → kalibre 0.073 (%46 iyi). σ ≈ ortalama aralık ÷ 1.6 her sembolde.",
+   "type": "finding"
+  },
+  {
+   "group": "worlds",
+   "group_label": "1 · Üç dünya",
+   "id": "w1",
+   "label": "Dünya 1 · Kayıt",
+   "ontology_kind": "katman",
+   "origin": "ontology",
+   "sources": [
+    {
+     "label": "cTrader trendbar verisi (bid)",
+     "path": "research/l4u4_confluence/fetch_bars.py",
+     "url": null
+    },
+    {
+     "label": "TV ↔ cTrader feed paritesi",
+     "path": "research/range_candles/D_feeds_sessions.md",
+     "url": null
+    }
+   ],
+   "summary": "Emir, işlem, fiyat, hacim, emir defteri. Mum bir varlık değil, kaydın özeti.",
+   "type": "concept"
+  },
+  {
+   "group": "worlds",
+   "group_label": "1 · Üç dünya",
+   "id": "w2",
+   "label": "Dünya 2 · Zihinler",
+   "ontology_kind": "katman",
+   "origin": "ontology",
+   "sources": [
+    {
+     "label": "Kendi hesap denetimi: FOMO, ortalama düşürme",
+     "path": "research/audit_2026-10/REPORT.md",
+     "url": null
+    }
+   ],
+   "summary": "Beklenti, korku, coşku, risk iştahı. Doğrudan gözlenmez; izleri oynaklık, pozisyonlanma ve akışta görünür.",
+   "type": "concept"
+  },
+  {
+   "group": "worlds",
+   "group_label": "1 · Üç dünya",
+   "id": "w3",
+   "label": "Dünya 3 · Nesnel içerik",
+   "ontology_kind": "katman",
+   "origin": "ontology",
+   "sources": [
+    {
+     "label": "Playlist bilgi tabanı",
+     "path": "mentor/docs/MENTOR_KNOWLEDGE_BASE.md",
+     "url": null
+    },
+    {
+     "label": "SMC Temeli müfredatı",
+     "path": null,
+     "url": "https://omerkaz.github.io/smc-temeli/"
+    }
+   ],
+   "summary": "Teoriler, kurallar, göstergeler, merkez bankası çerçeveleri, SMC, Fibonacci, bu müfredat.",
+   "type": "concept"
+  },
+  {
+   "group": "mech",
+   "group_label": "4 · Mekanizmalar ve seviyeler",
+   "id": "zone",
+   "label": "Bölge girişi (Mentor göstergesi)",
+   "ontology_kind": "iddia",
+   "origin": "ontology",
+   "sources": [
+    {
+     "label": "v3/v4 karşılaştırma",
+     "path": "indicator_lab/compare_v3_v4.md",
+     "url": null
+    },
+    {
+     "label": "v4 değerlendirme",
+     "path": "indicator_lab/eval_report_v4.md",
+     "url": null
+    }
+   ],
+   "status": "Y",
+   "summary": "v3 OOS −1.3 puan, v4 −5.1 puan placebo'ya göre.",
+   "type": "finding"
+  }
+ ],
+ "ontology": {
+  "principle": "Bu harita bir varsayım. Her düğüm ya test edilmiş bir iddia taşır ya da metafizik diye işaretlenir. Metafizik araştırmaya yön verir; işlemin gerekçesi olamaz. Anlatının ölçüsü edge değil, önce kalibrasyondur.",
+  "statuses": {
+   "A": {
+    "desc": "Test edilebilir formda, henüz ölçülmedi.",
+    "label": "Açık varsayım"
+   },
+   "M": {
+    "desc": "Bu haliyle yanlışlanamaz. Koşul ve eşik eklenene kadar sadece sezgi kaynağı.",
+    "label": "Metafizik"
+   },
+   "T": {
+    "desc": "Yanlışlanmaya çalışıldı, henüz yanlışlanmadı. Geçici olarak kabul.",
+    "label": "Test edildi · hayatta"
+   },
+   "Y": {
+    "desc": "Bizim veride reddedildi. Bırak ya da daha keskin bir formla yeniden kur.",
+    "label": "Yanlışlandı"
+   }
+  },
+  "title": "Piyasa ontolojisi · Popper haritası",
+  "version": "2026-12-02"
+ }
+}

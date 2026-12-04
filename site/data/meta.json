@@ -1,0 +1,211 @@
+{
+ "built_utc": "2026-12-04T21:02:02Z",
+ "counts": {
+  "candles": {
+   "EURUSD_1D": 600,
+   "EURUSD_1h": 600,
+   "EURUSD_4h": 600,
+   "NAS100_1D": 600,
+   "NAS100_1h": 600,
+   "NAS100_4h": 600,
+   "USDX_1D": 600,
+   "USDX_1h": 600,
+   "USDX_4h": 600,
+   "XAUUSD_1D": 600,
+   "XAUUSD_1h": 600,
+   "XAUUSD_4h": 600
+  },
+  "graph": {
+   "by_kind": {
+    "depends_on": 187,
+    "derived_from": 93,
+    "example_of": 10,
+    "refutes": 11,
+    "supports": 21
+   },
+   "by_type": {
+    "concept": 57,
+    "finding": 31,
+    "instrument": 14,
+    "rule": 4,
+    "source": 35
+   },
+   "edges": 322,
+   "nodes": 141
+  },
+  "kb": {
+   "cases": 26,
+   "checklist_items": 40,
+   "checklists": 5,
+   "contradictions": 9,
+   "decision_nodes": 9,
+   "frames": 210,
+   "glossary": 44,
+   "mistakes": 34,
+   "phrases": 29,
+   "principles": 11,
+   "steps": 9
+  },
+  "ledger": {
+   "entries": 24,
+   "statuses": {
+    "corroborated": 5,
+    "expired": 0,
+    "open": 5,
+    "refuted": 14
+   }
+  },
+  "research": {
+   "studies": 19,
+   "verdicts": {
+    "edge": 4,
+    "inconclusive": 2,
+    "no_edge": 13
+   }
+  },
+  "state": {
+   "missing": [],
+   "rows": 12,
+   "source": "indicator_lab/journal/state_log.csv",
+   "symbols": 4
+  }
+ },
+ "frame_method": "ffmpeg",
+ "frame_sources": {
+  "count": 210,
+  "note": "per-frame source hashes in frames/manifest.json"
+ },
+ "git": {
+  "hub": null,
+  "markets": {
+   "commit": "86b0d4c67e579ed161a644aa3359c7221076a53c",
+   "date": "2026-12-04T03:42:27+01:00",
+   "inputs_uncommitted": [],
+   "short": "86b0d4c",
+   "subject": "ontoloji: interactive graph map (39 typed edges, select->highlight+detail), list view kept, orphan lint"
+  }
+ },
+ "name": "popper and soros were friends",
+ "outputs": {
+  "candles/EURUSD_1D.json": {
+   "bytes": 26990,
+   "sha256": "c63559c3f8ba14a24e6929f77e247d205008f41f35feeff2fe1f79b510f2a611"
+  },
+  "candles/EURUSD_1h.json": {
+   "bytes": 26994,
+   "sha256": "5e2db26c33a5342ca317f62b4c0b6bc39f8445133ab4cf624a557f894e6de416"
+  },
+  "candles/EURUSD_4h.json": {
+   "bytes": 26974,
+   "sha256": "a8cfb0ad561c9a6c7fdf9db97fb549345cd9f6633b3a663a10ff6e99e8e57655"
+  },
+  "candles/NAS100_1D.json": {
+   "bytes": 29453,
+   "sha256": "141c2081a16277d98c2842bc85b7244a3c12156ae65fb05032e169f84495acbe"
+  },
+  "candles/NAS100_1h.json": {
+   "bytes": 29507,
+   "sha256": "56377d1902907e182bb185a9ad73083576559385c7b5bd4a4e937e93397a3ec7"
+  },
+  "candles/NAS100_4h.json": {
+   "bytes": 29513,
+   "sha256": "1165a6fa5b3e5e666ef272c5190eaeb8758926ea7b027a6b3d00efe2c07b1cae"
+  },
+  "candles/USDX_1D.json": {
+   "bytes": 25764,
+   "sha256": "5eff999687be4b5bd0f0c28c5d4996a3ff481eead33d325004b86d9b12920557"
+  },
+  "candles/USDX_1h.json": {
+   "bytes": 27001,
+   "sha256": "d3b6aa61c148203f623ae9b8bdd9ae8305ff2603ec0f9a84a2af7c7e4681ac5b"
+  },
+  "candles/USDX_4h.json": {
+   "bytes": 26249,
+   "sha256": "a4b24e86d822b2100086e518a1c8d85bfbe336faa297d2578a71e5bf5403dafb"
+  },
+  "candles/XAUUSD_1D.json": {
+   "bytes": 27019,
+   "sha256": "849d03ef4ac6d6b604631e7d897c2b06ae2ebdebaccfb950a981c96036532224"
+  },
+  "candles/XAUUSD_1h.json": {
+   "bytes": 27023,
+   "sha256": "544cceb53b848dcbddfbcb3563a3de1bc3486c2ecd9a1570016db2654515f78e"
+  },
+  "candles/XAUUSD_4h.json": {
+   "bytes": 27039,
+   "sha256": "b659d3be9738edc22bc1f03d0019d0ad9c8eaf4c76bee9bd78049ab27ada9c4a"
+  },
+  "frames/manifest.json": {
+   "bytes": 75044,
+   "sha256": "890cb3944c3d6de2ff383cf5b2e52e35ac1f16ee9618c132f5d2332f9bc70939"
+  },
+  "graph.json": {
+   "bytes": 147466,
+   "sha256": "6e18289f06393425201076adde86969bc3c9cad5fe5da50947721e9125ce8ddc"
+  },
+  "kb.json": {
+   "bytes": 199433,
+   "sha256": "c32f2db2568707eae0381571fb6b2f74672eb0bed57068615619af2020c3d85f"
+  },
+  "ledger.seed.json": {
+   "bytes": 18217,
+   "sha256": "3e1493d74c39da6eddce27d1d25a09a54f7092b87238a4aa6b7aa51c4cf037df"
+  },
+  "research.json": {
+   "bytes": 34181,
+   "sha256": "de0d1d0549fd56ab8005fdcd0a33fe8c8713f1007d263ba4cd297d1fe46a744b"
+  },
+  "state.json": {
+   "bytes": 11458,
+   "sha256": "03297d174f9ab984d55c0596e8f439dbf2f33047d51919f0daa0e763976d10b6"
+  }
+ },
+ "privacy": "Public research data only: no account identifiers, money or trade-position data, credentials or agent config.",
+ "reproducible": false,
+ "schema_version": 1,
+ "sources": {
+  "indicator_lab/compare_v3_v4.md": "62d44e5d594fd419569bf3ca7ed41ac625902094ef736d07ef2306bfafa19010",
+  "indicator_lab/data/EURUSD_1D.json": "6ceead4eebf907567a79b2943ecb1af0b830d0e1a2786348b09603287015c971",
+  "indicator_lab/data/EURUSD_1h.json": "666168d57837b7dc554ef9753e3effe12e56c703cc9df54e050c013fc86332b8",
+  "indicator_lab/data/EURUSD_4h.json": "e9652eb32b6f994abf32a0f6d977632feacc311d8848cd8898e41bb3e6b51ede",
+  "indicator_lab/data/NAS100_1D.json": "cb530b2e20c80d58dbe6547180c05b9daae641f61de59f4babc99b46e785c85c",
+  "indicator_lab/data/NAS100_1h.json": "a31506b854c9c5be43c7e6f7efdf12baf6dcf94aae9e27d6fcd80e6a477d8a46",
+  "indicator_lab/data/NAS100_4h.json": "b842381fd7ca7837d24c0990245469c6056305ce91395be22c7b921e36f34c99",
+  "indicator_lab/data/USDX_1D.json": "0b4a8b2f1e7be451ff17f222cb99c40df5bf992a63e7cbce0f997bf866ae4472",
+  "indicator_lab/data/USDX_1h.json": "b8f94c3d958e03f390eda06bb3ac82bca3014f0241136cb029020f9f50bb2dbc",
+  "indicator_lab/data/USDX_4h.json": "f68b4ea4a5345e3e6027447874bcb79d92ad6434de4d551aab9d1aa793d3c408",
+  "indicator_lab/data/XAUUSD_1D.json": "bfaf46cb8edf9d23b99aab376bdf0ab54475f4a773574ccd564a09ea6b090471",
+  "indicator_lab/data/XAUUSD_1h.json": "04e998d1d047e877230e6d21b3887d494ecdd8c9e554539e27b39f696859a440",
+  "indicator_lab/data/XAUUSD_4h.json": "6355b57eddb6a4f3165e73fb7fd0c0bf3582d2ae440b8f77d1aa03d03f2001ed",
+  "indicator_lab/eval_g144_report.md": "54c50574459e2d40c850f07f8892a2ffc461b4e0a811b8c17c4eedbf4a70d087",
+  "indicator_lab/eval_report_v3.md": "84679c80ad5a79c5acf26d5ae654c68341ee09dea492b9ffbd926bcae17af5a0",
+  "indicator_lab/eval_report_v4.md": "d57ddcfd49c1e31f02faf5e1a2a8aeacfc88de2ce7807c35eb75a8f135b30105",
+  "indicator_lab/journal/state_log.csv": "2df13cd6cce0045ccac9eaf1073022d8d16d100f57fe0a4fffe678f3b435d998",
+  "mentor/docs/MENTOR_KNOWLEDGE_BASE.md": "ba75b055dee724d42c6cfc220771e13d0fcfa2dac862ad5d5ae7a266e19ed3d9",
+  "mentor/ontology/ontology.json": "94903b75941a9cdf11612e1f60ca09a196afe900484f151f28f5536d489eb226",
+  "research/audnzd/REPORT.md": "7945d4c1b48b079b0a4979361b71ac2ef4bc1d8334f7f44baafa28fe4386a831",
+  "research/dax_band/REPORT.md": "e2f6e365d4e755fe492b4079ad31f2c12cb079f57ed81c5c94ec5200e3025be0",
+  "research/dax_band/REPORT_ek_bb_vwap_EN.md": "468abe5dcf9151de22a57830b1554cb3b3b47449579ec51df77e8d0ede8ebe3c",
+  "research/dax_band/ref_tables.md": "0a587b906c61b5f55cdc198b6c4718c2097134615344f298822ffb08e657cb64",
+  "research/dax_band/spec.md": "d211906126953936e8b7bf50a70d82ac9c98accacf32219da1721a04e37ea134",
+  "research/fvg_lab/REPORT.md": "1e91142f3138b6cbde6f9468e2fd4d11e98823b4b0c5cb5543cca6818de5e474",
+  "research/fvg_lab/REPORT_chain.md": "22cca660ad8426060d4d9c5c81931946848af96c896dfec6b116621774d879be",
+  "research/fvg_lab/REPORT_gann_fvg.md": "fecee625e695c26cf9677875fceec5e597de274dc6fd3230a4bc63c582b85faf",
+  "research/fvg_lab/REPORT_reaction.md": "7a6968a3e4ab59b3052df8d8cfaade0f2f835a4eea7f101e41ce7ee46bc3f173",
+  "research/gann_box_len/REPORT.md": "7f7f510bd583d610f3410a0ecda47bb90786561a1314446ec8a5e4521309c5ef",
+  "research/gann_breaks/REPORT.md": "5ed42a37581991d57f5335613fdc910377cf8a9ca09498377e0a5642c996e501",
+  "research/hedge_band/REPORT.md": "ad00c11b92bb687b1e6283ba3c2a23553405f16fc5cf41c2bc104694f8fa97cd",
+  "research/l4u4_confluence/REPORT.md": "62cda6f7a45d187e0c381671aa092e8bd6a498d3b7f987c96172f00eb79c6f93",
+  "research/l4u4_confluence/data/EURUSD_H1.json": "d9331a5b5b048fd8819e81d39b393c8b2110646869d60b4d34eb8a508b0f63af",
+  "research/l4u4_confluence/data/NAS100_H1.json": "46351267fe5be7667a38e96cf44a9ce923942ab4db275456e41791155f538701",
+  "research/l4u4_confluence/data/USDX_H1.json": "7fdcecd86cf4b76bce4c1c756359fa3fc5f60530170f9a9b4a5afff12805ff3f",
+  "research/l4u4_confluence/data/XAUUSD_H1.json": "3d0cdd06d1c937ed298064ff93abb098e6d65e31bc6a6f51603cdb48a04aa756",
+  "research/range_candles/B_empirical.md": "551b04aee4cb61829ffcec3b89c9c3ccea4277d383f47a6aef2c5be0105ab78d",
+  "research/range_candles/B_empirical/PREREG.md": "c03b801d0515de25d3c47552368e5a0d3724003f7d5eb2d7e44230f1ec509723",
+  "research/range_candles/SYNTHESIS.md": "6e05a0ebdb691dcdcbfcb37d53fcdfa51f4c36eb74f175338b6d634816f637b3",
+  "research/vp_confluence/REPORT.md": "f052691e7e17a59b35eca54b3a401aa669a0fef17212a86da15b6916cd377154",
+  "research/yas_pivots/INTEL.md": "0f8c2d209f6f5fe2ec3778e1a118bd2e12e4657ca0b0a73aefdedf8a3c45f658",
+  "research/yas_pivots/REPORT.md": "a3850df1508d2273390ad00a8ebca2ad13275a245286756f078d00ead4cacc7c",
+  "research/yas_pivots/REPORT_v3.md": "5f541ba0d868f2de9bf9ff121294f29d73e2d2dd09caaffdff2c190bdc34f29e"
+ }
+}
